@@ -1,0 +1,17 @@
+#351 - Biskra
+owner = ROM
+controller = ROM
+culture = berber
+religion = sunni
+capital = "Biskra"
+trade_goods = apiculture
+base_tax = 1
+base_production = 1
+base_manpower = 1
+is_city = yes
+add_local_autonomy = 25
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+discovered_by = TUR
+add_core = ROM

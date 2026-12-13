@@ -1,0 +1,21 @@
+# No previous file for Cholula
+culture = aztek
+owner = ROM
+controller = ROM
+is_city = yes
+religion = nahuatl
+capital = "Cholula"
+trade_goods = tomato
+base_tax = 4
+base_production = 4
+base_manpower = 1
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+discovered_by = mesoamerican
+add_province_triggered_modifier = nahuatl_cholula
+add_permanent_province_modifier = { 
+	name = cholula_temples
+	duration = -1
+}
+add_core = ROM

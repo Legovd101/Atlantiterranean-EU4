@@ -1,0 +1,18 @@
+# 90 Vlaanderen - Principal cities: Brugge
+owner = ROM
+controller = ROM
+is_city = yes
+capital = "Brugge"
+culture = flemish
+religion = catholic
+base_tax = 7
+base_production = 7
+trade_goods = cloth
+base_manpower = 4
+discovered_by = eastern
+discovered_by = western
+discovered_by = muslim
+discovered_by = ottoman
+extra_cost = 8
+center_of_trade = 2
+add_core = ROM

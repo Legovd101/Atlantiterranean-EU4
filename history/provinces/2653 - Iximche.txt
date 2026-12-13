@@ -1,0 +1,17 @@
+# No previous file for Iximché
+culture = highland_mayan
+owner = ROM
+controller = ROM
+is_city = yes
+religion = mesoamerican_religion
+capital = "Iximché"
+trade_goods = jade
+base_tax = 3
+base_production = 3
+base_manpower = 1
+native_size = 5
+native_ferocity = 1
+native_hostileness = 2
+discovered_by = mesoamerican
+add_province_triggered_modifier = MAY_obsidian_source
+add_core = ROM

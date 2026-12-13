@@ -1,0 +1,14 @@
+#850 - Tlaxcala
+owner = ROM
+controller = ROM
+culture = aztek
+religion = nahuatl
+capital = "Tlaxcala"
+trade_goods = sugar
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+discovered_by = mesoamerican
+add_core = ROM
+fort_15th = yes

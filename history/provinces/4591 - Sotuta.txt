@@ -1,0 +1,13 @@
+# No previous file for Sotuta
+owner = ROM
+controller = ROM
+culture = yucatec
+religion = mesoamerican_religion
+capital = "Chikinchel"
+trade_goods = vanilla
+base_tax = 4
+base_production = 4
+base_manpower = 1
+is_city = yes
+discovered_by = mesoamerican
+add_core = ROM

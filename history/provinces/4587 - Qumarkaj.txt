@@ -1,0 +1,16 @@
+# No previous file for Qumarkaj
+owner = ROM
+controller = ROM
+culture = highland_mayan
+religion = mesoamerican_religion
+capital = "Qumarkaj"
+trade_goods = exotic_animals
+base_tax = 3
+base_production = 3
+base_manpower = 1
+is_city = yes
+discovered_by = MAY
+discovered_by = ZAP
+discovered_by = AZT
+discovered_by = mesoamerican
+add_core = ROM
