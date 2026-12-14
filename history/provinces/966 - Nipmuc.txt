@@ -1,6 +1,6 @@
 #966 - Nipmuc (Western Massachusetts)
-owner = ROM
-controller = ROM
+owner = PEQ
+controller = PEQ
 culture = massachusset
 religion = totemism
 capital = "Nipmuc"
@@ -13,4 +13,4 @@ native_ferocity = 1
 native_hostileness = 3
 discovered_by = north_american
 is_city = no
-add_core = ROM
+add_core = PEQ

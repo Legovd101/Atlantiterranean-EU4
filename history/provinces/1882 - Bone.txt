@@ -1,6 +1,6 @@
 #340 - Constantine
-owner = ROM
-controller = ROM
+owner = TUN
+controller = TUN
 culture = berber
 religion = sunni
 capital = "Annaba"
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = TUN

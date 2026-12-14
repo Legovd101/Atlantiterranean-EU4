@@ -1,8 +1,8 @@
 #2308 - Urfa
-owner = ROM
-controller = ROM
+owner = SYR
+controller = SYR
 culture = kurdish
-religion = sunni
+religion = orthodox
 capital = "Urfa"
 trade_goods = wool
 base_tax = 3
@@ -16,4 +16,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = nomad_group
 discovered_by = indian
-add_core = ROM
+add_core = SYR

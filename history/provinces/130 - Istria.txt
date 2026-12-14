@@ -1,6 +1,6 @@
 #130 - Istria
-owner = ROM
-controller = ROM
+owner = VEN
+controller = VEN
 culture = dalmatian
 religion = catholic
 capital = "Pula"
@@ -21,4 +21,4 @@ discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
 add_core = DAL
-add_core = ROM
+add_core = VEN

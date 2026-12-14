@@ -1,6 +1,6 @@
 #2224 - Ferah
-owner = TIM
-controller = TIM
+owner = AFG
+controller = AFG
 culture = khorasani
 religion = sunni
 capital = "Ferah"
@@ -9,7 +9,6 @@ base_tax = 1
 base_production = 1
 base_manpower = 2
 is_city = yes
-add_core = TIM
 add_core = SIS
 add_core = AFG
 add_core = KHO

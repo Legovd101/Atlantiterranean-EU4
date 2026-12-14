@@ -1,6 +1,6 @@
 # - Susa
-owner = ROM
-controller = ROM
+owner = TUN
+controller = TUN
 culture = tunisian
 religion = sunni
 capital = "Susa"
@@ -13,4 +13,4 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
 discovered_by = eastern
-add_core = ROM
+add_core = TUN

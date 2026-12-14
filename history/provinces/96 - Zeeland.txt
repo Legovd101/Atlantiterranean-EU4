@@ -1,6 +1,6 @@
 # 96 Zeeland - Principal cities: Middelburg, Vlissingen & Zierikzee
-owner = THU
-controller = THU
+owner = FKN
+controller = FKN
 is_city = yes
 capital = "Middelburg"
 culture = dutch
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = THU
+add_core = FKN

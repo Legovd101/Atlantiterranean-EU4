@@ -1,6 +1,6 @@
 #920 - Choctaw
-owner = ROM
-controller = ROM
+owner = CAD
+controller = CAD
 culture = choctaw
 religion = totemism
 capital = "Choctaw"
@@ -13,4 +13,4 @@ native_size = 10
 native_ferocity = 1
 native_hostileness = 3
 discovered_by = north_american
-add_core = ROM
+add_core = CAD

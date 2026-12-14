@@ -1,6 +1,6 @@
 # 100 Friesland - Principal cities: Leeuwarden & Harlingen 
-owner = ROM
-controller = ROM
+owner = ENG
+controller = ENG
 capital = "Leeuwarden"
 is_city = yes
 culture = frisian
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = ENG

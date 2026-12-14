@@ -1,7 +1,7 @@
 #124 - Messina
-owner = ROM
-controller = ROM
-culture = sicilian
+owner = GRE
+controller = GRE
+culture = griko
 religion = catholic
 base_tax = 6
 base_production = 6
@@ -14,5 +14,5 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = GRE
 fort_15th = yes

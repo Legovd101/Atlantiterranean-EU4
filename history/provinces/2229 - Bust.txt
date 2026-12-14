@@ -1,6 +1,6 @@
 #2229 - Bust
-owner = SIS
-controller = SIS
+owner = AFG
+controller = AFG
 culture = afghani
 religion = sunni
 capital = "Bust"
@@ -9,7 +9,6 @@ base_tax = 1
 base_production = 1
 base_manpower = 3
 is_city = yes
-add_core = SIS
 add_core = AFG
 add_core = KHO
 discovered_by = muslim

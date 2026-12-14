@@ -1,6 +1,6 @@
 #165 - Bern
-owner = ROM
-controller = ROM
+owner = SWI
+controller = SWI
 culture = swiss
 religion = catholic
 capital = "Bern"
@@ -16,5 +16,5 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = SWI
 fort_15th = yes

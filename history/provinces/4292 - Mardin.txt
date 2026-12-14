@@ -1,15 +1,14 @@
 #4392 - Mardin
-owner = ROM
-controller = ROM
+owner = BHT
+controller = BHT
 culture = kurdish
-religion = sunni
+religion = orthodox
 capital = "Mardin"
 trade_goods = horses
 base_tax = 2
 base_production = 2
 base_manpower = 3
 is_city = yes
-add_core = ROM
 discovered_by = east_african
 discovered_by = western
 discovered_by = muslim
@@ -17,3 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = nomad_group
 #fort_15th = yes #The Citadel of Mardin which withstood repeated sieges by Timur and was frequently seiged in Ottoman-Safavid conflicts.
+add_core = BHT

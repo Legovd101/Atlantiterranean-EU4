@@ -1,6 +1,6 @@
 # 1744 Antwerp - Principal cities: Antwerp
-owner = THU
-controller = THU
+owner = FKN
+controller = FKN
 is_city = yes
 capital = "Antwerp"
 hre = yes
@@ -16,5 +16,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
-add_core = THU
+add_core = FKN
 fort_15th = yes

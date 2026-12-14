@@ -1,8 +1,8 @@
 #2318 - Bahariya
-owner = ROM
-controller = ROM#Local Badawin in control
+owner = EGY
+controller = EGY#Local Badawin in control
 culture = al_misr_arabic
-religion = sunni
+religion = kemetism
 capital = "el Qasr"
 is_city = yes
 base_manpower = 2
@@ -17,4 +17,4 @@ discovered_by = eastern
 discovered_by = nomad_group
 discovered_by = indian
 discovered_by = east_african
-add_core = ROM
+add_core = EGY

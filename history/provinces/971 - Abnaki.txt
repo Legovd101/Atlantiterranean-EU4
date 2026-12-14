@@ -1,6 +1,6 @@
 #971 - Abnaki
-owner = ROM
-controller = ROM
+owner = NRM
+controller = NRM
 culture = abenaki
 religion = totemism
 capital = "Abnaki"
@@ -13,4 +13,4 @@ native_size = 15
 native_ferocity = 3
 native_hostileness = 8
 discovered_by = north_american
-add_core = ROM
+add_core = NRM

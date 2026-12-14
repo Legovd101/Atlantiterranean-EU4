@@ -1,6 +1,6 @@
 #116 - Firenze
-owner = CLI
-controller = CLI
+owner = SER
+controller = SER
 culture = tuscan
 religion = catholic
 hre = yes
@@ -17,5 +17,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
-add_core = CLI
+add_core = SER
 fort_15th = yes

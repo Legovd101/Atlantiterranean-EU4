@@ -1,7 +1,7 @@
 # 4734 - Avellino
-owner = ROM
-controller = ROM
-culture = neapolitan
+owner = NAP
+controller = NAP
+culture = griko
 religion = catholic
 base_tax = 4
 base_production = 4
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = NAP

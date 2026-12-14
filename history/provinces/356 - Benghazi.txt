@@ -1,8 +1,8 @@
 #356 - Cyrenaica
-owner = ROM
-controller = ROM
+owner = EGY
+controller = EGY
 culture = al_misr_arabic
-religion = sunni
+religion = kemetism
 capital = "Benghazi"
 trade_goods = livestock
 base_tax = 2
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = EGY

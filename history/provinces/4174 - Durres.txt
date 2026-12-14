@@ -1,6 +1,6 @@
 #4174 - Durres
-owner = ROM
-controller = ROM
+owner = VEN
+controller = VEN
 culture = albanian
 religion = orthodox
 capital = "Durrës"
@@ -21,4 +21,4 @@ discovered_by = eastern
 discovered_by = western
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = VEN

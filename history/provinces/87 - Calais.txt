@@ -1,6 +1,6 @@
 # 87 Calais - Principal cities: Calais
-owner = THU
-controller = THU
+owner = FKN
+controller = FKN
 capital = "Calais"
 culture = wallonian
 religion = catholic
@@ -15,5 +15,5 @@ discovered_by = ottoman
 is_city = yes
 extra_cost = 8
 center_of_trade = 1
-add_core = THU
+add_core = FKN
 fort_15th = yes

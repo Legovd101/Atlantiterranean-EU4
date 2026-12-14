@@ -1,6 +1,6 @@
 #409 - Karbala
-owner = ROM
-controller = ROM
+owner = IRQ
+controller = IRQ
 culture = al_iraqiya_arabic
 religion = shiite
 capital = "Karbala"
@@ -18,4 +18,3 @@ discovered_by = east_african
 discovered_by = BYZ
 add_local_autonomy = 20
 add_province_triggered_modifier = religious_center
-add_core = ROM

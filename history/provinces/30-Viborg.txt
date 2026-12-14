@@ -1,7 +1,6 @@
 #Viborgs län, incl. Viborg, Villmansstrand, and Kivinäbb.
-owner = SWE
-controller = SWE
-add_core = SWE
+owner = FIN
+controller = FIN
 add_core = FIN
 culture = finnish
 religion = catholic

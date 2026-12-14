@@ -1,6 +1,6 @@
 # - Hodna
-owner = ROM
-controller = ROM
+owner = TUN
+controller = TUN
 culture = algerian
 religion = sunni
 capital = "Msila"
@@ -13,4 +13,4 @@ add_core = KBA
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
-add_core = ROM
+add_core = TUN

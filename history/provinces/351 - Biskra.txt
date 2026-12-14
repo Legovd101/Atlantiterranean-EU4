@@ -1,6 +1,6 @@
 #351 - Biskra
-owner = ROM
-controller = ROM
+owner = TUN
+controller = TUN
 culture = berber
 religion = sunni
 capital = "Biskra"
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = TUR
-add_core = ROM
+add_core = TUN
