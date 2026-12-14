@@ -1,6 +1,6 @@
 #1749 - Cadiz
-owner = ROM#Enrique III of Castille
-controller = ROM
+owner = SLE#Enrique III of Castille
+controller = SLE
 culture = andalucian
 religion = catholic
 base_tax = 5
@@ -15,4 +15,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = SLE

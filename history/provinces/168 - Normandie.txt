@@ -1,6 +1,6 @@
 # 168 Normandie - Principal cities: Caen
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 capital = "Caen"
 is_city = yes
 culture = normand
@@ -14,5 +14,5 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 add_core = NRM
-add_core = ROM
+add_core = THU
 fort_15th = yes

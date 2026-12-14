@@ -1,6 +1,6 @@
 #1116 - Wolof
-owner = ROM
-controller = ROM
+owner = JOL
+controller = JOL
 culture = senegambian
 is_city = yes
 base_manpower = 2
@@ -10,4 +10,4 @@ trade_goods = slaves
 base_tax = 3
 base_production = 3
 discovered_by = sub_saharan
-add_core = ROM
+add_core = JOL

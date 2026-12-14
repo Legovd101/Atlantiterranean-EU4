@@ -1,7 +1,7 @@
 # No previous file for Teotitlan
 culture = aztek
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 is_city = yes
 religion = nahuatl
 capital = "Teotitlan"
@@ -13,4 +13,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
-add_core = ROM
+add_core = AZT

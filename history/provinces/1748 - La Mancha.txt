@@ -1,6 +1,6 @@
 #1748 - La Mancha
-owner = ROM#Enrique III of Castille
-controller = ROM
+owner = ADU#Enrique III of Castille
+controller = ADU
 culture = andalucian
 religion = catholic
 base_tax = 3
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = ADU

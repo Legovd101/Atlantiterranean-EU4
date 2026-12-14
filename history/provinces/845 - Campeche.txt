@@ -1,6 +1,6 @@
 #845 - Campeche
-owner = ROM
-controller = ROM
+owner = MAY
+controller = MAY
 culture = yucatec
 religion = mesoamerican_religion
 capital = "Campeche"
@@ -10,4 +10,4 @@ base_production = 4
 base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
-add_core = ROM
+add_core = MAY

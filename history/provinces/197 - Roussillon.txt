@@ -1,6 +1,6 @@
 # 197 Roussillon - Principal cities: Perpignan
-owner = ROM
-controller = ROM
+owner = CAT
+controller = CAT
 add_core = CAT
 capital = "Perpignan"
 is_city = yes
@@ -15,5 +15,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
 fort_15th = yes

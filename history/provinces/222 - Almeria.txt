@@ -1,6 +1,6 @@
 #222 - Almería
-owner = ROM#Mustapha Sa'd King of Granada
-controller = ROM
+owner = MOR#Mustapha Sa'd King of Granada
+controller = MOR
 culture = andalucian
 religion = sunni
 base_tax = 2
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = MOR

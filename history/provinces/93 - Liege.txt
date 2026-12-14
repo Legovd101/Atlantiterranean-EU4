@@ -1,10 +1,10 @@
 # 93 Liège - Principal cities: Liège & Namur
-owner = ROM
-controller = ROM
+owner = ENG
+controller = ENG
 capital = "Liège"
 is_city = yes
-culture = wallonian
-religion = catholic
+culture = english
+religion = anglo_pagan
 hre = yes
 base_tax = 6
 base_production = 6
@@ -14,5 +14,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = ENG
 fort_15th = yes

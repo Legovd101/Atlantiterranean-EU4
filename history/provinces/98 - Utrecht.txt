@@ -1,6 +1,6 @@
 # 98 Utrecht - Principal cities: Utrecht
-owner = ROM
-controller = ROM
+owner = ENG
+controller = ENG
 capital = "Utrecht"
 is_city = yes
 culture = dutch
@@ -14,5 +14,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = ENG
 fort_15th = yes

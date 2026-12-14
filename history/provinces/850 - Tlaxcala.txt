@@ -1,6 +1,6 @@
 #850 - Tlaxcala
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 culture = aztek
 religion = nahuatl
 capital = "Tlaxcala"
@@ -10,5 +10,5 @@ base_production = 4
 base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
-add_core = ROM
+add_core = AZT
 fort_15th = yes

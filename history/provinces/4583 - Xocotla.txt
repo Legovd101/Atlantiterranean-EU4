@@ -1,6 +1,6 @@
 # No previous file for Xocotla
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 culture = aztek
 religion = nahuatl
 capital = "Xocotla"
@@ -11,4 +11,4 @@ base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = MAY_obsidian_source
-add_core = ROM
+add_core = AZT

@@ -1,6 +1,6 @@
 #214 - Teruel
-owner = ROM# Alfons V of Aragon
-controller = ROM
+owner = NAV# Alfons V of Aragon
+controller = NAV
 culture = aragonese
 religion = catholic
 base_tax = 3
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = NAV

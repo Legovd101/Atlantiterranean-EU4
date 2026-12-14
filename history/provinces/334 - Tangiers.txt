@@ -1,6 +1,6 @@
 #334 - Tangiers
-owner = ROM
-controller = ROM
+owner = SLE
+controller = SLE
 culture = moroccan
 religion = sunni
 capital = "Tangier"
@@ -15,5 +15,5 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 16
 center_of_trade = 2
-add_core = ROM
+add_core = SLE
 fort_15th = yes

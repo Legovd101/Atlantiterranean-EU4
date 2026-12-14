@@ -1,6 +1,6 @@
 # 170 Finistère - Principal cities: Brest
-owner = ROM
-controller = ROM
+owner = CAN
+controller = CAN
 capital = "Brest"
 is_city = yes
 culture = breton
@@ -15,5 +15,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = CAN
 fort_15th = yes

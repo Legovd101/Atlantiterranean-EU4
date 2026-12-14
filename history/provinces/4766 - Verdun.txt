@@ -1,6 +1,6 @@
 # 4766 - Verdun
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 capital = "Verdun"
 is_city = yes
 culture = burgundian
@@ -14,5 +14,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = THU
 fort_15th = yes

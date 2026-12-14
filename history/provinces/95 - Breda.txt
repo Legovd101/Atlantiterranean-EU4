@@ -1,6 +1,6 @@
 # 95 Breda - Principal cities: Breda
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 is_city = yes
 capital = "Breda"
 culture = dutch
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = THU

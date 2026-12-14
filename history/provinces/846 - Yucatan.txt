@@ -1,6 +1,6 @@
 #846 - Yucatan
-owner = ROM
-controller = ROM
+owner = MAY
+controller = MAY
 culture = yucatec
 religion = mesoamerican_religion
 capital = "Sotuta"
@@ -11,4 +11,4 @@ base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = mayan_chichen_itza
-add_core = ROM
+add_core = MAY

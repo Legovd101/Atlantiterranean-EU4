@@ -1,6 +1,6 @@
 #936 - Cheraw
-owner = ROM
-controller = ROM
+owner = POW
+controller = POW
 culture = catawba
 religion = totemism
 capital = "Cheraw"
@@ -13,4 +13,4 @@ native_ferocity = 7
 native_hostileness = 2
 is_city = yes
 discovered_by = north_american
-add_core = ROM
+add_core = POW

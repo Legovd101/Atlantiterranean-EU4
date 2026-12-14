@@ -1,8 +1,8 @@
 #243 - Lincolnshire
-owner = ROM
-controller = ROM
-culture = english
-religion = catholic
+owner = WLS
+controller = WLS
+culture = welsh
+religion = briton_pagan
 base_tax = 3
 base_production = 3
 trade_goods = indigo
@@ -15,4 +15,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = WLS

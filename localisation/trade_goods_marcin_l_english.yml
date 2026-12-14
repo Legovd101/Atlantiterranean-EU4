@@ -119,8 +119,8 @@
  milletDESC: "Millet are a highly varied group of small-seeded grasses, widely grown around the world as cereal crops or grains for fodder and human food. Most species generally referred to as millets belong to the tribe Paniceae, but some millets also belong to various other taxa."
  exotic_fur: "Exotic Fur"
  exotic_furDESC: "As early as the 11 th century, fur was worn as a symbol of wealth and social status rather than just out of the need for warmth. European royalty regularly wore fur coats, fur capes and fur accessories"
- String_Instruments: "String Instruments"
- String_InstrumentsDESC: "Bowed instruments include the string section instruments of the orchestra in Western classical music (violin, viola, cello and double bass) and a number of other instruments."
+ string_instruments: "String Instruments"
+ string_instrumentsDESC: "Bowed instruments include the string section instruments of the orchestra in Western classical music (violin, viola, cello and double bass) and a number of other instruments."
  
  
  string_GOODS_Marcin_Beer: "§GBeer§!"
@@ -243,8 +243,8 @@
  string_GOODS_Marcin_Millet_NO: "§RMillet§!"
  string_GOODS_Marcin_Exotic_fur: "§GExotic Fur§!"
  string_GOODS_Marcin_Exotic_fur_NO: "§RExotic Fur§!"
- string_GOODS_Marcin_String_instruments: "§GString Instruments§!"
- string_GOODS_Marcin_String_instruments_NO: "§RString Instruments§!"
+ string_GOODS_Marcin_string_instruments: "§GString Instruments§!"
+ string_GOODS_Marcin_string_instruments_NO: "§RString Instruments§!"
  
  mod_options_title: "Trade Goods Expanded Setup"
  mod_options_desc: "Trade Goods Configuration Setup"
@@ -257,7 +257,7 @@
  marcin_events.2.a: "§GYES§!"
  marcin_events.2.b: "§RNO§!"
  
- GOODS_Marcin_YES: "§GYES§!|§RNO§!\n[Root.GetBeerTGE] [Root.GetApicultureTGE] [Root.GetWhalingTGE] [Root.GetLumberTGE] [Root.GetPalm_oilTGE] [Root.GetSaffronTGE] [Root.GetRiceTGE] [Root.GetOpiumTGE] [Root.GetRumTGE] [Root.GetHorsesTGE] [Root.GetOlive_oilTGE] [Root.GetAmberTGE] [Root.GetMarbleTGE] [Root.GetLeadTGE] [Root.GetClovesTGE] [Root.GetMercuryTGE] [Root.GetCamelTGE] [Root.GetGunpowderTGE] [Root.GetElephantsTGE] [Root.GetTinTGE] [Root.GetDatesTGE] [Root.GetCheeseTGE] [Root.GetCitrusTGE] [Root.GetSeafoodTGE] [Root.GetCarpetTGE] [Root.GetNutmegTGE] [Root.GetMaizeTGE] [Root.GetPearlsTGE] [Root.GetMetalworkingTGE] [Root.GetExotic_animalsTGE] [Root.GetVanillaTGE] [Root.GetMunitionsTGE] [Root.GetWoodworkingTGE] [Root.GetEbonyTGE] [Root.GetTarTGE] [Root.GetSulfurTGE] [Root.GetLeatherTGE] [Root.GetJewelleryTGE] [Root.GetMaple_syrupTGE] [Root.GetPotatoTGE] [Root.GetSteam_engineTGE] [Root.GetZincTGE] [Root.GetOpticsTGE] [Root.GetCannonTGE] [Root.GetTomatoTGE] [Root.GetChampagneTGE] [Root.GetLlamaTGE] [Root.GetIndigoTGE] [Root.GetSea_turtleTGE] [Root.GetUniformsTGE] [Root.GetMarble_sculptureTGE] [Root.GetCigarsTGE] [Root.GetChocolateTGE] [Root.GetCinnamonTGE] [Root.GetJadeTGE] [Root.GetMilletTGE] [Root.GetExotic_furTGE] [Root.GetString_instrumentsTGE]"
+ GOODS_Marcin_YES: "§GYES§!|§RNO§!\n[Root.GetBeerTGE] [Root.GetApicultureTGE] [Root.GetWhalingTGE] [Root.GetLumberTGE] [Root.GetPalm_oilTGE] [Root.GetSaffronTGE] [Root.GetRiceTGE] [Root.GetOpiumTGE] [Root.GetRumTGE] [Root.GetHorsesTGE] [Root.GetOlive_oilTGE] [Root.GetAmberTGE] [Root.GetMarbleTGE] [Root.GetLeadTGE] [Root.GetClovesTGE] [Root.GetMercuryTGE] [Root.GetCamelTGE] [Root.GetGunpowderTGE] [Root.GetElephantsTGE] [Root.GetTinTGE] [Root.GetDatesTGE] [Root.GetCheeseTGE] [Root.GetCitrusTGE] [Root.GetSeafoodTGE] [Root.GetCarpetTGE] [Root.GetNutmegTGE] [Root.GetMaizeTGE] [Root.GetPearlsTGE] [Root.GetMetalworkingTGE] [Root.GetExotic_animalsTGE] [Root.GetVanillaTGE] [Root.GetMunitionsTGE] [Root.GetWoodworkingTGE] [Root.GetEbonyTGE] [Root.GetTarTGE] [Root.GetSulfurTGE] [Root.GetLeatherTGE] [Root.GetJewelleryTGE] [Root.GetMaple_syrupTGE] [Root.GetPotatoTGE] [Root.GetSteam_engineTGE] [Root.GetZincTGE] [Root.GetOpticsTGE] [Root.GetCannonTGE] [Root.GetTomatoTGE] [Root.GetChampagneTGE] [Root.GetLlamaTGE] [Root.GetIndigoTGE] [Root.GetSea_turtleTGE] [Root.GetUniformsTGE] [Root.GetMarble_sculptureTGE] [Root.GetCigarsTGE] [Root.GetChocolateTGE] [Root.GetCinnamonTGE] [Root.GetJadeTGE] [Root.GetMilletTGE] [Root.GetExotic_furTGE] [Root.GetStristring_instruments"
  marcin_events.1.finish: "Finish Setup" 
  marcin_events.close: "£event_button_red£"
  marcin_events.back: "£event_button_color_red_back£"

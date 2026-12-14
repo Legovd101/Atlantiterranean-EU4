@@ -1,6 +1,6 @@
 #127 - Sardinia
-owner = ROM
-controller = ROM
+owner = SAR
+controller = SAR
 culture = sardinian
 religion = catholic
 base_tax = 3
@@ -13,4 +13,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = SAR

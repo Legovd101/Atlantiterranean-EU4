@@ -1,6 +1,6 @@
 #996 - Innu
-culture = innu
-religion = totemism
+culture = welsh
+religion = briton_pagan
 capital = "Innu"
 trade_goods = unknown
 base_tax = 1
@@ -12,6 +12,6 @@ native_hostileness = 8
 tribal_owner = INN
 discovered_by = north_american
 is_city = no
-add_core = ROM
-owner = ROM
-controller = ROM
+owner = WLS
+controller = WLS
+add_core = WLS

@@ -1,6 +1,6 @@
 #844 - Zapotec
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 culture = zapotek
 religion = nahuatl
 capital = "Zaachila"
@@ -10,4 +10,4 @@ base_production = 2
 base_manpower = 1
 is_city = yes
 discovered_by = mesoamerican
-add_core = ROM
+add_core = AZT

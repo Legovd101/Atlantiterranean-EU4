@@ -1,7 +1,7 @@
 # No previous file for Xicallanco
 culture = chontales
-owner = ROM
-controller = ROM
+owner = LOU
+controller = LOU
 is_city = yes
 religion = mesoamerican_religion
 capital = "Xicallanco"
@@ -16,4 +16,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
-add_core = ROM
+add_core = LOU

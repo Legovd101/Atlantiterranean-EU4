@@ -1,6 +1,6 @@
 #114 - Romagna
-owner = ROM# Ravenna was seized by Venice in 1441
-controller = ROM
+owner = CLI# Ravenna was seized by Venice in 1441
+controller = CLI
 culture = romagnan
 religion = catholic
 base_tax = 4
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = CLI

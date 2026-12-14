@@ -1,6 +1,6 @@
 # - Kasdir
-owner = ROM
-controller = ROM
+owner = MOR
+controller = MOR
 culture = berber
 religion = sunni
 capital = "Kasdir"
@@ -12,4 +12,4 @@ is_city = yes
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = western
-add_core = ROM
+add_core = MOR

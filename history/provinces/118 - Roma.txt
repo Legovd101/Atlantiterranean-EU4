@@ -1,6 +1,6 @@
 #118 - Roma
-owner = ROM
-controller = ROM
+owner = CLI
+controller = CLI
 culture = umbrian
 religion = catholic
 base_tax = 9
@@ -18,5 +18,5 @@ add_province_triggered_modifier = catholic_rome
 add_province_triggered_modifier = non_catholic_rome
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = CLI
 fort_15th = yes

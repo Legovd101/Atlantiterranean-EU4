@@ -1,6 +1,6 @@
 # 91 Hainaut - Principal cities: Mons & Tournai
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 capital = "Mons"
 is_city = yes
 culture = wallonian
@@ -18,4 +18,4 @@ discovered_by = ottoman
 latent_trade_goods = { 
 	coal 
 }
-add_core = ROM
+add_core = THU

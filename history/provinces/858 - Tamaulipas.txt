@@ -1,7 +1,7 @@
 #858 - Tamaulipas
 culture = wastek
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 is_city = yes
 religion = mesoamerican_religion
 capital = "Tamaulipas"
@@ -15,4 +15,4 @@ native_hostileness = 2
 discovered_by = mesoamerican
 discovered_by = mesoamerican
 discovered_by = north_american
-add_core = ROM
+add_core = AZT

@@ -1,7 +1,7 @@
 # No previous file for Chacujal
 culture = highland_mayan
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 is_city = yes
 religion = mesoamerican_religion
 capital = "Chacujal"
@@ -16,4 +16,4 @@ native_size = 5
 native_ferocity = 1
 native_hostileness = 2
 discovered_by = mesoamerican
-add_core = ROM
+add_core = AZT

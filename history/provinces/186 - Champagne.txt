@@ -1,6 +1,6 @@
 # 186 Champagne - Principal cities: Reims
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 capital = "Reims"
 is_city = yes
 culture = cosmopolitan_french
@@ -16,4 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
-add_core = ROM
+add_core = THU

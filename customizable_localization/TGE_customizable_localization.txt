@@ -1044,18 +1044,18 @@ defined_text = {
         
 
 defined_text = {
-    name = GetString_instrumentsTGE
+    name = Getstring_instrumentsTGE
 
     text = {
-        localisation_key = string_GOODS_Marcin_String_instruments
+        localisation_key = string_GOODS_Marcin_string_instruments
         trigger = {
-            NOT = { has_global_flag = No_String_instruments }
+            NOT = { has_global_flag = No_string_instruments }
         }
     }
     text = {
-        localisation_key = string_GOODS_Marcin_String_instruments_NO
+        localisation_key = string_GOODS_Marcin_string_instruments_NO
         trigger = {
-            has_global_flag = No_String_instruments 
+            has_global_flag = No_string_instruments 
         }
     }
 }

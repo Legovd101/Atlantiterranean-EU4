@@ -1,6 +1,6 @@
 # No previous file for Qumarkaj
-owner = ROM
-controller = ROM
+owner = AZT
+controller = AZT
 culture = highland_mayan
 religion = mesoamerican_religion
 capital = "Qumarkaj"
@@ -13,4 +13,4 @@ discovered_by = MAY
 discovered_by = ZAP
 discovered_by = AZT
 discovered_by = mesoamerican
-add_core = ROM
+add_core = AZT

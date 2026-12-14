@@ -1,6 +1,6 @@
 #1750 - Xativa
-owner = ROM#Martí I of Aragon
-controller = ROM
+owner = CAT#Martí I of Aragon
+controller = CAT
 add_core = VAL
 culture = catalan
 religion = catholic
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = CAT

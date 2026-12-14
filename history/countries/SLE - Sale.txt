@@ -6,3 +6,14 @@ technology_group = muslim
 capital = 4363
 fixed_capital = 4363 # Cannot move capital away from this province & no power cost to move to it
 religious_school = maliki_school
+
+1425.7.21 = {
+	monarch = {
+		name = "Xerxes"
+		dynasty = "Spasinid"
+		birth_date = 1392.12.18
+		adm = 2
+		dip = 2
+		mil = 2
+	}
+}

@@ -1,6 +1,6 @@
 # 87 Calais - Principal cities: Calais
-owner = ROM
-controller = ROM
+owner = THU
+controller = THU
 capital = "Calais"
 culture = wallonian
 religion = catholic
@@ -15,5 +15,5 @@ discovered_by = ottoman
 is_city = yes
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = THU
 fort_15th = yes

@@ -1,10 +1,10 @@
 government = republic
 technology_group = western
-primary_culture = castillian
-religion = catholic
+primary_culture = shoshone
+religion = sol_invictus
 capital = 2530
-1810.3.10 = {
-	monarch = {
+1810.3.10 = { 
+	monarch = { 
 		name = "Skipwith"
 		adm = 2
 		dip = 5
@@ -12,3 +12,5 @@ capital = 2530
 		regent = no
 	}
 }
+add_government_reform = 
+government_rank = 1

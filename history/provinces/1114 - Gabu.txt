@@ -1,6 +1,6 @@
 #1114 - Gabu
-owner = ROM
-controller = ROM
+owner = JOL
+controller = JOL
 culture = senegambian
 is_city = yes
 base_manpower = 2
@@ -14,4 +14,4 @@ discovered_by = sub_saharan
 add_local_autonomy = 50
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = JOL

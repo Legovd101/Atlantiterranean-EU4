@@ -1,6 +1,6 @@
 # 4385 Cotentin Peninsula - Principal cities: Cherbourg, Avranches
-owner = ROM
-controller = ROM
+owner = BRI
+controller = BRI
 capital = "Cherbourg"
 is_city = yes
 culture = normand
@@ -16,4 +16,4 @@ discovered_by = ottoman
 add_core = NRM
 extra_cost = 8
 center_of_trade = 1
-add_core = ROM
+add_core = BRI
