@@ -1,5 +1,5 @@
-government = native
-add_government_reform = native_clan_council_reform
+government = theocracy
+add_government_reform = leading_clergy_reform
 add_government_reform = native_land_tradition_reform
 add_government_reform = native_settle_down_reform
 government_rank = 1
@@ -7,4 +7,3 @@ primary_culture = pueblo
 religion = totemism
 technology_group = north_american
 capital = 2494
-

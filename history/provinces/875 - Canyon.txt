@@ -12,3 +12,6 @@ native_hostileness = 1
 # Francisco Vásquez de Coronado
 discovered_by = north_american
 is_city = no
+add_core = APA
+owner = APA
+controller = APA
