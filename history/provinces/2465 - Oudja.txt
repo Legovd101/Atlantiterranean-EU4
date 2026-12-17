@@ -1,8 +1,8 @@
 # - Oujda
 owner = MOR
 controller = MOR
-culture = berber
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Oujda"
 trade_goods = horses
 base_tax = 3

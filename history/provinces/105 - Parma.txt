@@ -2,8 +2,7 @@
 owner = PAR
 controller = PAR
 culture = romagnan
-religion = catholic
-hre = yes
+religion = orthodox
 base_tax = 6
 base_production = 5
 trade_goods = livestock

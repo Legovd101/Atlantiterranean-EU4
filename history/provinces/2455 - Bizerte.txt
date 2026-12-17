@@ -2,7 +2,7 @@
 owner = TUN
 controller = TUN
 culture = tunisian
-religion = sunni
+religion = valentinianism
 capital = "Bizerte"
 trade_goods = saffron
 base_tax = 4

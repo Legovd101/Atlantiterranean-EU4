@@ -1,13 +1,13 @@
 # No previous file for Mani
-culture = yucatec
+culture = novacan
 owner = MAY
 controller = MAY
 is_city = yes
-religion = mesoamerican_religion
+religion = sol_invictus
 capital = "Ceh Pech"
 trade_goods = mercury
-base_tax = 4
-base_production = 4
+base_tax = 2
+base_production = 1
 base_manpower = 1
 add_local_autonomy = 25
 native_size = 5

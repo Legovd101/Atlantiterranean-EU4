@@ -1,7 +1,7 @@
 #2320 - Ras Gharib
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = old_egyptian
 religion = kemetism
 capital = "Ras Gharib"
 trade_goods = apiculture

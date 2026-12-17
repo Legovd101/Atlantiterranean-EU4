@@ -2,11 +2,11 @@
 owner = KID
 controller = KID
 culture = irish
-religion = catholic
+religion = gaelic_pagan
 base_tax = 3
-base_production = 3
+base_production = 6
 trade_goods = lead
-base_manpower = 3
+base_manpower = 4
 capital = "Naas"
 is_city = yes
 add_core = KID

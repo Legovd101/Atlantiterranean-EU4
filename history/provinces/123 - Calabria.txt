@@ -2,7 +2,7 @@
 owner = GRE
 controller = GRE
 culture = griko
-religion = catholic
+religion = orthodox
 base_tax = 2
 base_production = 2
 trade_goods = lead

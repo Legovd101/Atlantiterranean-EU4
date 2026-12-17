@@ -1,8 +1,8 @@
 #231 - Porto
 owner = GAL
 controller = GAL
-culture = portugese
-religion = catholic
+culture = galician
+religion = celtiberian_pagan
 capital = "Porto"
 trade_goods = champagne
 base_tax = 7

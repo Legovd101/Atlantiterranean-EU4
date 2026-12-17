@@ -1,8 +1,8 @@
 # 4757 - Kolubara
-owner = ROM
-controller = ROM
+owner = PRM
+controller = PRM
 culture = serbian
-religion = orthodox
+religion = tengri_pagan_reformed
 capital = "Valjevo"
 trade_goods = grain
 base_tax = 2
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = PRM

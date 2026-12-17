@@ -5,7 +5,6 @@ culture = saxon
 religion = catholic
 capital = "Wittenberg"
 trade_goods = cheese
-hre = yes
 base_tax = 4
 base_production = 4
 base_manpower = 2

@@ -2,7 +2,7 @@
 owner = SLE# Mustapha Sa'd King of Granada
 controller = SLE
 culture = andalucian
-religion = sunni
+religion = sol_invictus
 base_tax = 1
 base_production = 1
 trade_goods = fish

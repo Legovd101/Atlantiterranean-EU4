@@ -1,8 +1,8 @@
 #4752 - Rijeka
-owner = ROM
-controller = ROM
+owner = RMN
+controller = RMN
 culture = croatian
-religion = catholic
+religion = hellenic_pagan
 capital = "Rijeka"
 trade_goods = cloth
 base_tax = 4
@@ -21,4 +21,4 @@ discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
 add_core = DAL
-add_core = ROM
+add_core = RMN

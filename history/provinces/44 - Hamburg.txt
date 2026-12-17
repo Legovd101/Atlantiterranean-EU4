@@ -4,7 +4,6 @@ controller = HAM
 add_core = HAM
 culture = lower_saxon
 religion = catholic
-hre = yes
 base_tax = 7
 base_production = 7
 trade_goods = beer

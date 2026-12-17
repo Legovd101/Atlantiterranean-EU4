@@ -1,8 +1,8 @@
 # - Dahra
 owner = MOR
 controller = MOR
-culture = algerian
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Mostaganem"
 trade_goods = grain
 base_tax = 3

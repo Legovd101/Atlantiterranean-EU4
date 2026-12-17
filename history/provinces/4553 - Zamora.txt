@@ -2,8 +2,8 @@
 owner = GAL#Juan II of Castille
 controller = GAL
 add_core = LON
-culture = leonese
-religion = catholic
+culture = galician
+religion = celtiberian_pagan
 base_tax = 3
 base_production = 3
 trade_goods = gunpowder

@@ -4,7 +4,6 @@ controller = HSA
 add_core = HSA
 culture = lower_saxon
 religion = catholic
-hre = yes
 base_tax = 7
 base_production = 7
 trade_goods = naval_supplies

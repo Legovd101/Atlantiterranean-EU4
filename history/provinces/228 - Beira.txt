@@ -2,7 +2,7 @@
 owner = GAL
 controller = GAL
 culture = portugese
-religion = catholic
+religion = celtiberian_pagan
 capital = "Viseu"
 trade_goods = wine
 base_tax = 4

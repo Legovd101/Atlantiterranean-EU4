@@ -1,8 +1,7 @@
 owner = SWI
 controller = SWI
 culture = occitain
-religion = catholic
-hre = yes
+religion = germanic_pagan
 base_tax = 3
 base_production = 2
 trade_goods = cloth

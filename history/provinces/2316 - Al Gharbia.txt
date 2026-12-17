@@ -1,7 +1,7 @@
 #2316 - Al Gharbia
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = old_egyptian
 religion = coptic
 capital = "Manuf"
 trade_goods = grain

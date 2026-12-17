@@ -2,7 +2,7 @@
 owner = CLI
 controller = CLI
 culture = neapolitan
-religion = catholic
+religion = sol_invictus
 base_tax = 3
 base_production = 2
 trade_goods = olive_oil

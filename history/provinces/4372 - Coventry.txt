@@ -3,12 +3,12 @@
 #Coal
 owner = WLS
 controller = WLS
-culture = welsh
-religion = briton_pagan
-base_tax = 3
-base_production = 3
+culture = brasenican
+religion = sol_invictus
+base_tax = 8
+base_production = 6
 trade_goods = beer
-base_manpower = 2
+base_manpower = 4
 capital = "Coventry"
 is_city = yes
 discovered_by = western

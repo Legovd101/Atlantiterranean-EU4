@@ -1,6 +1,6 @@
 # No previous file for Higuey
 culture = arawak
-religion = animism
+religion = sol_invictus
 capital = "Higuey"
 trade_goods = unknown
 base_tax = 2

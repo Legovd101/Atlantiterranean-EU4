@@ -2,7 +2,7 @@
 owner = SLE
 controller = SLE
 culture = moroccan
-religion = sunni
+religion = sol_invictus
 capital = "Cebta"
 trade_goods = fish
 base_tax = 3

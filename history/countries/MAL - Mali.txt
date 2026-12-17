@@ -1,32 +1,30 @@
 government = monarchy
 add_government_reform = musa_rule
 primary_culture = mali
-religion = sunni
+religion = west_african_pagan
 technology_group = sub_saharan
 unlock_cult = yemoja_cult
 unlock_cult = roog_cult
 unlock_cult = nyame_cult
-capital = 1124	# Niani
+capital = 1124# Niani
 religious_school = maliki_school
-
-change_estate_land_share = {
+change_estate_land_share = { 
 	estate = estate_nobles
 	share = 3
 }
-change_dhimmi_or_church_land_share_effect = {
+change_dhimmi_or_church_land_share_effect = { 
 	share = -10
 }
-change_estate_land_share = {
+change_estate_land_share = { 
 	estate = estate_church
 	share = 7
 }
-
 #Kings of Mali
-1390.1.1 = {
-	every_province = {
+1390.1.1 = { 
+	every_province = { 
 		limit = { 
-			OR = {
-				region = egypt_region 
+			OR = { 
+				region = egypt_region
 				region = maghreb_region
 				region = arabia_region
 				province_id = 4276
@@ -41,8 +39,7 @@ change_estate_land_share = {
 		}
 		ROOT = { discover_province = PREV }
 	}
-
-	monarch = {
+	monarch = { 
 		name = "Mahmud"
 		dynasty = "Keita"
 		dip = 2
@@ -51,9 +48,8 @@ change_estate_land_share = {
 	}
 	add_piety = -0.15
 }
-
-1390.1.1 = {
-	heir = {
+1390.1.1 = { 
+	heir = { 
 		name = "Musa"
 		monarch_name = "Musa III"
 		dynasty = "Keita"
@@ -65,9 +61,8 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
-1430.1.1 = {
-	monarch = {
+1430.1.1 = { 
+	monarch = { 
 		name = "Musa III"
 		dynasty = "Keita"
 		adm = 1
@@ -75,9 +70,8 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
-1430.1.1 = {
-	heir = {
+1430.1.1 = { 
+	heir = { 
 		name = "Uli"
 		monarch_name = "Uli II"
 		dynasty = "Keita"
@@ -89,9 +83,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1450.1.1 = {
-	monarch = {
+1450.1.1 = { 
+	monarch = { 
 		name = "Uli II"
 		dynasty = "Keita"
 		dip = 1
@@ -99,9 +92,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1460.1.1 = {
-	heir = {
+1460.1.1 = { 
+	heir = { 
 		name = "Mamadu"
 		monarch_name = "Mamadu II"
 		dynasty = "Keita"
@@ -113,9 +105,8 @@ change_estate_land_share = {
 		mil = 2
 	}
 }
-
-1481.9.1 = {
-	monarch = {
+1481.9.1 = { 
+	monarch = { 
 		name = "Mamadu II"
 		dynasty = "Keita"
 		dip = 3
@@ -123,9 +114,8 @@ change_estate_land_share = {
 		mil = 2
 	}
 }
-
-1481.9.1 = {
-	heir = {
+1481.9.1 = { 
+	heir = { 
 		name = "Mamadu"
 		monarch_name = "Mamadu III"
 		dynasty = "Keita"
@@ -137,9 +127,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1496.1.1 = {
-	monarch = {
+1496.1.1 = { 
+	monarch = { 
 		name = "Mamadu III"
 		dynasty = "Keita"
 		dip = 3
@@ -147,12 +136,11 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1520.1.1 = {
-	heir = {
+1520.1.1 = { 
+	heir = { 
 		name = "Mamadu"
 		monarch_name = "Mamadu IV"
-		dynasty ="Keita"
+		dynasty = "Keita"
 		birth_Date = 1520.1.1
 		death_date = 1600.1.1
 		claim = 95
@@ -161,9 +149,8 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
-1535.1.1 = {
-	monarch = {
+1535.1.1 = { 
+	monarch = { 
 		name = "Mamadu IV"
 		dynasty = "Keita"
 		dip = 0
@@ -171,12 +158,10 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
 #Mali collapses in 1600, leaving a rump state behind.
 #Unspecified numbers of unknown rulers of Kangaba, chief of the remaining rump states
-
-1660.1.1 = {
-	monarch = {
+1660.1.1 = { 
+	monarch = { 
 		name = "Mama Maghan I"
 		dynasty = "Keita"
 		dip = 1
@@ -184,7 +169,4 @@ change_estate_land_share = {
 		mil = 2
 	}
 }
-
-
-
-
+government_rank = 1

@@ -1,7 +1,7 @@
 #412 - Khuzestan
 owner = ERS
 controller = ERS
-culture = al_iraqiya_arabic
+culture = aramaic
 religion = shiite
 capital = "Ahvaz"
 trade_goods = sugar

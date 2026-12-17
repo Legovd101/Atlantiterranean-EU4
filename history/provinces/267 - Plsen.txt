@@ -6,7 +6,6 @@ capital = "Plzen"
 culture = czech
 religion = catholic
 trade_goods = lumber
-hre = yes
 base_tax = 5
 base_production = 5
 base_manpower = 1

@@ -2,8 +2,7 @@
 owner = MFA
 controller = MFA
 culture = piedmontese
-religion = catholic
-hre = yes
+religion = orthodox
 base_tax = 4
 base_production = 4
 trade_goods = grain

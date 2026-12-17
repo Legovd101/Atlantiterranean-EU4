@@ -144,7 +144,7 @@ niger_region = {
 }
 guinea_region = { 
 	areas = { 
-		benin_area cap_verde_area guinea_coast_area gulf_of_guinea_area futa_jallon_area west_africa_coast_area jolof_area sao_tome_area 
+		benin_area guinea_coast_area gulf_of_guinea_area futa_jallon_area west_africa_coast_area jolof_area sao_tome_area 
 	}
 }
 sahel_region = { 
@@ -406,7 +406,7 @@ central_america_region = {
 }
 carribeans_region = { 
 	areas = { 
-		cuba_area east_cuba_area hispaniola_area dominica_area lucayan_area 
+		cuba_area east_cuba_area hispaniola_area dominica_area lucayan_area cap_verde_area 
 	}
 }
 baltic_sea_region = { 

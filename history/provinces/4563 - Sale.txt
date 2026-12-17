@@ -2,7 +2,7 @@
 owner = SLE
 controller = SLE
 culture = moroccan
-religion = sunni
+religion = sol_invictus
 capital = "Sale"
 trade_goods = grain
 base_tax = 4

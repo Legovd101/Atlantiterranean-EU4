@@ -2,12 +2,12 @@
 #Leicestershire+Rutland+Northamptonshire
 owner = WLS
 controller = WLS
-culture = english
-religion = catholic
+culture = welsh
+religion = briton_pagan
 base_tax = 2
-base_production = 2
+base_production = 3
 trade_goods = apiculture
-base_manpower = 2
+base_manpower = 3
 capital = "Leicester"
 is_city = yes
 discovered_by = western

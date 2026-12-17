@@ -1,8 +1,8 @@
 #335 - Melilla
 owner = MOR
 controller = MOR
-culture = berber
-religion = sunni
+culture = moroccan
+religion = sol_invictus
 capital = "Melilla"
 trade_goods = fish
 base_tax = 3

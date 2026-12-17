@@ -1,9 +1,8 @@
 #107 - Brescia
 owner = MON# From 1426
 controller = MON
-culture = lombard
-religion = catholic
-hre = yes
+culture = croatian
+religion = slavic_pagan
 base_tax = 5
 base_production = 5
 trade_goods = cloth

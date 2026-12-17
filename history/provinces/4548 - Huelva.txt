@@ -1,8 +1,8 @@
 #218 - Badajoz
 owner = MOR#Juan II of Castille
 controller = MOR
-culture = andalucian
-religion = catholic
+culture = berber
+religion = hellenic_pagan
 base_tax = 3
 base_production = 3
 trade_goods = copper

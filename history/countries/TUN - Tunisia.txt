@@ -1,27 +1,25 @@
 government = monarchy
 add_government_reform = barbary_sultanate_reform
 primary_culture = tunisian
-religion = sunni
+religion = valentinianism
 technology_group = muslim
-capital = 341	# Tunis
-fixed_capital = 341 # Cannot move capital away from this province & no power cost to move to it
+capital = 341# Tunis
+fixed_capital = 341# Cannot move capital away from this province & no power cost to move to it
 religious_school = maliki_school
-
-change_estate_land_share = {
+change_estate_land_share = { 
 	estate = estate_nobles
 	share = 10
 }
-change_estate_land_share = {
+change_estate_land_share = { 
 	estate = estate_church
 	share = -20
 }
-change_estate_land_share = {
+change_estate_land_share = { 
 	estate = estate_burghers
 	share = 10
 }
-
-1435.9.18 = {
-	monarch = {
+1435.9.18 = { 
+	monarch = { 
 		name = "'Uthman"
 		dynasty = "Hafsid"
 		adm = 1
@@ -29,9 +27,8 @@ change_estate_land_share = {
 		mil = 3
 	}
 }
-
-1435.9.18 = {
-	heir = {
+1435.9.18 = { 
+	heir = { 
 		name = "Yahyâ"
 		monarch_name = "Yahyâ III"
 		dynasty = "Hafsid"
@@ -43,9 +40,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1488.1.1 = {
-	monarch = {
+1488.1.1 = { 
+	monarch = { 
 		name = "Yahyâ III"
 		dynasty = "Hafsid"
 		adm = 2
@@ -53,9 +49,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1488.1.1 = {
-	heir = {
+1488.1.1 = { 
+	heir = { 
 		name = "'Abd al-Mu'min"
 		monarch_name = "'Abd al-Mu'min"
 		dynasty = "Hafsid"
@@ -67,9 +62,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1489.1.1 = {
-	monarch = {
+1489.1.1 = { 
+	monarch = { 
 		name = "'Abd al-Mu'min"
 		dynasty = "Hafsid"
 		adm = 0
@@ -77,9 +71,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1489.1.1 = {
-	heir = {
+1489.1.1 = { 
+	heir = { 
 		name = "Zakariyâ'"
 		monarch_name = "Zakariyâ II"
 		dynasty = "Hafsid"
@@ -91,9 +84,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1490.10.15 = {
-	monarch = {
+1490.10.15 = { 
+	monarch = { 
 		name = "Zakariyâ' II"
 		dynasty = "Hafsid"
 		adm = 1
@@ -101,9 +93,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1490.10.15 = {
-	heir = {
+1490.10.15 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad V"
 		dynasty = "Hafsid"
@@ -115,9 +106,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1494.5.17 = {
-	monarch = {
+1494.5.17 = { 
+	monarch = { 
 		name = "Muhammad V"
 		dynasty = "Hafsid"
 		adm = 3
@@ -125,9 +115,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1494.5.17 = {
-	heir = {
+1494.5.17 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad V"
 		dynasty = "Hafsid"
@@ -139,9 +128,8 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
-1526.1.1 = {
-	monarch = {
+1526.1.1 = { 
+	monarch = { 
 		name = "Muhammad VI"
 		dynasty = "Hafsid"
 		adm = 0
@@ -149,9 +137,8 @@ change_estate_land_share = {
 		mil = 0
 	}
 }
-
-1526.1.1 = {
-	heir = {
+1526.1.1 = { 
+	heir = { 
 		name = "Ahmad"
 		monarch_name = "Ahmad III"
 		dynasty = "Hafsid"
@@ -162,30 +149,27 @@ change_estate_land_share = {
 		dip = 2
 		mil = 2
 		leader = { 
-			name = "Ahmad III"	
-			type = general	
-	
-			fire = 3	
-			shock = 2	
-			manuever = 3	
-			siege = 0 
+			name = "Ahmad III"
+			type = general
+			fire = 3
+			shock = 2
+			manuever = 3
+			siege = 0
 		}
 	}
 }
-
-1542.1.1 = {
-	monarch = {
+1542.1.1 = { 
+	monarch = { 
 		name = "Ahmad III"
 		dynasty = "Hafsid"
 		adm = 2
 		dip = 2
 		mil = 2
-		leader = { name = "Ahmad III"	type = general	fire = 3	shock = 2	manuever = 3	siege = 0 }
+		leader = { name = "Ahmad III" type = general fire = 3 shock = 2 manuever = 3 siege = 0 }
 	}
 }
-
-1542.1.1 = {
-	heir = {
+1542.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad VII"
 		dynasty = "Hafsid"
@@ -197,9 +181,8 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-1573.1.1 = {
-	monarch = {
+1573.1.1 = { 
+	monarch = { 
 		name = "Muhammad VII"
 		dynasty = "Hafsid"
 		adm = 3
@@ -207,11 +190,9 @@ change_estate_land_share = {
 		mil = 1
 	}
 }
-
-
 #Pasha of Tunis
-1587.1.1 = {
-	monarch = {
+1587.1.1 = { 
+	monarch = { 
 		name = "Muhammed"
 		dynasty = "Muhammadid"
 		adm = 2
@@ -220,11 +201,9 @@ change_estate_land_share = {
 	}
 	government_rank = 1
 }
-
 #Deys of Tunis
-
-1590.1.1 = {
-	monarch = {
+1590.1.1 = { 
+	monarch = { 
 		name = "Ibrahim"
 		dynasty = "Rodesi"
 		adm = 1
@@ -232,12 +211,11 @@ change_estate_land_share = {
 		mil = 3
 	}
 	government = republic
-add_government_reform = noble_elite_reform
-set_legacy_government = noble_republic
+	add_government_reform = noble_elite_reform
+	set_legacy_government = noble_republic
 }
-
-1592.1.1 = {
-	monarch = {
+1592.1.1 = { 
+	monarch = { 
 		name = "Moussa"
 		dynasty = "Moussadid"
 		adm = 2
@@ -245,9 +223,8 @@ set_legacy_government = noble_republic
 		mil = 2
 	}
 }
-
-1593.1.1 = {
-	monarch = {
+1593.1.1 = { 
+	monarch = { 
 		name = "Uthman"
 		dynasty = "Uthmanid"
 		adm = 4
@@ -255,9 +232,8 @@ set_legacy_government = noble_republic
 		mil = 3
 	}
 }
-
-1610.1.1 = {
-	monarch = {
+1610.1.1 = { 
+	monarch = { 
 		name = "Yusuf"
 		dynasty = "Uthmanid"
 		adm = 3
@@ -265,10 +241,9 @@ set_legacy_government = noble_republic
 		mil = 3
 	}
 }
-
 #Beys of Tunis - Muradids
-1628.1.1 = {
-	monarch = {
+1628.1.1 = { 
+	monarch = { 
 		name = "Murad I"
 		dynasty = "Muradid"
 		adm = 4
@@ -276,11 +251,10 @@ set_legacy_government = noble_republic
 		mil = 3
 	}
 	government = monarchy
-add_government_reform = autocracy_reform
+	add_government_reform = autocracy_reform
 }
-
-1628.1.1 = {
-	heir = {
+1628.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad I"
 		dynasty = "Muradid"
@@ -292,9 +266,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1631.1.1 = {
-	monarch = {
+1631.1.1 = { 
+	monarch = { 
 		name = "Muhammad I"
 		dynasty = "Muradid"
 		adm = 2
@@ -302,9 +275,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1631.1.1 = {
-	heir = {
+1631.1.1 = { 
+	heir = { 
 		name = "Murad"
 		monarch_name = "Murad II"
 		dynasty = "Muradid"
@@ -316,9 +288,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1662.1.1 = {
-	monarch = {
+1662.1.1 = { 
+	monarch = { 
 		name = "Murad II"
 		dynasty = "Muradid"
 		adm = 2
@@ -326,9 +297,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1662.1.1 = {
-	heir = {
+1662.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad II"
 		dynasty = "Muradid"
@@ -340,9 +310,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1675.1.1 = {
-	monarch = {
+1675.1.1 = { 
+	monarch = { 
 		name = "Muhammad II"
 		dynasty = "Muradid"
 		adm = 3
@@ -350,9 +319,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1675.6.1 = {
-	monarch = {
+1675.6.1 = { 
+	monarch = { 
 		name = "Ali I"
 		dynasty = "Muradid"
 		adm = 0
@@ -360,9 +328,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1675.9.1 = {
-	monarch = {
+1675.9.1 = { 
+	monarch = { 
 		name = "Muhammad III"
 		dynasty = "Muradid"
 		adm = 1
@@ -370,9 +337,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1675.12.1 = {
-	monarch = {
+1675.12.1 = { 
+	monarch = { 
 		name = "Muhammad II"
 		dynasty = "Muradid"
 		adm = 3
@@ -380,9 +346,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1676.1.1 = {
-	monarch = {
+1676.1.1 = { 
+	monarch = { 
 		name = "Ali I"
 		dynasty = "Muradid"
 		adm = 2
@@ -390,9 +355,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1676.1.1 = {
-	heir = {
+1676.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad el-Hafsi"
 		dynasty = "Muradid"
@@ -404,9 +368,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1688.1.1 = {
-	monarch = {
+1688.1.1 = { 
+	monarch = { 
 		name = "Muhammad el-Hafsi"
 		dynasty = "Muradid"
 		adm = 1
@@ -414,9 +377,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1688.12.1 = {
-	monarch = {
+1688.12.1 = { 
+	monarch = { 
 		name = "Muhammad II"
 		dynasty = "Muradid"
 		adm = 3
@@ -424,9 +386,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1688.12.1 = {
-	heir = {
+1688.12.1 = { 
+	heir = { 
 		name = "Ramadan"
 		monarch_name = "Ramadan"
 		dynasty = "Muradid"
@@ -438,9 +399,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1695.1.1 = {
-	monarch = {
+1695.1.1 = { 
+	monarch = { 
 		name = "Ramadan"
 		dynasty = "Muradid"
 		adm = 1
@@ -448,9 +408,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1695.1.1 = {
-	heir = {
+1695.1.1 = { 
+	heir = { 
 		name = "Murad"
 		monarch_name = "Murad III"
 		dynasty = "Muradid"
@@ -462,9 +421,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1698.1.1 = {
-	monarch = {
+1698.1.1 = { 
+	monarch = { 
 		name = "Murad III"
 		dynasty = "Muradid"
 		adm = 2
@@ -472,9 +430,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1698.1.1 = {
-	heir = {
+1698.1.1 = { 
+	heir = { 
 		name = "Ibrahim"
 		monarch_name = "Ibrahim"
 		dynasty = "Muradid"
@@ -486,9 +443,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1702.1.1 = {
-	monarch = {
+1702.1.1 = { 
+	monarch = { 
 		name = "Ibrahim"
 		dynasty = "Muradid"
 		adm = 3
@@ -496,9 +452,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1702.1.1 = {
-	heir = {
+1702.1.1 = { 
+	heir = { 
 		name = "Umar"
 		monarch_name = "Umar"
 		dynasty = "Muradid"
@@ -510,9 +465,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1705.1.1 = {
-	monarch = {
+1705.1.1 = { 
+	monarch = { 
 		name = "Umar"
 		dynasty = "Muradid"
 		adm = 2
@@ -520,10 +474,9 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
 #Beys of Tunis - Husainid
-1705.6.15 = {
-	monarch = {
+1705.6.15 = { 
+	monarch = { 
 		name = "Husayn"
 		dynasty = "Husainid"
 		adm = 1
@@ -531,9 +484,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1705.6.15 = {
-	heir = {
+1705.6.15 = { 
+	heir = { 
 		name = "Abu"
 		monarch_name = "Abu"
 		dynasty = "Husainid"
@@ -545,9 +497,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1735.9.7 = {
-	monarch = {
+1735.9.7 = { 
+	monarch = { 
 		name = "Abu"
 		dynasty = "Husainid"
 		adm = 1
@@ -555,9 +506,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1735.9.7 = {
-	heir = {
+1735.9.7 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad"
 		dynasty = "Husainid"
@@ -569,9 +519,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1756.9.22 = {
-	monarch = {
+1756.9.22 = { 
+	monarch = { 
 		name = "Muhammad"
 		dynasty = "Husainid"
 		adm = 2
@@ -579,9 +528,8 @@ add_government_reform = autocracy_reform
 		mil = 3
 	}
 }
-
-1756.9.22 = {
-	heir = {
+1756.9.22 = { 
+	heir = { 
 		name = "Ali"
 		monarch_name = "Ali"
 		dynasty = "Husainid"
@@ -593,9 +541,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1759.2.12 = {
-	monarch = {
+1759.2.12 = { 
+	monarch = { 
 		name = "Ali"
 		dynasty = "Husainid"
 		adm = 4
@@ -603,9 +550,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1759.5.26 = {
-	heir = {
+1759.5.26 = { 
+	heir = { 
 		name = "Hammuda"
 		monarch_name = "Hammuda"
 		dynasty = "Husainid"
@@ -617,9 +563,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1782.5.26 = {
-	monarch = {
+1782.5.26 = { 
+	monarch = { 
 		name = "Hammuda"
 		dynasty = "Husainid"
 		adm = 2
@@ -627,9 +572,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1784.3.5 = {
-	heir = {
+1784.3.5 = { 
+	heir = { 
 		name = "Uthman"
 		monarch_name = "Uthman"
 		dynasty = "Husainid"
@@ -641,9 +585,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1814.9.15 = {
-	monarch = {
+1814.9.15 = { 
+	monarch = { 
 		name = "Uthman"
 		dynasty = "Husainid"
 		adm = 1
@@ -651,9 +594,8 @@ add_government_reform = autocracy_reform
 		mil = 1
 	}
 }
-
-1814.12.20 = {
-	monarch = {
+1814.12.20 = { 
+	monarch = { 
 		name = "Mahmud"
 		dynasty = "Husainid"
 		adm = 2
@@ -661,9 +603,8 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
-
-1814.12.20 = {
-	heir = {
+1814.12.20 = { 
+	heir = { 
 		name = "Husayn"
 		monarch_name = "Husayn II"
 		dynasty = "Husainid"
@@ -675,3 +616,4 @@ add_government_reform = autocracy_reform
 		mil = 2
 	}
 }
+government_rank = 1

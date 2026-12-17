@@ -1,17 +1,16 @@
 # 129 - Krain
-owner = ROM
-controller = ROM
+owner = RMN
+controller = RMN
 add_core = CLI
 add_core = STY
 culture = slovene
-religion = catholic
+religion = hellenic_pagan
 base_tax = 4
 base_production = 4
 trade_goods = mercury
 base_manpower = 2
 capital = "Laibach"
 is_city = yes
-hre = yes
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
@@ -21,4 +20,4 @@ discovered_by = CRI
 discovered_by = GOL
 discovered_by = AST
 discovered_by = QAS
-add_core = ROM
+add_core = RMN

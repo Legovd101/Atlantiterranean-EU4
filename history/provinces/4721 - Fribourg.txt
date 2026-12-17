@@ -1,10 +1,9 @@
 owner = SWI
 controller = SWI
 culture = swiss
-religion = catholic
+religion = germanic_pagan
 capital = "Fribourg"
 trade_goods = cheese
-hre = yes
 base_tax = 3
 base_production = 3
 base_manpower = 2

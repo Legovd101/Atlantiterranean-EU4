@@ -1,10 +1,10 @@
 #1113 - Cayor
 owner = JOL
 controller = JOL
-culture = senegambian
+culture = bifurcanian
 is_city = yes
 base_manpower = 2
-religion = shamanism#Fetishism
+religion = sol_invictus#Fetishism
 capital = "Mboul"
 trade_goods = slaves
 base_tax = 3

@@ -1,9 +1,8 @@
 #117 - Siena
 owner = SER
 controller = SER
-culture = tuscan
-religion = catholic
-hre = yes
+culture = serbian
+religion = slavic_pagan
 base_tax = 8
 base_production = 8
 trade_goods = mercury

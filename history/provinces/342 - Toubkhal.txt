@@ -2,7 +2,7 @@
 owner = MOR
 controller = MOR
 culture = moroccan
-religion = sunni
+religion = sol_invictus
 capital = "Rabat"
 trade_goods = olive_oil
 base_tax = 4

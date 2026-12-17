@@ -2,11 +2,11 @@
 owner = ULS
 controller = ULS
 culture = irish
-religion = catholic
-base_tax = 3
-base_production = 3
+religion = gaelic_pagan
+base_tax = 4
+base_production = 4
 trade_goods = grain
-base_manpower = 2
+base_manpower = 8
 capital = "Carrickfergus"
 is_city = yes
 add_core = ULS

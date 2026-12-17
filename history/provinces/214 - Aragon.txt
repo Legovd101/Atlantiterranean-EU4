@@ -1,8 +1,8 @@
 #214 - Aragón
 owner = NAV# Alfons V of Aragon
 controller = NAV
-culture = aragonese
-religion = catholic
+culture = basque
+religion = sol_invictus
 base_tax = 5
 base_production = 5
 trade_goods = cloth

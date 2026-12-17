@@ -1,7 +1,7 @@
 #4319 - Isna
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = old_egyptian
 religion = kemetism
 capital = "Isna"
 trade_goods = livestock

@@ -2,7 +2,7 @@
 owner = ADU#Enrique III of Castille
 controller = ADU
 culture = andalucian
-religion = catholic
+religion = sol_invictus
 base_tax = 3
 base_production = 4
 trade_goods = olive_oil

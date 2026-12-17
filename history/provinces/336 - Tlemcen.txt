@@ -1,8 +1,8 @@
 #336 - Tlemcen
 owner = MOR
 controller = MOR
-culture = berber
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Tlemcen"
 trade_goods = carpet
 base_tax = 5

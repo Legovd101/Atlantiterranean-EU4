@@ -1,6 +1,6 @@
 #2201 - Alania
-owner = HUN
-controller = HUN
+owner = BUL
+controller = BUL
 culture = circassian
 religion = orthodox
 capital = "Dzaudzhikau"
@@ -14,4 +14,4 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = HUN
+add_core = BUL

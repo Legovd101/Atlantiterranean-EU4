@@ -1,5 +1,5 @@
-owner = ROM
-controller = ROM
+owner = BYZ
+controller = BYZ
 culture = greek
 religion = orthodox
 capital = "Corinth"
@@ -16,4 +16,3 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = ROM

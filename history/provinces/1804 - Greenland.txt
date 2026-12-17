@@ -1,2 +1,9 @@
 #1804 - Greenland
 is_city = no
+base_tax = 5
+base_manpower = 6
+base_production = 8
+culture = norwegian
+add_core = NOR
+owner = NOR
+controller = NOR

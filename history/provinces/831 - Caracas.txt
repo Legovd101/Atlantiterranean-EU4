@@ -1,10 +1,10 @@
 #831 - Caracas
-culture = carib
+culture = bifurcanian
 discovered_by = south_american
-religion = animism
+religion = sol_invictus
 capital = "Caracas"
 trade_goods = unknown
-base_tax = 1
+base_tax = 2
 base_production = 2
 base_manpower = 1
 native_size = 25

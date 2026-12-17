@@ -1,8 +1,8 @@
 #1855 - Sidon
 owner = LEB
 controller = LEB
-culture = al_suryah_arabic
-religion = orthodox
+culture = phoenician
+religion = hellenic_pagan
 capital = "Sayda"
 trade_goods = lumber
 base_tax = 5

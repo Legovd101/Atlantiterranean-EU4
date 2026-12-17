@@ -1,8 +1,8 @@
 #2313 - Antioch
 owner = SYR
 controller = SYR
-culture = al_suryah_arabic
-religion = orthodox
+culture = cappadocian_greek
+religion = valentinianism
 capital = "Antakya"
 trade_goods = cloth
 base_tax = 4

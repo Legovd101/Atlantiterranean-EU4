@@ -1,9 +1,8 @@
 #110 - Trent
 owner = MON
 controller = MON
-culture = venetian
-religion = catholic
-hre = yes
+culture = croatian
+religion = slavic_pagan
 base_tax = 4
 base_production = 3
 trade_goods = lumber

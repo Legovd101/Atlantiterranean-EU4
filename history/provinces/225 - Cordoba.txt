@@ -1,8 +1,8 @@
 #225 - Córdoba
 owner = ADU#Juan II of Castille
 controller = ADU
-culture = andalucian
-religion = catholic
+culture = berber
+religion = sol_invictus
 base_tax = 4
 base_production = 4
 trade_goods = grain

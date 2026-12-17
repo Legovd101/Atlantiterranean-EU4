@@ -1,8 +1,8 @@
 #224 - Andalucía
 owner = MOR#Juan II of Castille
 controller = MOR
-culture = andalucian
-religion = catholic
+culture = berber
+religion = hellenic_pagan
 base_tax = 6
 base_production = 6
 trade_goods = wine

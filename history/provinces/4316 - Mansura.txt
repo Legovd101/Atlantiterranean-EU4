@@ -1,7 +1,7 @@
 #4316 - Mansura
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = greek
 religion = coptic
 capital = "Mansura"
 trade_goods = grain

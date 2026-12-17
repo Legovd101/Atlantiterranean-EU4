@@ -1,6 +1,6 @@
 # No previous file for Yaquimo
 culture = arawak
-religion = animism
+religion = sol_invictus
 capital = "Yaquimo"
 trade_goods = unknown
 base_tax = 2

@@ -2,11 +2,11 @@
 owner = TRY
 controller = TRY
 culture = irish
-religion = catholic
-base_tax = 2
-base_production = 2
+religion = gaelic_pagan
+base_tax = 4
+base_production = 3
 trade_goods = fish
-base_manpower = 1
+base_manpower = 6
 capital = "Donegal"
 is_city = yes
 add_core = TRY

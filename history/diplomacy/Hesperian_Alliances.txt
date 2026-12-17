@@ -1,0 +1,25 @@
+# Povitanian Limes
+
+dependency = {
+	subject_type = "hereditary_pronoia_subject_type"
+	first = POW
+	second = COO
+	start_date = 1399.1.1
+	end_date = 1499.1.1
+}
+
+dependency = {
+	subject_type = "hereditary_pronoia_subject_type"
+	first = POW
+	second = SAT
+	start_date = 1399.1.1
+	end_date = 1499.1.1
+}
+
+dependency = {
+	subject_type = "hereditary_pronoia_subject_type"
+	first = POW
+	second = CIA
+	start_date = 1399.1.1
+	end_date = 1499.1.1
+}

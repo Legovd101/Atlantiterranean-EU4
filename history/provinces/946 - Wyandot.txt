@@ -14,3 +14,4 @@ is_city = no
 add_core = ERI
 owner = ERI
 controller = ERI
+hre = yes

@@ -1,8 +1,8 @@
 #118 - Roma
 owner = CLI
 controller = CLI
-culture = umbrian
-religion = catholic
+culture = slovene
+religion = slavic_pagan
 base_tax = 9
 base_production = 9
 trade_goods = paper

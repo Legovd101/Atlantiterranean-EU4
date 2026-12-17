@@ -1,8 +1,8 @@
 #337 - Oran
 owner = MOR
 controller = MOR
-culture = algerian
-religion = sunni
+culture = moroccan
+religion = sol_invictus
 capital = "Oran"
 trade_goods = citrus
 base_tax = 3

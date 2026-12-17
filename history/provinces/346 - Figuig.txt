@@ -1,8 +1,8 @@
 #346 - Tafilalt
 owner = MOR
 controller = MOR
-culture = moroccan
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Tafilalt"
 trade_goods = gold
 base_tax = 4

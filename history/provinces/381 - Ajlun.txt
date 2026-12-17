@@ -1,8 +1,8 @@
 #381 - Ajlun
 owner = SYR
 controller = SYR
-culture = al_suryah_arabic
-religion = orthodox
+culture = aramaic
+religion = valentinianism
 capital = "Ajlun"
 trade_goods = olive_oil
 base_tax = 2

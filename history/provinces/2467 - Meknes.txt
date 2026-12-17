@@ -1,8 +1,8 @@
 # - Meknes
 owner = MOR
 controller = MOR
-culture = moroccan
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Meknes"
 trade_goods = carpet
 base_tax = 4

@@ -1,7 +1,7 @@
 #2311 - Samawah
 owner = IRQ
 controller = IRQ
-culture = al_iraqiya_arabic
+culture = aramaic
 religion = shiite
 capital = "Najaf"
 trade_goods = camel

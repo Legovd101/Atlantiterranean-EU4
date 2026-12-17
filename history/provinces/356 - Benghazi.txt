@@ -1,7 +1,7 @@
 #356 - Cyrenaica
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = greek
 religion = kemetism
 capital = "Benghazi"
 trade_goods = livestock

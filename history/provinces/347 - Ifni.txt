@@ -1,8 +1,8 @@
 #347 - Ifni
 owner = MOR
 controller = MOR
-culture = berber
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Sidi Ifni"
 trade_goods = fish
 base_tax = 1

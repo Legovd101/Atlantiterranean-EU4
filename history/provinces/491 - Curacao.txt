@@ -1,6 +1,6 @@
 #491 - Curacao
-culture = arawak
-religion = animism
+culture = carthaginian
+religion = canaanite
 capital = "Curacao"
 trade_goods = unknown
 base_tax = 3

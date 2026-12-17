@@ -1,7 +1,7 @@
 # - Touggourt
 owner = FZA
 controller = FZA
-culture = algerian
+culture = berber
 religion = sunni
 capital = "Touggourt"
 trade_goods = spices

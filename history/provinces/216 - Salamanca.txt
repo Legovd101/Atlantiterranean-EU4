@@ -2,8 +2,8 @@
 owner = ADU#Juan II of Castille
 controller = ADU
 add_core = LON
-culture = leonese
-religion = catholic
+culture = castillian
+religion = sol_invictus
 base_tax = 4
 base_production = 4
 trade_goods = tin

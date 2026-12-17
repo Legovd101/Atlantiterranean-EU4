@@ -5,7 +5,6 @@ add_core = STE
 culture = pommeranian
 religion = catholic
 trade_goods = lumber
-hre = yes
 base_tax = 5
 base_production = 4
 base_manpower = 3

@@ -1,8 +1,8 @@
 #223 - Granada
 owner = MOR# Mustapha Sa'd King of Granada
 controller = MOR
-culture = andalucian
-religion = sunni
+culture = berber
+religion = sol_invictus
 base_tax = 6
 base_production = 4
 trade_goods = silk

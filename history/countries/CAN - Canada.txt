@@ -1,5 +1,7 @@
 government = republic
 technology_group = western
-religion = protestant
-primary_culture = english
-capital = 991	# Ottawa
+religion = sol_invictus
+primary_culture = brasenican
+capital = 2578
+add_government_reform = 
+government_rank = 1

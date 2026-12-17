@@ -1,5 +1,4 @@
 # No previous file for Wahpekute
-tribal_owner = SIO
 culture = dakota
 religion = totemism
 capital = "Wahpekute"

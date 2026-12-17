@@ -2,8 +2,7 @@
 owner = MAN
 controller = MAN
 culture = romagnan
-religion = catholic
-hre = yes
+religion = orthodox
 base_tax = 8
 base_production = 8
 trade_goods = horses

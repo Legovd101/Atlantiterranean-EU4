@@ -1,7 +1,7 @@
 #2326 - Bardiyah
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = greek
 religion = kemetism
 capital = "Bardiyah"
 trade_goods = dates

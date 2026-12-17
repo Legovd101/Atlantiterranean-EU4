@@ -10,7 +10,6 @@ trade_goods = beer
 base_manpower = 2
 capital = "Bamberg"
 is_city = yes
-hre = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim

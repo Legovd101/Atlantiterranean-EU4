@@ -1,8 +1,8 @@
 #145 - Morea
-owner = ROM
-controller = ROM
+owner = BYZ
+controller = BYZ
 culture = greek
-religion = orthodox
+religion = hellenic_pagan
 capital = "Mystras"
 trade_goods = wine
 base_tax = 3
@@ -16,5 +16,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
 add_local_autonomy = 25#held by pretty-independent despots of morea
-add_core = ROM
+add_core = BYZ
 fort_15th = yes

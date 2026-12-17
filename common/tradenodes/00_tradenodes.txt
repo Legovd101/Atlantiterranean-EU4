@@ -1846,15 +1846,15 @@ ivory_coast={
 	color={
 		236 188 167 
 	}
-	outgoing={
-		name="carribean_trade"
-		path={
-			1467 1468 1579 1577 1576 1522 1520 1519 1517 1516 
-		}
-		control={
-			2586.000000 786.000000 
-		}
-	}
+	# outgoing={
+	# 	name="carribean_trade"
+	# 	path={
+	# 		1467 1468 1579 1577 1576 1522 1520 1519 1517 1516 
+	# 	}
+	# 	control={
+	# 		2586.000000 786.000000 
+	# 	}
+	# }
 	outgoing={
 		name="amazonas_node"
 		path={

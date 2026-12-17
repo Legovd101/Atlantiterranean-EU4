@@ -2,8 +2,8 @@
 owner = FKN
 controller = FKN
 capital = "Calais"
-culture = wallonian
-religion = catholic
+culture = gallian
+religion = hellenic_pagan
 base_tax = 5
 base_production = 5
 trade_goods = seafood

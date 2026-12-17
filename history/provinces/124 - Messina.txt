@@ -1,8 +1,8 @@
 #124 - Messina
 owner = GRE
 controller = GRE
-culture = griko
-religion = catholic
+culture = sicilian
+religion = sol_invictus
 base_tax = 6
 base_production = 6
 trade_goods = citrus

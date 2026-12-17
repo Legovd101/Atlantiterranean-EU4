@@ -1,8 +1,8 @@
 #232 - Bragança
 owner = GAL
 controller = GAL
-culture = portugese
-religion = catholic
+culture = galician
+religion = celtiberian_pagan
 capital = "Bragança"
 trade_goods = wine
 base_tax = 5

@@ -2,7 +2,7 @@
 owner = VEN
 controller = VEN
 culture = neapolitan
-religion = catholic
+religion = sol_invictus
 base_tax = 2
 base_production = 3
 trade_goods = livestock

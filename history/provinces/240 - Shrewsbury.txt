@@ -2,12 +2,12 @@
 #Shropshire, Herefordshire, Worcestershire
 owner = QUE
 controller = QUE
-culture = english
-religion = catholic
+culture = brasenican
+religion = sol_invictus
 base_tax = 3
-base_production = 3
+base_production = 6
 trade_goods = lead
-base_manpower = 2
+base_manpower = 4
 capital = "Shrewsbury"
 is_city = yes
 discovered_by = western

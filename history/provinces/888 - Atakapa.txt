@@ -1,5 +1,5 @@
 #888 - Atakapa
-culture = caddo
+culture = avian
 religion = totemism
 capital = "Atakapa"
 trade_goods = unknown

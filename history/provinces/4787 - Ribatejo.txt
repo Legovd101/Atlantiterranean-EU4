@@ -1,8 +1,8 @@
 #4787 - Ribatejo
 owner = MOR
 controller = MOR
-culture = portugese
-religion = catholic
+culture = greek
+religion = hellenic_pagan
 capital = "Santarém"
 trade_goods = citrus
 base_tax = 4

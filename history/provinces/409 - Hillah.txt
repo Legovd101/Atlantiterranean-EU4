@@ -1,7 +1,7 @@
 #409 - Karbala
 owner = IRQ
 controller = IRQ
-culture = al_iraqiya_arabic
+culture = aramaic
 religion = shiite
 capital = "Karbala"
 trade_goods = wool

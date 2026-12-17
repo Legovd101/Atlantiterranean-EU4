@@ -1,8 +1,8 @@
 #3002 - Southern part of Vrhbosna + some lands in modern Serbia
-owner = ROM# Part of the Bosnian kingdom
-controller = ROM
+owner = BOS# Part of the Bosnian kingdom
+controller = BOS
 culture = bosnian
-religion = orthodox
+religion = bosnian_church
 capital = "Visoki"
 trade_goods = silver
 base_tax = 2
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ROM
+add_core = BOS

@@ -1,8 +1,8 @@
 #835 - Panama 
-culture = muisca
+culture = pompeian
 discovered_by = south_american
 discovered_by = MCA
-religion = animism
+religion = sol_invictus
 capital = "Panama"
 trade_goods = unknown
 base_tax = 1

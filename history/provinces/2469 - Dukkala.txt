@@ -1,8 +1,8 @@
 # - Abda
 owner = MOR
 controller = MOR
-culture = moroccan
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Mazzagan"
 trade_goods = olive_oil
 base_tax = 2

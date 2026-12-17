@@ -1,8 +1,8 @@
 #4732 - Terracina
 owner = CLI
 controller = CLI
-culture = umbrian
-religion = catholic
+culture = slovene
+religion = slavic_pagan
 base_tax = 3
 base_production = 3
 trade_goods = fish

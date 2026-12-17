@@ -1,6 +1,6 @@
 # No previous file for Magua
 culture = arawak
-religion = animism
+religion = sol_invictus
 capital = "Magua"
 trade_goods = unknown
 base_tax = 2

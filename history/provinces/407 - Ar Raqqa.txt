@@ -1,7 +1,7 @@
 #407 - Ar-Raqqah
 owner = SYR
 controller = SYR
-culture = al_suryah_arabic
+culture = aramaic
 religion = orthodox
 capital = "Ar Rakkah"
 trade_goods = livestock

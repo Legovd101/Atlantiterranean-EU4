@@ -14,3 +14,7 @@ native_ferocity = 1
 native_hostileness = 4
 discovered_by = north_american
 is_city = no
+add_core = HWK
+owner = HWK
+controller = HWK
+hre = yes

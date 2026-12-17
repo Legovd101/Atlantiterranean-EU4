@@ -1,7 +1,7 @@
 #2309 - Sinjar
 owner = IRQ
 controller = IRQ
-culture = al_iraqiya_arabic
+culture = aramaic
 religion = sunni
 capital = "Sindjar"
 trade_goods = sugar

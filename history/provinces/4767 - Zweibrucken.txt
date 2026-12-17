@@ -1,7 +1,7 @@
 # 4767 - Zweibrücken
 capital = "Zweibrücken"
 culture = welsh
-religion = catholic
+religion = hellenic_pagan
 trade_goods = cloth
 owner = ENG
 base_tax = 3
@@ -9,7 +9,6 @@ base_production = 3
 base_manpower = 2
 is_city = yes
 controller = ENG
-hre = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim

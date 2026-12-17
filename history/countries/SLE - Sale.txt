@@ -1,11 +1,10 @@
 government = monarchy
-add_government_reform = iqta
+add_government_reform = byzantine_autocracy_reform
 primary_culture = moroccan
-religion = sunni
+religion = coptic
 technology_group = muslim
-capital = 4363
-fixed_capital = 4363 # Cannot move capital away from this province & no power cost to move to it
-religious_school = maliki_school
+capital = 1751
+fixed_capital = 1751 # Cannot move capital away from this province & no power cost to move to it
 
 1425.7.21 = {
 	monarch = {
@@ -13,7 +12,7 @@ religious_school = maliki_school
 		dynasty = "Spasinid"
 		birth_date = 1392.12.18
 		adm = 2
-		dip = 2
-		mil = 2
+		dip = 5
+		mil = 6
 	}
 }

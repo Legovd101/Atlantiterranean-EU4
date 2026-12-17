@@ -10,7 +10,6 @@ trade_goods = champagne
 base_manpower = 6
 capital = "Wien"
 is_city = yes
-hre = yes
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL

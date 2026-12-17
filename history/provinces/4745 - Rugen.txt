@@ -5,7 +5,6 @@ add_core = RUG
 add_core = WOL
 culture = pommeranian
 religion = catholic
-hre = yes
 base_tax = 2
 base_production = 1
 trade_goods = fish

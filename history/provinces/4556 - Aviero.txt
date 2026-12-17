@@ -2,7 +2,7 @@
 owner = GAL
 controller = GAL
 culture = portugese
-religion = catholic
+religion = celtiberian_pagan
 capital = "Aveiro"
 trade_goods = salt
 base_tax = 4

@@ -1,7 +1,7 @@
 #1761 - Pfalz
 capital = "Worms"
 culture = welsh
-religion = catholic
+religion = hellenic_pagan
 trade_goods = wine
 owner = ENG
 base_tax = 4
@@ -9,7 +9,6 @@ base_production = 4
 base_manpower = 2
 is_city = yes
 controller = ENG
-hre = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim

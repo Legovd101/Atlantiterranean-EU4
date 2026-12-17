@@ -2,7 +2,7 @@
 owner = FZA
 controller = FZA
 culture = tunisian
-religion = sunni
+religion = valentinianism
 capital = "Sfax"
 trade_goods = olive_oil
 base_tax = 3

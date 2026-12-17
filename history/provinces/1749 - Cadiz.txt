@@ -2,7 +2,7 @@
 owner = SLE#Enrique III of Castille
 controller = SLE
 culture = andalucian
-religion = catholic
+religion = hellenic_pagan
 base_tax = 5
 base_production = 4
 trade_goods = naval_supplies

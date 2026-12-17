@@ -1,8 +1,8 @@
 # 4750 - Krujë, Tirana, central Albania
-owner = ROM
-controller = ROM
+owner = HUN
+controller = HUN
 culture = albanian
-religion = orthodox
+religion = sethianism
 capital = "Krujë"
 trade_goods = wool
 base_tax = 2
@@ -18,5 +18,5 @@ discovered_by = muslim
 discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
-add_core = ROM
+add_core = HUN
 fort_15th = yes

@@ -1,17 +1,15 @@
 government = tribal
 add_government_reform = tribal_despotism
 primary_culture = dagomba
-religion = shamanism #Fetishism
+religion = west_african_pagan#Fetishism
 technology_group = sub_saharan
 unlock_cult = yemoja_cult
 unlock_cult = roog_cult
 unlock_cult = nyame_cult
-capital = 2256 #Yendi
-
-
+capital = 2256#Yendi
 #Rulers
-1442.1.1 = {
-	monarch = {
+1442.1.1 = { 
+	monarch = { 
 		name = "Bierigudeera"
 		dynasty = "Naa"
 		DIP = 2
@@ -19,9 +17,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1454.1.1 = {
-	monarch = {
+1454.1.1 = { 
+	monarch = { 
 		name = "Darigudeera"
 		dynasty = "Naa"
 		DIP = 2
@@ -29,9 +26,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1469.1.1 = {
-	monarch = {
+1469.1.1 = { 
+	monarch = { 
 		name = "Zolgu"
 		dynasty = "Naa"
 		DIP = 2
@@ -39,9 +35,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1486.1.1 = {
-	monarch = {
+1486.1.1 = { 
+	monarch = { 
 		name = "Zongma"
 		dynasty = "Naa"
 		DIP = 2
@@ -49,9 +44,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1506.1.1 = {
-	monarch = {
+1506.1.1 = { 
+	monarch = { 
 		name = "Ningmitooni"
 		dynasty = "Naa"
 		DIP = 2
@@ -59,11 +53,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-
-
-1514.1.1 = {
-	monarch = {
+1514.1.1 = { 
+	monarch = { 
 		name = "Dimani"
 		dynasty = "Naa"
 		DIP = 2
@@ -71,9 +62,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1527.1.1 = {
-	monarch = {
+1527.1.1 = { 
+	monarch = { 
 		name = "Yanzoe"
 		dynasty = "Naa"
 		DIP = 2
@@ -81,9 +71,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1543.1.1 = {
-	monarch = {
+1543.1.1 = { 
+	monarch = { 
 		name = "Darizegu"
 		dynasty = "Naa"
 		DIP = 2
@@ -91,9 +80,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1554.1.1 = {
-	monarch = {
+1554.1.1 = { 
+	monarch = { 
 		name = "Luro"
 		dynasty = "Naa"
 		DIP = 2
@@ -101,9 +89,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1570.1.1 = {
-	monarch = {
+1570.1.1 = { 
+	monarch = { 
 		name = "Titugri"
 		dynasty = "Naa"
 		DIP = 2
@@ -111,9 +98,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1589.1.1 = {
-	monarch = {
+1589.1.1 = { 
+	monarch = { 
 		name = "Zagli"
 		dynasty = "Naa"
 		DIP = 2
@@ -121,9 +107,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1609.1.1 = {
-	monarch = {
+1609.1.1 = { 
+	monarch = { 
 		name = "Zokuli"
 		dynasty = "Naa"
 		DIP = 2
@@ -131,9 +116,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1627.1.1 = {
-	monarch = {
+1627.1.1 = { 
+	monarch = { 
 		name = "Gungobili"
 		dynasty = "Naa"
 		DIP = 2
@@ -141,9 +125,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1648.1.1 = {
-	monarch = {
+1648.1.1 = { 
+	monarch = { 
 		name = "Zangina"
 		dynasty = "Naa"
 		DIP = 4
@@ -151,9 +134,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 } #Recorded to be a very successful trader
-
-1677.1.1 = {
-	monarch = {
+1677.1.1 = { 
+	monarch = { 
 		name = "Andani Sigli"
 		dynasty = "Naa"
 		DIP = 2
@@ -161,9 +143,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1687.1.1 = {
-	monarch = {
+1687.1.1 = { 
+	monarch = { 
 		name = "Binbiegu"
 		dynasty = "Naa"
 		DIP = 2
@@ -171,9 +152,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1700.1.1 = {
-	monarch = {
+1700.1.1 = { 
+	monarch = { 
 		name = "Gariba"
 		dynasty = "Naa"
 		DIP = 2
@@ -181,9 +161,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1720.1.1 = {
-	monarch = {
+1720.1.1 = { 
+	monarch = { 
 		name = "Nasalan Ziblim"
 		dynasty = "Naa"
 		DIP = 2
@@ -191,9 +170,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1735.1.1 = {
-	monarch = {
+1735.1.1 = { 
+	monarch = { 
 		name = "Ziblim"
 		dynasty = "Naa"
 		DIP = 2
@@ -201,10 +179,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-
-1740.1.1 = {
-	monarch = {
+1740.1.1 = { 
+	monarch = { 
 		name = "Ziblim Kulunku"
 		dynasty = "Naa"
 		DIP = 2
@@ -212,9 +188,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1760.1.1 = {
-	monarch = {
+1760.1.1 = { 
+	monarch = { 
 		name = "Andani II Jangbariga"
 		dynasty = "Naa"
 		DIP = 2
@@ -222,9 +197,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-1778.1.1 = {
-	monarch = {
+1778.1.1 = { 
+	monarch = { 
 		name = "Suman Zoli"
 		dynasty = "Naa"
 		DIP = 2
@@ -232,11 +206,8 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
-
-
-
-1799.1.1 = {
-	monarch = {
+1799.1.1 = { 
+	monarch = { 
 		name = "Yakubu"
 		dynasty = "Naa"
 		DIP = 2
@@ -244,3 +215,4 @@ capital = 2256 #Yendi
 		MIL = 2
 	}
 }
+government_rank = 1

@@ -1,6 +1,6 @@
 #2208 - Terek
-owner = HUN
-controller = HUN
+owner = BUL
+controller = BUL
 culture = dagestani
 religion = sunni
 capital = "Mozdok"
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = HUN
+add_core = BUL

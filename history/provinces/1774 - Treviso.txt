@@ -2,7 +2,7 @@
 owner = MON
 controller = MON
 culture = venetian
-religion = catholic
+religion = sol_invictus
 base_tax = 7
 base_production = 7
 trade_goods = paper

@@ -2,7 +2,7 @@
 owner = SYR
 controller = SYR
 culture = bedouin_arabic
-religion = orthodox
+religion = valentinianism
 capital = "Al Karak"
 trade_goods = dates
 base_tax = 1

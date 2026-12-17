@@ -1,8 +1,8 @@
 #229 - Baixo Alentejo
 owner = MOR
 controller = MOR
-culture = portugese
-religion = catholic
+culture = berber
+religion = hellenic_pagan
 capital = "Beja"
 trade_goods = olive_oil
 base_tax = 3

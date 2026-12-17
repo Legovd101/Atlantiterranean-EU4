@@ -1,8 +1,8 @@
 #227 - Estremadura
 owner = MOR
 controller = MOR
-culture = portugese
-religion = catholic
+culture = greek
+religion = hellenic_pagan
 capital = "Lisboa"
 trade_goods = seafood
 base_tax = 6

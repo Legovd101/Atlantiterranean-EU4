@@ -1,5 +1,7 @@
 government = republic
 technology_group = western
-primary_culture = english #the lack of Jamaican culture is presumably an oversight by the developers
-religion = catholic
+primary_culture = moroccan#the lack of Jamaican culture is presumably an oversight by the developers
+religion = sol_invictus
 capital = 487
+add_government_reform = 
+government_rank = 1

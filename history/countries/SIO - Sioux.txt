@@ -11,12 +11,3 @@ federation = {
 	members = { WCY LAK }
 }
 
-1444.11.11 = {
-	monarch = {
-		name = "Native Council"
-		adm = 3
-		dip = 3
-		mil = 3
-		regent = yes
-	}
-}

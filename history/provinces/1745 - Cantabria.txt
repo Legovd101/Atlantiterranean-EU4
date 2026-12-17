@@ -2,8 +2,8 @@
 owner = ASU#Enrique III of Castille
 controller = ASU
 add_core = ASU
-culture = castillian
-religion = catholic
+culture = leonese
+religion = adoptianist
 base_tax = 3
 base_production = 3
 trade_goods = naval_supplies

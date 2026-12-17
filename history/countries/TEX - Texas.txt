@@ -1,5 +1,7 @@
 government = republic
 technology_group = western
-religion = protestant
-primary_culture = american
+religion = totemism
+primary_culture = avian
 capital = 888
+add_government_reform = 
+government_rank = 1

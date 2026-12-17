@@ -3,7 +3,6 @@ controller = NSA
 add_core = NSA
 capital = "Wiesbaden"
 trade_goods = copper
-hre = yes
 culture = hessian
 religion = catholic
 base_tax = 3

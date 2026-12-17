@@ -2,12 +2,12 @@
 #Includes Cambridgeshire+Huntingdonshire+Bedfordshire
 owner = WLS
 controller = WLS
-culture = welsh
-religion = briton_pagan
+culture = brasenican
+religion = sol_invictus
 base_tax = 3
 base_production = 3
 trade_goods = cloth
-base_manpower = 2
+base_manpower = 4
 capital = "Cambridge"
 is_city = yes
 seat_in_parliament = yes

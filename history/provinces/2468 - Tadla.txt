@@ -1,8 +1,8 @@
 # - Tadla
 owner = MOR
 controller = MOR
-culture = moroccan
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Tadla"
 trade_goods = copper
 base_tax = 3

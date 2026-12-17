@@ -2,7 +2,7 @@
 owner = NAP
 controller = NAP
 culture = griko
-religion = catholic
+religion = sol_invictus
 base_tax = 8
 base_production = 8
 trade_goods = grain

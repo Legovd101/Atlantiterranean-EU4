@@ -2,12 +2,12 @@
 #Includes Suffolk
 owner = WLS
 controller = WLS
-culture = welsh
-religion = briton_pagan
+culture = brasenican
+religion = sol_invictus
 base_tax = 4
-base_production = 4
+base_production = 3
 trade_goods = beer
-base_manpower = 2
+base_manpower = 6
 capital = "Norwich"
 is_city = yes
 discovered_by = western

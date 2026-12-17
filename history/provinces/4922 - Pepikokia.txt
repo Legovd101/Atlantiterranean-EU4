@@ -14,3 +14,4 @@ is_city = no
 add_core = POT
 owner = POT
 controller = POT
+hre = yes

@@ -1,8 +1,8 @@
 #408 - Basra
 owner = BSR
 controller = BSR
-culture = al_iraqiya_arabic
-religion = shiite
+culture = greek
+religion = mandeaism
 capital = "Basra"
 trade_goods = salt
 base_tax = 3

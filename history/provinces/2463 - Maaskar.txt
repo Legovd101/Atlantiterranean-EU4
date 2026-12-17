@@ -1,8 +1,8 @@
 # - Kasdir
 owner = MOR
 controller = MOR
-culture = berber
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Kasdir"
 trade_goods = apiculture
 base_tax = 1

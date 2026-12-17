@@ -1,5 +1,5 @@
 # No previous file for Cotoname
-culture = chichimecan
+culture = wastek
 religion = animism
 capital = "Cotoname"
 trade_goods = unknown

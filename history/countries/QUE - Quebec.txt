@@ -1,5 +1,8 @@
 government = republic
-religion = catholic
-primary_culture = quebecois
+religion = sol_invictus
+primary_culture = brasenican
 technology_group = western
-capital = 986	# Quebec city
+capital = 994
+add_government_reform = 
+government_rank = 1
+add_government_reform = 

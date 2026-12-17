@@ -1,6 +1,6 @@
 #2800 - Kosti
 culture = nubian
-religion = shamanism#Fetishism
+religion = west_african_pagan#Fetishism
 capital = "Kosti"
 native_size = 50
 native_ferocity = 4

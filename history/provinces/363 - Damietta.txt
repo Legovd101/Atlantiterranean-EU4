@@ -1,7 +1,7 @@
 #363 - Diamientia
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = greek
 religion = coptic
 capital = "Dumyat"
 trade_goods = rice

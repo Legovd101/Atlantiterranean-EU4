@@ -1,7 +1,7 @@
 #4317 - Buhaira
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = old_egyptian
 religion = kemetism
 capital = "Damanhur"
 trade_goods = gunpowder

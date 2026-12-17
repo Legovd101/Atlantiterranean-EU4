@@ -1,7 +1,7 @@
 #2315 - Suez
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = old_egyptian
 religion = coptic
 capital = "Suweis"
 trade_goods = horses

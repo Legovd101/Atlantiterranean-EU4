@@ -1,8 +1,8 @@
 #230 - Algarve
 owner = MOR
 controller = MOR
-culture = portugese
-religion = catholic
+culture = greek
+religion = hellenic_pagan
 capital = "Faro"
 trade_goods = seafood
 base_tax = 3

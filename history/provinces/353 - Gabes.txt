@@ -2,7 +2,7 @@
 owner = FZA
 controller = FZA
 culture = tunisian
-religion = sunni
+religion = valentinianism
 capital = "Tataouine"
 trade_goods = dates
 base_tax = 1

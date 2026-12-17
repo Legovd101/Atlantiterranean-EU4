@@ -1,8 +1,8 @@
 #125 - Palermo
 owner = GRE
 controller = GRE
-culture = griko
-religion = catholic
+culture = sicilian
+religion = sol_invictus
 base_tax = 5
 base_production = 5
 trade_goods = olive_oil

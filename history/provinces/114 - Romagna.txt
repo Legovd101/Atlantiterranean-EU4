@@ -1,8 +1,8 @@
 #114 - Romagna
 owner = SER# Ravenna was seized by Venice in 1441
 controller = SER
-culture = romagnan
-religion = catholic
+culture = serbian
+religion = slavic_pagan
 base_tax = 4
 base_production = 5
 trade_goods = gunpowder

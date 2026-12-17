@@ -1,8 +1,8 @@
 #337 - Oran
 owner = MOR
 controller = MOR
-culture = algerian
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Mers el Kebir"
 trade_goods = gunpowder
 base_tax = 3

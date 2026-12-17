@@ -2,7 +2,7 @@
 owner = MOR#Juan II of Castille
 controller = MOR
 culture = andalucian
-religion = catholic
+religion = hellenic_pagan
 base_tax = 3
 base_production = 3
 trade_goods = olive_oil

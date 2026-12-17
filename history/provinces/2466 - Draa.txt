@@ -1,8 +1,8 @@
 # - Draa
 owner = MOR
 controller = MOR
-culture = moroccan
-religion = sunni
+culture = tuareg
+religion = west_african_pagan
 capital = "Tagmadert"
 trade_goods = spices#Dates
 base_tax = 4

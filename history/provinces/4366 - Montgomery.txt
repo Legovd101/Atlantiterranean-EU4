@@ -2,11 +2,11 @@
 owner = QUE
 controller = QUE
 culture = welsh
-religion = catholic
-base_tax = 1
-base_production = 1
+religion = sol_invictus
+base_tax = 3
+base_production = 7
 trade_goods = iron
-base_manpower = 1
+base_manpower = 3
 capital = "Montgomery"
 is_city = yes
 add_core = WLS

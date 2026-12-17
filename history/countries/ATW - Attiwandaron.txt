@@ -1,8 +1,6 @@
 # No previous file for Attiwandaron
-
-
-government = native
-add_government_reform = native_clan_council_reform
+government = monarchy
+add_government_reform = feudalism_reform
 add_government_reform = native_martial_tradition_reform
 add_government_reform = native_settle_down_reform
 government_rank = 1
@@ -10,9 +8,8 @@ primary_culture = tionontate
 religion = totemism
 technology_group = north_american
 capital = 987
-
-1444.11.11 = {
-	monarch = {
+1444.11.11 = { 
+	monarch = { 
 		name = "Native Council"
 		adm = 3
 		dip = 3

@@ -1,7 +1,7 @@
 #357 - Libya
 owner = EGY
 controller = EGY
-culture = al_misr_arabic
+culture = greek
 religion = kemetism
 capital = "Derna"
 trade_goods = livestock

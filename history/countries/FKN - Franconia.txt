@@ -1,6 +1,7 @@
 government = monarchy
 add_government_reform = feudalism_reform
 technology_group = western
-religion = catholic
+religion = germanic_pagan
 primary_culture = franconian
-capital = 67	# Nurnberg
+capital = 1865
+government_rank = 1

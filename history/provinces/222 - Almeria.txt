@@ -1,8 +1,8 @@
 #222 - Almería
 owner = MOR#Mustapha Sa'd King of Granada
 controller = MOR
-culture = andalucian
-religion = sunni
+culture = berber
+religion = sol_invictus
 base_tax = 2
 base_production = 2
 trade_goods = lead

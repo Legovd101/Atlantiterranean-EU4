@@ -1,9 +1,8 @@
 #116 - Firenze
 owner = SER
 controller = SER
-culture = tuscan
-religion = catholic
-hre = yes
+culture = serbian
+religion = slavic_pagan
 base_tax = 10
 base_production = 12
 trade_goods = wine

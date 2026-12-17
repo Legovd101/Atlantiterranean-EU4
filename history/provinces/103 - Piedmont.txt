@@ -2,8 +2,7 @@
 owner = SZO
 controller = SZO
 culture = piedmontese
-religion = catholic
-hre = yes
+religion = sol_invictus
 base_tax = 7
 base_production = 7
 trade_goods = wine

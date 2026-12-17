@@ -1,8 +1,8 @@
 #214 - Teruel
 owner = NAV# Alfons V of Aragon
 controller = NAV
-culture = aragonese
-religion = catholic
+culture = berber
+religion = hellenic_pagan
 base_tax = 3
 base_production = 3
 trade_goods = saffron

@@ -1,8 +1,8 @@
 #1746 - Burgos
 owner = NAV#Juan II of Castille
 controller = NAV
-culture = castillian
-religion = catholic
+culture = basque
+religion = iberian_pagan
 base_tax = 3
 base_production = 3
 trade_goods = cloth

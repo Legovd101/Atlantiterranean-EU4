@@ -2,7 +2,7 @@
 owner = VEN
 controller = VEN
 culture = albanian
-religion = orthodox
+religion = sethianism
 capital = "Vlorë"
 trade_goods = wool#or salt
 base_tax = 2

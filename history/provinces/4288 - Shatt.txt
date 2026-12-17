@@ -1,8 +1,8 @@
 # - Cezair i-Arab -> al-Qurna, Zihiya, Rahmaniya
 owner = BSR
 controller = BSR
-culture = al_iraqiya_arabic
-religion = sunni
+culture = aramaic
+religion = mandeaism
 capital = "al-Qurna"
 trade_goods = spices#Dates
 base_tax = 2

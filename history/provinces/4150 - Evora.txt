@@ -1,8 +1,8 @@
 #4150 - Alto Alentejo
 owner = MOR
 controller = MOR
-culture = portugese
-religion = catholic
+culture = andalucian
+religion = hellenic_pagan
 capital = "Évora"
 trade_goods = zinc
 base_tax = 3

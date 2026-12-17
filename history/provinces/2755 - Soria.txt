@@ -2,7 +2,7 @@
 owner = ADU#Juan II of Castille
 controller = ADU
 culture = castillian
-religion = catholic
+religion = sol_invictus
 base_tax = 2
 base_production = 2
 trade_goods = lumber

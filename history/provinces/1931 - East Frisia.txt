@@ -2,7 +2,7 @@
 owner = ENG
 controller = ENG
 culture = frisian
-religion = catholic
+religion = germanic_pagan
 capital = "Emden"
 trade_goods = salt
 base_tax = 2

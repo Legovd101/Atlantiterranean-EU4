@@ -1,7 +1,7 @@
 #4398 - Ayntab
 owner = SYR
 controller = SYR
-culture = turkish
+culture = armenian
 religion = orthodox
 capital = "Ayntab"
 trade_goods = wool
