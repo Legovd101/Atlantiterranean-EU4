@@ -1,7 +1,7 @@
 #364 - Gaza
 owner = EGY
 controller = EGY
-culture = gallian
+culture = judaean
 religion = coptic
 capital = "Gazzah"
 trade_goods = saffron

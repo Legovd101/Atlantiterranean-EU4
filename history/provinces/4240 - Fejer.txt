@@ -1,8 +1,8 @@
 #4240 - Fejér (Fejér + Veszprém + Györ + parts of Komárom)
 owner = SLO
 controller = SLO
-culture = hungarian
-religion = catholic
+culture = slovak
+religion = slavic_pagan
 capital = "Fehérvár"
 trade_goods = cheese
 base_tax = 3

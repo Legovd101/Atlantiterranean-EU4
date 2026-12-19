@@ -1,7 +1,7 @@
 #4313 - Kangiri
 owner = NOV
 controller = NOV
-culture = pontic_greek
+culture = novgorodian
 religion = bogomilist
 capital = "Kangiri"
 trade_goods = cheese

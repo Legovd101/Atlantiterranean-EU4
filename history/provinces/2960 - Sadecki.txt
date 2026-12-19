@@ -1,8 +1,8 @@
 #262 - Sadecki
-owner = TEU
-controller = TEU
-culture = polish
-religion = catholic
+owner = KRA
+controller = KRA
+culture = schlesian
+religion = slavic_pagan
 capital = "Nowy Sacz"
 base_tax = 6
 base_production = 6
@@ -18,4 +18,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = TEU
+add_core = KRA

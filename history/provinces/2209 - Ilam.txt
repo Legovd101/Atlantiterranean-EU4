@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = kurdish
-religion = shiite
+religion = zoroastrian
 capital = "Ilam"
 trade_goods = wool
 base_tax = 2

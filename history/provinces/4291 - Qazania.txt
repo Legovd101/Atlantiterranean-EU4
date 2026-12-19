@@ -1,8 +1,8 @@
 #4391 - Qazaniya
 owner = ERS
 controller = ERS
-culture = aramaic
-religion = sunni
+culture = mandaean
+religion = zoroastrian
 capital = "Qazaniya"
 trade_goods = cotton
 base_tax = 3

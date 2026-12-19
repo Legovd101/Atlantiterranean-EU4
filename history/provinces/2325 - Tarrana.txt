@@ -1,7 +1,7 @@
 #2325 - Tarrana
 owner = EGY
 controller = EGY
-culture = old_egyptian
+culture = lower_egyptian
 religion = kemetism
 capital = "Marsa Matruh"
 trade_goods = dates

@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = khorasani
-religion = sunni
+religion = mahayana
 capital = "Herat"
 trade_goods = saffron
 base_tax = 5

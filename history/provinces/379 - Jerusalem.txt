@@ -1,8 +1,8 @@
 #379 - Judea
 owner = KOJ
 controller = KOJ
-culture = gallian
-religion = orthodox
+culture = judaean
+religion = coptic
 capital = "Al Quds"
 trade_goods = olive_oil
 base_tax = 5

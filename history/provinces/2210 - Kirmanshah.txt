@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = luri
-religion = sunni
+religion = nestorian
 capital = "Kirmanshah"
 trade_goods = cloth
 base_tax = 2

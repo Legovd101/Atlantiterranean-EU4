@@ -1,6 +1,6 @@
 #2954 - Djerba
-owner = TUN
-controller = TUN
+owner = VEN
+controller = VEN
 culture = tunisian
 religion = valentinianism
 capital = "Djerba"
@@ -16,5 +16,5 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = TUN
+add_core = VEN
 fort_15th = yes

@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = persian
-religion = shiite
+religion = manichean
 capital = "Kashan"
 trade_goods = silk
 base_tax = 3

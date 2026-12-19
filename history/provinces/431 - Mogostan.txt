@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = gulf_arabic
-religion = sunni
+religion = nestorian
 capital = "Gamrun"
 trade_goods = spices
 base_tax = 4

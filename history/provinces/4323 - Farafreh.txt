@@ -1,7 +1,7 @@
 #4323 - Farafreh
 owner = EGY
 controller = EGY#Local Badawin in control
-culture = old_egyptian
+culture = upper_egyptian
 religion = kemetism
 capital = "Farafreh"
 is_city = yes

@@ -1,7 +1,7 @@
 #361 - Cairo
 owner = EGY
 controller = EGY
-culture = old_egyptian
+culture = lower_egyptian
 religion = kemetism
 capital = "Al Qahira"
 trade_goods = carpet

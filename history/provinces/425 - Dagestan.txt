@@ -1,8 +1,8 @@
 #425 - Dagestan
 owner = BUL
 controller = BUL
-culture = dagestani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Derbent"
 trade_goods = fish
 base_tax = 3

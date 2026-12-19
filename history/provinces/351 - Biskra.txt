@@ -2,7 +2,7 @@
 owner = TUN
 controller = TUN
 culture = berber
-religion = sunni
+religion = west_african_pagan
 capital = "Biskra"
 trade_goods = apiculture
 base_tax = 1

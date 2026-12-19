@@ -2,13 +2,11 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = hessian
-religion = catholic
+religion = germanic_pagan
 technology_group = western
-capital = 1762	# Kassel
-
-
-1376.1.1 = {
-	monarch = {
+capital = 1762# Kassel
+1376.1.1 = { 
+	monarch = { 
 		name = "Hermann II"
 		dynasty = "von Hessen"
 		birth_date = 1341.1.1
@@ -17,9 +15,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1402.2.6 = {
-	heir = {
+1402.2.6 = { 
+	heir = { 
 		name = "Ludwig"
 		monarch_name = "Ludwig I"
 		dynasty = "von Hessen"
@@ -31,9 +28,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1413.1.1 = {
-	monarch = {
+1413.1.1 = { 
+	monarch = { 
 		name = "Ludwig I"
 		dynasty = "von Hessen"
 		birth_date = 1402.2.6
@@ -46,9 +42,8 @@ capital = 1762	# Kassel
 	add_ruler_personality = midas_touched_personality
 	add_ruler_personality = lawgiver_personality
 }
-
-1433.9.8 = {
-	queen = {
+1433.9.8 = { 
+	queen = { 
 		country_of_origin = SAX
 		name = "Anna"
 		dynasty = "von Wettin"
@@ -60,9 +55,8 @@ capital = 1762	# Kassel
 		mil = 1
 	}
 }
-
-1438.9.7 = {
-	heir = {
+1438.9.7 = { 
+	heir = { 
 		name = "Ludwig"
 		monarch_name = "Ludwig II"
 		dynasty = "von Hessen"
@@ -74,9 +68,8 @@ capital = 1762	# Kassel
 		mil = 0
 	}
 }
-
-1458.1.18 = {
-	monarch = {
+1458.1.18 = { 
+	monarch = { 
 		name = "Ludwig II"
 		dynasty = "von Hessen"
 		birth_date = 1438.9.7
@@ -85,9 +78,8 @@ capital = 1762	# Kassel
 		mil = 0
 	}
 }
-
-1466.7.4 = {
-	heir = {
+1466.7.4 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm I"
 		dynasty = "von Hessen"
@@ -99,9 +91,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1471.11.9 = {
-	monarch = {
+1471.11.9 = { 
+	monarch = { 
 		name = "Wilhelm I"
 		dynasty = "von Hessen"
 		birth_date = 1466.7.4
@@ -110,9 +101,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1471.11.9 = {
-	heir = {
+1471.11.9 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm II"
 		dynasty = "von Hessen"
@@ -124,9 +114,8 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
-1493.6.4 = {
-	monarch = {
+1493.6.4 = { 
+	monarch = { 
 		name = "Wilhelm II"
 		dynasty = "von Hessen"
 		birth_date = 1469.4.29
@@ -135,9 +124,8 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
-1504.11.13 = {
-	heir = {
+1504.11.13 = { 
+	heir = { 
 		name = "Philipp"
 		monarch_name = "Philipp I"
 		dynasty = "von Hessen"
@@ -149,9 +137,8 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1509.7.12 = {
-	monarch = {
+1509.7.12 = { 
+	monarch = { 
 		name = "Philipp I"
 		dynasty = "von Hessen"
 		birth_date = 1504.11.13
@@ -160,13 +147,10 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1510.1.1 = { leader = {	name = "Philipp"               	type = general	fire = 3	shock = 4	manuever = 4	siege = 0	death_date = 1560.1.1 } }
-
+1510.1.1 = { leader = { name = "Philipp" type = general fire = 3 shock = 4 manuever = 4 siege = 0 death_date = 1560.1.1 } }
 1527.1.1 = { religion = protestant }
-
-1532.6.24 = {
-	heir = {
+1532.6.24 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm IV"
 		dynasty = "von Hessen-Kassel"
@@ -178,11 +162,9 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
 1567.1.1 = { capital = 1762 }
-
-1567.3.30 = {
-	monarch = {
+1567.3.30 = { 
+	monarch = { 
 		name = "Wilhelm IV"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1532.6.24
@@ -191,9 +173,8 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
-1572.5.25 = {
-	heir = {
+1572.5.25 = { 
+	heir = { 
 		name = "Moritz"
 		monarch_name = "Moritz"
 		dynasty = "von Hessen-Kassel"
@@ -205,9 +186,8 @@ capital = 1762	# Kassel
 		mil = 0
 	}
 }
-
-1592.8.26 = {
-	monarch = {
+1592.8.26 = { 
+	monarch = { 
 		name = "Moritz"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1572.5.25
@@ -216,9 +196,8 @@ capital = 1762	# Kassel
 		mil = 0
 	}
 }
-
-1602.2.13 = {
-	heir = {
+1602.2.13 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm V"
 		dynasty = "von Hessen-Kassel"
@@ -230,15 +209,12 @@ capital = 1762	# Kassel
 		mil = 1
 	}
 }
-
-1608.5.14 = {
+1608.5.14 = { 
 	join_league = protestant
 }
-
-1621.1.1 = { leader = {	name = "Eberstein"             	type = general	fire = 3	shock = 2	manuever = 3	siege = 0	death_date = 1651.1.1 } }
-
-1627.3.18 = {
-	monarch = {
+1621.1.1 = { leader = { name = "Eberstein" type = general fire = 3 shock = 2 manuever = 3 siege = 0 death_date = 1651.1.1 } }
+1627.3.18 = { 
+	monarch = { 
 		name = "Wilhelm V"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1602.2.13
@@ -247,9 +223,8 @@ capital = 1762	# Kassel
 		mil = 1
 	}
 }
-
-1629.5.23 = {
-	heir = {
+1629.5.23 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm VI"
 		dynasty = "von Hessen-Kassel"
@@ -261,9 +236,8 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
-1637.9.22 = {
-	monarch = {
+1637.9.22 = { 
+	monarch = { 
 		name = "Wilhelm VI"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1629.5.23
@@ -272,13 +246,11 @@ capital = 1762	# Kassel
 		mil = 3
 	}
 }
-
-1648.10.24 = {
+1648.10.24 = { 
 	leave_league = protestant
 }
-
-1651.6.21 = {
-	heir = {
+1651.6.21 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm VII"
 		dynasty = "von Hessen-Kassel"
@@ -290,9 +262,8 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1663.7.17 = {
-	monarch = {
+1663.7.17 = { 
+	monarch = { 
 		name = "Wilhem VII"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1651.6.21
@@ -301,9 +272,8 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1663.7.17 = {
-	heir = {
+1663.7.17 = { 
+	heir = { 
 		name = "Karl"
 		monarch_name = "Karl"
 		dynasty = "von Hessen-Kassel"
@@ -315,9 +285,8 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1670.9.22 = {
-	monarch = {
+1670.9.22 = { 
+	monarch = { 
 		name = "Karl"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1654.8.3
@@ -326,9 +295,8 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-1676.4.28 = {
-	heir = {
+1676.4.28 = { 
+	heir = { 
 		name = "Fredrik"
 		monarch_name = "Fredrik I"
 		dynasty = "von Hesse-Kassel"
@@ -340,27 +308,21 @@ capital = 1762	# Kassel
 		mil = 4
 	}
 }
-
-
-1690.1.1 = { leader = {	name = "von Darmstadt"         	type = general	fire = 3	shock = 2	manuever = 3	siege = 2	death_date = 1730.1.1 } }
-
+1690.1.1 = { leader = { name = "von Darmstadt" type = general fire = 3 shock = 2 manuever = 3 siege = 2 death_date = 1730.1.1 } }
 # Fredrik I of Sweden, personal union from 1730 under German_alliances
-
-1740.1.1 = { leader = {	name = "Hesse"                 	type = general	fire = 3	shock = 3	manuever = 3	siege = 0	death_date = 1755.1.1 } }
-
-1751.3.26 = {
-	monarch = {
+1740.1.1 = { leader = { name = "Hesse" type = general fire = 3 shock = 3 manuever = 3 siege = 0 death_date = 1755.1.1 } }
+1751.3.26 = { 
+	monarch = { 
 		name = "Wilhem VIII"
-		dynasty = "von Hessen-Kassel"		
+		dynasty = "von Hessen-Kassel"
 		birth_date = 1682.3.10
 		adm = 2
 		dip = 3
 		mil = 0
 	}
 }
-
-1751.3.26 = {
-	heir = {
+1751.3.26 = { 
+	heir = { 
 		name = "Friedrich"
 		monarch_name = "Friedrich II"
 		dynasty = "von Hessen-Kassel"
@@ -372,11 +334,9 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1760.1.1 = { leader = {	name = "W. von Knyphausen"        	type = general	fire = 3	shock = 3	manuever = 3	siege = 0	death_date = 1800.1.1 } }
-
-1760.2.1 = {
-	monarch = {
+1760.1.1 = { leader = { name = "W. von Knyphausen" type = general fire = 3 shock = 3 manuever = 3 siege = 0 death_date = 1800.1.1 } }
+1760.2.1 = { 
+	monarch = { 
 		name = "Friedrich II"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1720.8.14
@@ -385,9 +345,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1760.2.1 = {
-	heir = {
+1760.2.1 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm IX"
 		dynasty = "von Hessen-Kassel"
@@ -399,9 +358,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1785.10.30 = {
-	monarch = {
+1785.10.30 = { 
+	monarch = { 
 		name = "Wilhelm IX"
 		dynasty = "von Hessen-Kassel"
 		birth_date = 1743.6.3
@@ -410,9 +368,8 @@ capital = 1762	# Kassel
 		mil = 2
 	}
 }
-
-1785.10.30 = {
-	heir = {
+1785.10.30 = { 
+	heir = { 
 		name = "Wilhelm"
 		monarch_name = "Wilhelm II"
 		dynasty = "von Hessen-Kassel"
@@ -424,7 +381,5 @@ capital = 1762	# Kassel
 		mil = 0
 	}
 }
-
 1803.2.25 = { elector = yes }
-
 1806.7.12 = { elector = no } # The HRE is formally abolished

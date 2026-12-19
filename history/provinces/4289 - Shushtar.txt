@@ -1,8 +1,8 @@
 #4289 - Shushtar
 owner = ERS
 controller = ERS
-culture = persian
-religion = shiite
+culture = luri
+religion = zoroastrian
 capital = "Shushtar"
 trade_goods = silk
 base_tax = 2

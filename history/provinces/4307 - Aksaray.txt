@@ -1,7 +1,7 @@
 #4307 - Aksaray
 owner = ARM
 controller = ARM
-culture = galician
+culture = galatian
 religion = coptic
 capital = "Aksaray"
 trade_goods = livestock

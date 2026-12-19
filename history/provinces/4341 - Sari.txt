@@ -2,7 +2,7 @@
 owner = TAB
 controller = TAB
 culture = mazandarani
-religion = shiite
+religion = manichean
 capital = "Sari"
 trade_goods = silk
 base_tax = 5

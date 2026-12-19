@@ -1,8 +1,8 @@
 #2198 - Khundzia
 owner = BUL
 controller = BUL
-culture = dagestani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Khunzah"
 trade_goods = lead
 base_tax = 2

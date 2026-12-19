@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = baluchi
-religion = sunni
+religion = mahayana
 capital = "Gwadar"
 trade_goods = fish
 base_tax = 1

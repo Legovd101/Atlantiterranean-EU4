@@ -1,6 +1,6 @@
 owner = ENG
 controller = ENG
-culture = welsh
+culture = gallian
 religion = hellenic_pagan
 trade_goods = grain
 capital = "Trier"

@@ -1,7 +1,7 @@
 #4752 - Rijeka
 owner = RMN
 controller = RMN
-culture = croatian
+culture = romanian
 religion = hellenic_pagan
 capital = "Rijeka"
 trade_goods = cloth

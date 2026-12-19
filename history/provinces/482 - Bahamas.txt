@@ -13,3 +13,5 @@ is_city = no
 owner = WSI
 controller = WSI
 add_core = WSI
+discovered_by = western
+discovered_by = north_american

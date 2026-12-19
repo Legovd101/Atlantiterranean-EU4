@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = persian
-religion = shiite
+religion = mahayana
 capital = "Saidabad"
 trade_goods = livestock
 base_tax = 1

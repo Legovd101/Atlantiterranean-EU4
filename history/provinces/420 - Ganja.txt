@@ -2,7 +2,7 @@
 owner = BUL
 controller = BUL
 culture = azerbaijani
-religion = shiite
+religion = manichean
 capital = "Ganja"
 trade_goods = cotton
 base_tax = 2

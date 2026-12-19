@@ -1,7 +1,7 @@
 owner = HUN
 controller = HUN
-culture = bulgarian
-religion = sethianism
+culture = hungarian
+religion = magyar_pagan
 capital = "Tarnovo"
 trade_goods = cloth
 base_tax = 3

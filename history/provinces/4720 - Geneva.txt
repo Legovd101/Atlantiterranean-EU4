@@ -1,7 +1,7 @@
 owner = SWI
 controller = SWI
 culture = swiss
-religion = germanic_pagan
+religion = gallic_pagan
 capital = "Geneva"
 trade_goods = cloth
 base_tax = 6

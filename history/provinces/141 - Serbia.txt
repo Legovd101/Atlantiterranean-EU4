@@ -1,7 +1,7 @@
 #141 - Serbia
 owner = PRM
 controller = PRM
-culture = serbian
+culture = komi
 religion = tengri_pagan_reformed
 capital = "Smederevo"
 trade_goods = grain

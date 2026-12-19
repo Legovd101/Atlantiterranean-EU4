@@ -1,8 +1,8 @@
 #451 - Kabulistan
 owner = AFG
 controller = AFG
-culture = afghani
-religion = sunni
+culture = turco_iranian
+religion = manichean
 capital = "Kabul"
 trade_goods = gems#Emeralds
 base_tax = 4

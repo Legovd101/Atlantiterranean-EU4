@@ -1,7 +1,7 @@
 #150 - Bulgaria
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = sethianism
 capital = "Nikopol"
 trade_goods = lead

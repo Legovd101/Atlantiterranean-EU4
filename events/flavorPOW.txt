@@ -1,0 +1,66 @@
+
+province_event = {
+	id = Flavor_POW.1
+	title = Flavor_POW.1.t
+	desc = Flavor_POW.1.d
+	picture = FARMING_eventPicture
+	
+	trigger = {
+		owner = {
+			culture_group = hesperic
+			has_country_flag = POW_cultural_conversions
+		}
+		OR = {
+			AND = {
+				NOT = { culture_group = hesperic }
+				continent = north_america
+			}
+			AND = {
+				NOT = { culture_group = veridian }
+				continent =south_america
+			}
+			AND = {
+				NOT = { culture_group = roman_group }
+				continent = europe
+			}
+
+		}
+		POW_eligible_province_for_culture_conversion = yes
+	}
+	
+	goto = ROOT
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 3
+			NOT = {
+				OR = {
+					area = piedmont_north_america_area
+					area = south_carolina_area
+					area = american_georgia_area
+					area = upper_american_georgia_area
+				}
+			}
+		}
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				OR = {
+					culture_group = hesperic
+					culture_group = roman_group
+				} 
+			}
+		}
+	}
+	
+	option = {
+		name = Flavor_POW.1.a
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+		POW_convert_to_roman_culture = yes
+	}
+}

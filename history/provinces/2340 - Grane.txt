@@ -2,7 +2,7 @@
 owner = ALH
 controller = ALH
 culture = gulf_arabic
-religion = sunni
+religion = zoroastrian
 capital = "Grane"#old name for Kuwait
 trade_goods = fish
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = ORM
 controller = ORM
 culture = omani_culture
-religion = ibadi
+religion = arab_pagan
 capital = "Masirah"
 trade_goods = copper
 base_tax = 1

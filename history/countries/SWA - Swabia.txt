@@ -1,6 +1,7 @@
 government = monarchy
 add_government_reform = feudalism_reform
 technology_group = western
-religion = catholic
+religion = germanic_pagan
 primary_culture = swabian
-capital = 1872	# Ulm
+capital = 1872
+government_rank = 1

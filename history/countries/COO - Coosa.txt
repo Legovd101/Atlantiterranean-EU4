@@ -1,5 +1,5 @@
 # No previous file for Coosa
-government = native
+government = monarchy
 government_rank = 1
 add_government_reform = native_settle_down_reform
 add_government_reform = native_oral_tradition_reform

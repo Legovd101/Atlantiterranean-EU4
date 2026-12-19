@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = khorasani
-religion = sunni
+religion = manichean
 capital = "Ferah"
 trade_goods = jade
 base_tax = 1

@@ -1,11 +1,8 @@
 #Country Name: Please see filename.
-
 graphical_culture = muslimgfx
-
-color = { 130  168  224 }
+color = { 130 168 224 }
 revolutionary_colors = { 1 0 1 }
-
-historical_idea_groups = {
+historical_idea_groups = { 
 	defensive_ideas
 	religious_ideas
 	offensive_ideas
@@ -15,8 +12,7 @@ historical_idea_groups = {
 	economic_ideas
 	administrative_ideas
 }
-
-historical_units = {
+historical_units = { 
 	persian_footsoldier
 	persian_cavalry_charge
 	persian_shamshir
@@ -29,8 +25,7 @@ historical_units = {
 	muslim_dragoon
 	persian_rifle
 }
-
-monarch_names = {
+monarch_names = { 
 	"Abû Sa'îd #0" = 20
 	"Bâbur #0" = 20
 	"Badî al-Zamân #0" = 20
@@ -72,7 +67,6 @@ monarch_names = {
 	"Zaid #0" = 0
 	"Zîyad #0" = 0
 	"Zulqifar #0" = 0
-	
 	"Munya #0" = -1
 	"Haniyya #0" = -1
 	"Firoza #0" = -1
@@ -83,8 +77,7 @@ monarch_names = {
 	"Maryam #0" = -1
 	"Munawar #0" = -1
 }
-
-leader_names = {
+leader_names = { 
 	Ali
 	Bali
 	Karawi
@@ -96,8 +89,7 @@ leader_names = {
 	Wali
 	Zaman
 }
-
-ship_names = {
+ship_names = { 
 	Badam
 	Bardeskan
 	Dasht

@@ -1,5 +1,5 @@
-government = monarchy
-add_government_reform = feudalism_reform
+government = republic
+add_government_reform = merchants_reform
 religion = hellenic_pagan
 primary_culture = catalan
 technology_group = western

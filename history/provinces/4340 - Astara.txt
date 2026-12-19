@@ -2,7 +2,7 @@
 owner = BUL
 controller = BUL
 culture = azerbaijani
-religion = shiite
+religion = manichean
 capital = "Astara"
 trade_goods = fish
 base_tax = 1

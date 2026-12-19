@@ -2,8 +2,8 @@
 owner = MOS
 controller = MOS
 capital = "Galich"
-culture = russian
-religion = orthodox
+culture = uralic
+religion = tengri_pagan_reformed
 trade_goods = salt
 base_tax = 4
 base_production = 5#Huge Salt Mine

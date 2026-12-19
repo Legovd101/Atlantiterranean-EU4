@@ -6,6 +6,11 @@ technology_group = muslim
 capital = 1751
 fixed_capital = 1751 # Cannot move capital away from this province & no power cost to move to it
 
+set_estate_privilege = estate_nobles_deteriorating_army
+set_estate_privilege = estate_church_union_of_the_churches
+set_estate_privilege = estate_burghers_reliance_on_republics
+set_estate_privilege = estate_burghers_exkousseiai_for_latins
+
 1425.7.21 = {
 	monarch = {
 		name = "Xerxes"
@@ -14,5 +19,6 @@ fixed_capital = 1751 # Cannot move capital away from this province & no power co
 		adm = 2
 		dip = 5
 		mil = 6
+		culture = greek
 	}
 }

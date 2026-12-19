@@ -1,8 +1,8 @@
 #4305 - Shakhi
 owner = BUL
 controller = BUL
-culture = azerbaijani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Shaki"
 trade_goods = wool
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = KHO
 controller = KHO
 culture = khorasani
-religion = sunni
+religion = nestorian
 capital = "Sabzevar"
 trade_goods = cheese
 base_tax = 2

@@ -1,8 +1,8 @@
 #2966 - Glogau 
 owner = GLG
 controller = GLG
-culture = schlesian
-religion = catholic
+culture = sorbian
+religion = slavic_pagan
 capital = "Glogau"
 trade_goods = iron
 base_tax = 3

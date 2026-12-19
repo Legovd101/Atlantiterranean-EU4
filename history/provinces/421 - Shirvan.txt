@@ -1,8 +1,8 @@
 #421 - Shirvan
 owner = BUL
 controller = BUL
-culture = azerbaijani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Baku"
 trade_goods = silk#And Salt and Petroleum
 base_tax = 3

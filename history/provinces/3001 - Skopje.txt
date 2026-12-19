@@ -1,7 +1,7 @@
 # - Skopje
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = sethianism
 capital = "Skopje"
 trade_goods = copper

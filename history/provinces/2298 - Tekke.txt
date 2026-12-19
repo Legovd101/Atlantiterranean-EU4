@@ -1,7 +1,7 @@
 #2298 - Tekke
 owner = POL
 controller = POL
-culture = cappadocian_greek
+culture = polish
 religion = bogomilist
 capital = "Adalia"
 trade_goods = cotton

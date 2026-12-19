@@ -2,7 +2,7 @@
 owner = HED
 controller = HED
 culture = hejazi_culture
-religion = sunni
+religion = arab_pagan
 capital = "Makkah"
 trade_goods = saffron
 base_tax = 4

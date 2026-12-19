@@ -2,7 +2,7 @@
 owner = ALH
 controller = ALH
 culture = gulf_arabic
-religion = shiite
+religion = zoroastrian
 capital = "Hofuf"
 trade_goods = horses
 base_tax = 1

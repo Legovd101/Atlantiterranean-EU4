@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = persian
-religion = sunni
+religion = nestorian
 capital = "Ardakan"
 trade_goods = incense
 base_tax = 2

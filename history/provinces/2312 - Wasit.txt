@@ -1,8 +1,8 @@
 #2312 - Wasit
 owner = IRQ
 controller = IRQ
-culture = greek
-religion = sunni
+culture = eastern_greek
+religion = hellenic_pagan
 capital = "Wasit"
 trade_goods = grain
 base_tax = 3

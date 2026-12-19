@@ -1,7 +1,7 @@
 #319 - Mentese
 owner = POL
 controller = POL
-culture = greek
+culture = polish
 religion = bogomilist
 capital = "Mughla"
 trade_goods = salt

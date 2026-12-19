@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = afghani
-religion = sunni
+religion = mahayana
 capital = "Jalalabad"
 trade_goods = livestock
 base_tax = 4

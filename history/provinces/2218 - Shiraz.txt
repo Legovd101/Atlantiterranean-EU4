@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = persian
-religion = shiite
+religion = nestorian
 capital = "Shiraz"
 trade_goods = wine#and Glass
 base_tax = 5

@@ -1,7 +1,7 @@
 #131 - Zagorje
 owner = RMN
 controller = RMN
-culture = croatian
+culture = romanian
 religion = hellenic_pagan
 capital = "Zagreb"
 trade_goods = beer

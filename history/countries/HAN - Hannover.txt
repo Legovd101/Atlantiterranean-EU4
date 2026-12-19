@@ -2,16 +2,13 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = lower_saxon
-religion = catholic
+religion = germanic_pagan
 technology_group = western
-capital = 1758	# Hannover
-
-
-1529.1.1  = { religion = protestant }
-
+capital = 1758# Hannover
+1529.1.1 = { religion = protestant }
 #Dukes of Braunschweig-Kalenberg
-1636.1.1 = {
-	monarch = {
+1636.1.1 = { 
+	monarch = { 
 		name = "Georg"
 		dynasty = "von Hannover"
 		dip = 2
@@ -19,9 +16,8 @@ capital = 1758	# Hannover
 		mil = 2
 	}
 }
-
-1636.1.1 = {
-	heir = {
+1636.1.1 = { 
+	heir = { 
 		name = "Christian Ludwig"
 		monarch_name = "Christian Ludwig"
 		dynasty = "von Hannover"
@@ -33,9 +29,8 @@ capital = 1758	# Hannover
 		mil = 4
 	}
 }
-
-1641.4.12 = {
-	monarch = {
+1641.4.12 = { 
+	monarch = { 
 		name = "Christian Ludwig"
 		dynasty = "von Hannover"
 		dip = 1
@@ -43,9 +38,8 @@ capital = 1758	# Hannover
 		mil = 4
 	}
 }
-
-1641.4.12 = {
-	heir = {
+1641.4.12 = { 
+	heir = { 
 		name = "Georg Wilhelm"
 		monarch_name = "Georg II Wilhelm"
 		dynasty = "von Hannover"
@@ -57,9 +51,8 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
-1648.12.10 = {
-	monarch = {
+1648.12.10 = { 
+	monarch = { 
 		name = "Georg II Wilhelm"
 		dynasty = "von Hannover"
 		dip = 4
@@ -67,9 +60,8 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
-1648.12.10 = {
-	heir = {
+1648.12.10 = { 
+	heir = { 
 		name = "Johann Friedrich"
 		monarch_name = "Johann Friedrich"
 		dynasty = "von Hannover"
@@ -81,9 +73,8 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
-1665.12.10 = {
-	monarch = {
+1665.12.10 = { 
+	monarch = { 
 		name = "Johann Friedrich"
 		dynasty = "von Hannover"
 		dip = 5
@@ -91,9 +82,8 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
-1665.12.10 = {
-	heir = {
+1665.12.10 = { 
+	heir = { 
 		name = "Ernst August"
 		monarch_name = "Ernst August"
 		dynasty = "von Hannover"
@@ -105,11 +95,9 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
 #Electors of Hannover (from 1698), also Kings of England (from 1714)
-
-1679.12.28 = {
-	monarch = {
+1679.12.28 = { 
+	monarch = { 
 		name = "Ernst August"
 		dynasty = "von Hannover"
 		dip = 4
@@ -117,9 +105,8 @@ capital = 1758	# Hannover
 		mil = 3
 	}
 }
-
-1679.12.28 = {
-	heir = {
+1679.12.28 = { 
+	heir = { 
 		name = "Georg Ludwig"
 		monarch_name = "Georg I Ludwig"
 		dynasty = "von Hannover"
@@ -131,11 +118,9 @@ capital = 1758	# Hannover
 		mil = 5
 	}
 }
-
 #1692.1.1 = { elector = yes }	
-
-1698.1.23 = {
-	monarch = {
+1698.1.23 = { 
+	monarch = { 
 		name = "Georg I Ludwig"
 		dynasty = "von Hannover"
 		dip = 3
@@ -143,5 +128,4 @@ capital = 1758	# Hannover
 		mil = 5
 	}
 }
-
 #1806.7.12 = { elector = no } # The HRE is formally abolished

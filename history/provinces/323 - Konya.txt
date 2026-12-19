@@ -1,7 +1,7 @@
 #323 - Konya
 owner = POL
 controller = POL
-culture = galician
+culture = galatian
 religion = slavic_pagan
 capital = "Konya"
 trade_goods = carpet

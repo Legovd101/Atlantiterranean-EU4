@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = kurdish
-religion = sunni
+religion = nestorian
 capital = "Kirkuk"
 trade_goods = grain
 base_tax = 3

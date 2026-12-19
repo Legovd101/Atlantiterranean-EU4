@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = khorasani
-religion = sunni
+religion = nestorian
 capital = "Chakansur"
 trade_goods = opium
 base_tax = 1

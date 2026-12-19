@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = persian
-religion = sunni
+religion = nestorian
 capital = "Abarquh"
 trade_goods = livestock#known for its pastures for Timurid armies
 base_tax = 1

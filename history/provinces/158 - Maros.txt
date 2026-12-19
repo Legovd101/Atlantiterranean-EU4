@@ -1,8 +1,8 @@
 #158 - Maros
 owner = SLO
 controller = SLO
-culture = transylvanian#Szeklers
-religion = catholic
+culture = croatian#Szeklers
+religion = slavic_pagan
 capital = "Targu Mures"
 trade_goods = lumber
 base_tax = 3

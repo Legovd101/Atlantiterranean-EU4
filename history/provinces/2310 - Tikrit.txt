@@ -1,8 +1,8 @@
 #2310 - Tikrit
 owner = IRQ
 controller = IRQ
-culture = greek
-religion = sunni
+culture = eastern_greek
+religion = nestorian
 capital = "Tikrit"
 trade_goods = dates
 base_tax = 3

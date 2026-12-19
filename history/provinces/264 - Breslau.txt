@@ -2,7 +2,7 @@
 owner = OPL
 controller = OPL
 culture = schlesian
-religion = catholic
+religion = slavic_pagan
 capital = "Breslau"
 trade_goods = cloth
 base_tax = 5

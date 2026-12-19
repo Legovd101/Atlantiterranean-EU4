@@ -2,7 +2,7 @@
 owner = KHO# Babur Ibn-Baysunkur
 controller = KHO
 culture = mazandarani
-religion = shiite
+religion = manichean
 capital = "Asatarabad"
 trade_goods = tea
 base_tax = 2

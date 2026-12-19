@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = baluchi
-religion = sunni
+religion = mahayana
 capital = "Kalat"
 trade_goods = opium
 base_tax = 3

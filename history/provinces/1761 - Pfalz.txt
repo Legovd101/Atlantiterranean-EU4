@@ -1,6 +1,6 @@
 #1761 - Pfalz
 capital = "Worms"
-culture = welsh
+culture = gallian
 religion = hellenic_pagan
 trade_goods = wine
 owner = ENG

@@ -1,8 +1,8 @@
 #4259 - Velsk
 owner = MOS
 controller = MOS
-culture = russian
-religion = orthodox
+culture = uralic
+religion = tengri_pagan_reformed
 base_tax = 1
 base_production = 1
 trade_goods = fur

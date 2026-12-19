@@ -1,7 +1,7 @@
 #2750 - Plovdiv / Upper Thrace
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = sethianism
 capital = "Plovdiv"
 trade_goods = grain

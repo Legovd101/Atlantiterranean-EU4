@@ -1,0 +1,65 @@
+POW_eligible_province_for_culture_conversion = {
+	OR = {
+		area = piedmont_north_america_area
+		area = south_carolina_area
+		area = american_georgia_area
+		area = upper_american_georgia_area
+		AND = {
+			owner = {
+				mission_completed = POW_cultural_center
+			}
+			region = southeast_america_region
+		}
+		AND = {
+			owner = {
+				mission_completed = POW_sieze_duo_sinus
+			}
+			region = northeast_america_region
+		}
+		AND = {
+			owner = {
+				mission_completed = POW_recover_brasenica
+			}
+			region = canada_region
+		}
+		AND = {
+			owner = {
+				mission_completed = POW_iberian_invasion
+			}
+			region = iberia_region
+		}
+		AND = {
+			owner = {
+				mission_completed = POW_regain_gallia
+			}
+			region = france_region
+		}
+	}
+}
+
+is_in_roman_empire = {
+	OR = {
+		region = canada_region
+		region = northeast_america_region
+		region = southeast_america_region
+		region = mississippi_region
+		region = rio_grande_region
+		region = mexico_region
+		region = central_america_region
+		region = colombia_region
+		region = carribeans_region
+		region = maghreb_region
+		region = france_region
+		region = italy_region
+		region = balkan_region
+		region = anatolia_region
+		region = egypt_region
+		region = mashriq_region
+		region = iberia_region
+		area = carinthia_area
+		area = romandie_area
+		area = switzerland_area
+		area = futa_jallon_area
+		area = jolof_area
+	}
+}

@@ -4,8 +4,8 @@ latent_trade_goods = {
 }
 owner = SLO
 controller = SLO
-culture = transylvanian
-religion = orthodox
+culture = slovak
+religion = slavic_pagan
 capital = "Alba Iulia"
 trade_goods = iron
 base_tax = 3

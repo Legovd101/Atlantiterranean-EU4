@@ -1,7 +1,7 @@
 # - Buzau
-owner = WAL
-controller = WAL
-culture = romanian
+owner = CRO
+controller = CRO
+culture = croatian
 religion = orthodox
 capital = "Buzau"
 trade_goods = livestock
@@ -9,7 +9,6 @@ base_tax = 4
 base_production = 4
 base_manpower = 2
 is_city = yes
-add_core = WAL
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL
@@ -19,3 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = CRO

@@ -1,7 +1,7 @@
 #328 - Sinope
 owner = NOV
 controller = NOV
-culture = pontic_greek
+culture = novgorodian
 religion = bogomilist
 capital = "Sinop"
 trade_goods = horses

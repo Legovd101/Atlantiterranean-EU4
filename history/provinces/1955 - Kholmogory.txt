@@ -1,8 +1,8 @@
 #1955 - Kholmogory
 owner = MOS
 controller = MOS
-culture = novgorodian
-religion = orthodox
+culture = uralic
+religion = tengri_pagan_reformed
 base_tax = 2
 base_production = 2
 trade_goods = fur

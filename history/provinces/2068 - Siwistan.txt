@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = baluchi
-religion = sunni
+religion = manichean
 capital = "Siwi"
 trade_goods = wool
 base_tax = 1

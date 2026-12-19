@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = luri
-religion = shiite
+religion = zoroastrian
 capital = "Khorramabad"
 trade_goods = dates
 base_tax = 3

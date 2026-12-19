@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = persian
-religion = sunni
+religion = nestorian
 capital = "Kerman"
 trade_goods = horses
 base_tax = 2

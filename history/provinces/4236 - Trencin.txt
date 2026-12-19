@@ -2,7 +2,7 @@
 owner = SLO
 controller = SLO
 culture = slovak
-religion = catholic
+religion = slavic_pagan
 capital = "Trencin"
 trade_goods = zinc
 base_tax = 2

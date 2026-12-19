@@ -1,8 +1,8 @@
 #Torzhok
 owner = MOS
 controller = MOS
-culture = novgorodian
-religion = orthodox
+culture = russian
+religion = slavic_pagan
 base_tax = 3
 base_production = 3
 trade_goods = naval_supplies

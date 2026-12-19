@@ -2,7 +2,7 @@
 owner = SWI
 controller = SWI
 culture = swiss
-religion = germanic_pagan
+religion = hellenic_pagan
 capital = "Chur"
 trade_goods = cheese
 base_tax = 3

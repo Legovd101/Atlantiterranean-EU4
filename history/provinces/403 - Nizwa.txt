@@ -2,7 +2,7 @@
 owner = OMA
 controller = OMA
 culture = omani_culture
-religion = ibadi
+religion = arab_pagan
 capital = "Nizwa"
 trade_goods = camel
 base_tax = 3

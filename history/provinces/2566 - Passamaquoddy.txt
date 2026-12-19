@@ -14,3 +14,4 @@ is_city = no
 owner = NRM
 controller = NRM
 add_core = NRM
+discovered_by = western

@@ -1,7 +1,7 @@
 #2297 - Saruhan
 owner = POL
 controller = POL
-culture = greek
+culture = polish
 religion = bogomilist
 capital = "Manisa"
 trade_goods = cotton

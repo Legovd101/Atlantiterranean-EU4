@@ -2,7 +2,7 @@
 owner = MUL
 controller = MUL
 culture = panjabi
-religion = sunni
+religion = mahayana
 capital = "Multan"
 trade_goods = carpet
 base_tax = 5

@@ -2,7 +2,7 @@
 owner = KHO
 controller = KHO
 culture = khorasani
-religion = sunni
+religion = nestorian
 capital = "Bojnord"
 trade_goods = wool
 base_tax = 2

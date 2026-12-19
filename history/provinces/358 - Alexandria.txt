@@ -1,7 +1,7 @@
 #358 - Alexandria
 owner = EGY
 controller = EGY
-culture = greek
+culture = egyptian_greek
 religion = kemetism
 capital = "Al Iskandirya"
 trade_goods = spices

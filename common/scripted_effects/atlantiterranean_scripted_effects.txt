@@ -1,0 +1,64 @@
+POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-themed cultures.
+	if = {
+		limit = {
+			OR = {
+				area = piedmont_north_america_area
+				area = south_carolina_area
+				area = american_georgia_area
+				area = upper_american_georgia_area
+				area = alabama_area
+			}
+		}
+		change_culture = cherokee
+	}
+	else_if = {
+		limit = {
+			OR = {
+				area = florida_area
+				area = west_florida_area
+				area = north_florida_area
+			}
+		}
+		change_culture = ziapanese
+	}
+	else_if = {
+		limit = {
+			OR = {
+				area = lower_louisiana_area
+				area = texas_area
+				area = texas_plains_area
+				area = coastal_prarie_area
+				area = rio_grande_area
+			}
+		}
+		change_culture = avian
+	}
+	else_if = {
+		limit = {
+			region = northeast_america_region
+		}
+		change_culture = sinusene
+	}
+	else_if = {
+		limit = {
+			region = canada_region
+		}
+		change_culture = brasenican
+	}
+	else_if = {
+		limit = {
+			region = france_region
+		}
+		change_culture = gallian
+	}
+	else_if = {
+		limit = {
+			region = iberia_region
+		}
+		change_culture = castillian
+	}
+	else = {
+		change_culture = powhatan
+	}
+}
+

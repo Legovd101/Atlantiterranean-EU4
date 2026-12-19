@@ -199,23 +199,23 @@ pagan = {
 		personal_deity = yes
 	}
 		
-	tengri_pagan = {
-		icon = 125
-		color = { 0 30 108 }
-		country = {
-			cav_to_inf_ratio = 0.25
-			global_regiment_cost = -0.2
-		}
-		province = {
-			local_missionary_strength = 0.02
-		}
-		country_as_secondary = {
-			army_tradition_decay = -0.1
-			raze_power_gain = 0.15
-		}
-		can_have_secondary_religion = yes
-		heretic = { GOAT_SKULL }
-	}
+	# tengri_pagan = {
+	# 	icon = 125
+	# 	color = { 0 30 108 }
+	# 	country = {
+	# 		cav_to_inf_ratio = 0.25
+	# 		global_regiment_cost = -0.2
+	# 	}
+	# 	province = {
+	# 		local_missionary_strength = 0.02
+	# 	}
+	# 	country_as_secondary = {
+	# 		army_tradition_decay = -0.1
+	# 		raze_power_gain = 0.15
+	# 	}
+	# 	can_have_secondary_religion = yes
+	# 	heretic = { GOAT_SKULL }
+	# }
 	magyar_pagan = { #Uralic/Taltoism
 		color = { 250 120 90 }
 		icon = 147

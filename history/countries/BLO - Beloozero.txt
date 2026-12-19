@@ -2,21 +2,19 @@ government = monarchy
 add_government_reform = principality
 government_rank = 1
 primary_culture = novgorodian
-religion = orthodox
+religion = slavic_pagan
 technology_group = eastern
-capital = 312	# Beloozero
-fixed_capital = 312 # Cannot move capital away from this province & no power cost to move to it
-
-
-1432.1.1 = {
-	monarch = {
+capital = 312# Beloozero
+fixed_capital = 312# Cannot move capital away from this province & no power cost to move to it
+1432.1.1 = { 
+	monarch = { 
 		name = "Mikhail"
 		dynasty = "Rurikovich"
 		adm = 2
 		dip = 2
 		mil = 2
 	}
-	heir = {
+	heir = { 
 		name = "Vasily"
 		monarch_name = "Vasily"
 		dynasty = "Rurikovich"
@@ -28,4 +26,3 @@ fixed_capital = 312 # Cannot move capital away from this province & no power cos
 		mil = 1
 	}
 }
-

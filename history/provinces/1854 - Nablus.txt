@@ -1,7 +1,7 @@
 #1854 - Negev
 owner = EGY
 controller = EGY
-culture = gallian
+culture = judaean
 religion = kemetism
 capital = "Nablus"
 trade_goods = sugar

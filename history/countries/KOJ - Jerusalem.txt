@@ -1,8 +1,8 @@
 government = monarchy
 add_government_reform = feudalism_reform
 
-primary_culture = greek
-religion = orthodox
+primary_culture = judaean
+religion = coptic
 technology_group = eastern
 capital = 379	# Jerusalem
 

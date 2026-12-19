@@ -2,7 +2,7 @@
 owner = SHM
 controller = SHM
 culture = bedouin_arabic
-religion = sunni
+religion = arab_pagan
 capital = "Hafar"
 trade_goods = camel
 base_tax = 1

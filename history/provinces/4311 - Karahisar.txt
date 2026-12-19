@@ -1,7 +1,7 @@
 #4311 - Karahisar
 owner = POL
 controller = POL
-culture = cappadocian_greek
+culture = polish
 religion = bogomilist
 capital = "Karahisar"
 trade_goods = silver

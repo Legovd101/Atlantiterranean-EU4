@@ -2,13 +2,11 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = lower_saxon
-religion = catholic
+religion = anglo_pagan
 technology_group = western
-capital = 1775	# Kiel
-
-
-1381.1.1 = {
-	monarch = {
+capital = 1775# Kiel
+1381.1.1 = { 
+	monarch = { 
 		name = "Gerhard VI"
 		dynasty = "von Schauenburg"
 		birth_date = 1367.1.1
@@ -17,9 +15,8 @@ capital = 1775	# Kiel
 		mil = 1
 	}
 }
-
-1397.1.1 = {
-	heir = {
+1397.1.1 = { 
+	heir = { 
 		name = "Heinrich"
 		monarch_name = "Heinrich IV"
 		dynasty = "von Schauenburg"
@@ -31,9 +28,8 @@ capital = 1775	# Kiel
 		mil = 1
 	}
 }
-
-1404.1.1 = {
-	monarch = {
+1404.1.1 = { 
+	monarch = { 
 		name = "Heinrich IV"
 		dynasty = "von Schauenburg"
 		birth_date = 1397.1.1
@@ -42,9 +38,8 @@ capital = 1775	# Kiel
 		mil = 1
 	}
 }
-
-1404.1.1 = {
-	heir = {
+1404.1.1 = { 
+	heir = { 
 		name = "Adolf"
 		monarch_name = "Adolf VIII"
 		dynasty = "von Schauenburg"
@@ -56,9 +51,8 @@ capital = 1775	# Kiel
 		mil = 3
 	}
 }
-
-1427.5.29 = {
-	monarch = {
+1427.5.29 = { 
+	monarch = { 
 		name = "Adolf VIII"
 		dynasty = "von Schauenburg"
 		birth_date = 1401.1.1
@@ -70,9 +64,8 @@ capital = 1775	# Kiel
 	add_ruler_personality = infertile_personality
 	add_ruler_personality = fierce_negotiator_personality
 }
-
-1440.1.1 = {
-	heir = {
+1440.1.1 = { 
+	heir = { 
 		name = "Christian I"
 		dynasty = "von Oldenburg"
 		birth_date = 1426.2.1
@@ -81,15 +74,12 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1459.12.1 = {
+1459.12.1 = { 
 	set_global_flag = death_of_adolf_of_slesvig
 }
-
 # Danish Province
-
-1544.1.1 = {
-	monarch = {
+1544.1.1 = { 
+	monarch = { 
 		name = "Adolf IX"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1526.1.25
@@ -98,9 +88,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1568.4.21 = {
-	heir = {
+1568.4.21 = { 
+	heir = { 
 		name = "Friedrich"
 		monarch_name = "Friedrich II"
 		dynasty = "von Holstein-Gottorop"
@@ -112,9 +101,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1586.10.2 = {
-	monarch = {
+1586.10.2 = { 
+	monarch = { 
 		name = "Friedrich II"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1568.4.21
@@ -123,9 +111,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1586.10.2 = {
-	heir = {
+1586.10.2 = { 
+	heir = { 
 		name = "Philipp"
 		monarch_name = "Philipp"
 		dynasty = "von Holstein-Gottorp"
@@ -137,9 +124,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1587.6.16 = {
-	monarch = {
+1587.6.16 = { 
+	monarch = { 
 		name = "Philipp"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1570.8.10
@@ -148,9 +134,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1587.6.16 = {
-	heir = {
+1587.6.16 = { 
+	heir = { 
 		name = "Johann Adolf"
 		monarch_name = "Johann Adolf"
 		dynasty = "von Holstein-Gottorp"
@@ -162,9 +147,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1590.10.19 = {
-	monarch = {
+1590.10.19 = { 
+	monarch = { 
 		name = "Johann Adolf"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1575.2.27
@@ -173,9 +157,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1597.12.22 = {
-	heir = {
+1597.12.22 = { 
+	heir = { 
 		name = "Friedrich"
 		monarch_name = "Friedrich III"
 		dynasty = "von Holstein-Gottorp"
@@ -187,9 +170,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1616.3.30 = {
-	monarch = {
+1616.3.30 = { 
+	monarch = { 
 		name = "Friedrich III"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1597.12.22
@@ -198,17 +180,14 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1625.5.9 = {
+1625.5.9 = { 
 	join_league = protestant
 }
-
-1629.5.22 = {
+1629.5.22 = { 
 	leave_league = protestant
 }
-
-1641.2.3 = {
-	heir = {
+1641.2.3 = { 
+	heir = { 
 		name = "Christian Albrecht"
 		monarch_name = "Christian Albrecht"
 		dynasty = "von Holstein-Gottorp"
@@ -220,9 +199,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1659.8.11 = {
-	monarch = {
+1659.8.11 = { 
+	monarch = { 
 		name = "Christian Albrecht"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1641.2.3
@@ -231,9 +209,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1671.10.18 = {
-	heir = {
+1671.10.18 = { 
+	heir = { 
 		name = "Friedrich"
 		monarch_name = "Friedrich IV"
 		dynasty = "von Holstein-Gottorop"
@@ -245,9 +222,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1695.1.7 = {
-	monarch = {
+1695.1.7 = { 
+	monarch = { 
 		name = "Friedrich IV"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1671.10.18
@@ -256,9 +232,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1700.4.30 = {
-	heir = {
+1700.4.30 = { 
+	heir = { 
 		name = "Karl Friedrich"
 		monarch_name = "Karl Friedrich"
 		dynasty = "von Holstein-Gottorp"
@@ -270,9 +245,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1702.7.20 = {
-	monarch = {
+1702.7.20 = { 
+	monarch = { 
 		name = "Karl Friedrich"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1700.4.30
@@ -281,9 +255,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1728.2.21 = {
-	heir = {
+1728.2.21 = { 
+	heir = { 
 		name = "Karl Peter Ulrich"
 		monarch_name = "Karl Peter Ulrich"
 		dynasty = "von Holstein-Gottorp"
@@ -295,9 +268,8 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
-1739.6.19 = {
-	monarch = {
+1739.6.19 = { 
+	monarch = { 
 		name = "Karl Peter Ulrich"
 		dynasty = "von Holstein-Gottorp"
 		birth_date = 1728.2.21
@@ -306,5 +278,4 @@ capital = 1775	# Kiel
 		mil = 2
 	}
 }
-
 # Personal Union with Russia, and later ceded to Denmark.

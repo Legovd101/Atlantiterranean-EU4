@@ -1,8 +1,8 @@
 #314 - Vologda
 owner = MOS
 controller = MOS
-culture = russian
-religion = orthodox
+culture = uralic
+religion = tengri_pagan_reformed
 base_tax = 3
 base_production = 3
 trade_goods = iron

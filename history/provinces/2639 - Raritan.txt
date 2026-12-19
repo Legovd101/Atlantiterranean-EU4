@@ -14,3 +14,4 @@ is_city = no
 owner = PEN
 controller = PEN
 add_core = PEN
+discovered_by = western

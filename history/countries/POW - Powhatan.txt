@@ -12,6 +12,5 @@ capital = 952# Powhatan
 		adm = 1
 		dip = 2
 		mil = 6
-		regent = yes
 	}
 }

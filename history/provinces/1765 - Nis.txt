@@ -1,7 +1,7 @@
 #1765 - Sofia
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = orthodox
 capital = "Sofia"
 trade_goods = iron

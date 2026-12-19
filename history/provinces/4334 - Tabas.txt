@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = khorasani
-religion = sunni
+religion = nestorian
 capital = "Tabas"
 trade_goods = dates
 base_tax = 1

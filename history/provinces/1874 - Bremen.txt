@@ -1,15 +1,14 @@
 #1874 - Bremen
-owner = BRE
-controller = BRE
+owner = HAN
+controller = HAN
 culture = lower_saxon
-religion = catholic
+religion = germanic_pagan
 capital = "Bremen"
 trade_goods = beer
 base_tax = 6
 base_production = 6
 base_manpower = 4
 is_city = yes
-add_core = BRE
 add_local_autonomy = 50
 discovered_by = eastern
 discovered_by = western
@@ -21,4 +20,5 @@ add_permanent_province_modifier = {
 	name = weser_estuary_modifier
 	duration = -1
 }
+add_core = HAN
 fort_15th = yes

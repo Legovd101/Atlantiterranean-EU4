@@ -1,8 +1,8 @@
 #4299 - Shamakhi
 owner = BUL
 controller = BUL
-culture = azerbaijani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Shamakhi"
 trade_goods = wool
 base_tax = 2

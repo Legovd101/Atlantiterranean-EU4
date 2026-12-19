@@ -19,3 +19,4 @@ is_city = no
 owner = POW
 controller = POW
 add_core = POW
+discovered_by = western

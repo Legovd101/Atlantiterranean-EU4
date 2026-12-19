@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = afghani
-religion = sunni
+religion = manichean
 capital = "Balkh"
 trade_goods = carpet
 base_tax = 3

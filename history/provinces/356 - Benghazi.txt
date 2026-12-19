@@ -1,7 +1,7 @@
 #356 - Cyrenaica
-owner = EGY
-controller = EGY
-culture = greek
+owner = VEN
+controller = VEN
+culture = egyptian_greek
 religion = kemetism
 capital = "Benghazi"
 trade_goods = livestock
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 8
 center_of_trade = 1
-add_core = EGY
+add_core = VEN

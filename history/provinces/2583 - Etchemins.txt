@@ -14,3 +14,4 @@ is_city = no
 owner = QUE
 controller = QUE
 add_core = QUE
+discovered_by = western

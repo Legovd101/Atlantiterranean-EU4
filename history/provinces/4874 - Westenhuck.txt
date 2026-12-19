@@ -14,3 +14,4 @@ is_city = no
 owner = PEQ
 controller = PEQ
 add_core = PEQ
+discovered_by = western

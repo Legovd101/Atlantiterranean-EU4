@@ -1,7 +1,7 @@
 #2746 - Vidin
 owner = PRM
 controller = PRM
-culture = bulgarian
+culture = komi
 religion = tengri_pagan_reformed
 capital = "Vidin"
 trade_goods = grain

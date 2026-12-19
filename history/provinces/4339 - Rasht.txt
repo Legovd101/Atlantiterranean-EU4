@@ -2,7 +2,7 @@
 owner = BPI
 controller = BPI
 culture = mazandarani
-religion = sunni
+religion = nestorian
 capital = "Rasht"
 trade_goods = silk
 base_tax = 4

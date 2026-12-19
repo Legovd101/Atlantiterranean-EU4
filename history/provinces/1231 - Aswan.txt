@@ -1,7 +1,7 @@
 #1231 - Ibrim
 owner = EGY
 controller = EGY
-culture = old_egyptian
+culture = upper_egyptian
 religion = kemetism
 capital = "Aswan"
 is_city = yes

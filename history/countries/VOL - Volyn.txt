@@ -1,6 +1,7 @@
 government = monarchy
 add_government_reform = feudalism_reform
 technology_group = eastern
-religion = catholic
+religion = slavic_pagan
 primary_culture = ruthenian
-capital = 279	# Volhynia
+capital = 279# Volhynia
+government_rank = 1

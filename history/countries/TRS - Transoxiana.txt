@@ -3,17 +3,15 @@
 #######################################
 technology_group = muslim
 primary_culture = uzbehk
-religion = sunni
+religion = mahayana
 government = monarchy
 add_government_reform = iqta
-capital = 454 # Samarkand
+capital = 454# Samarkand
 religious_school = hanafi_school
-
-add_army_tradition = 20			#Years of fighting and infighting before the game start.
+add_army_tradition = 20#Years of fighting and infighting before the game start.
 add_army_professionalism = 0.05
-
-1409.5.13 = {
-	monarch = {
+1409.5.13 = { 
+	monarch = { 
 		name = "Ulugh Beg"
 		dynasty = "Timurid"
 		birth_date = 1394.1.1
@@ -26,7 +24,7 @@ add_army_professionalism = 0.05
 	add_ruler_personality = scholar_personality
 	add_ruler_personality = righteous_personality
 	add_ruler_personality = naive_personality
-	heir = {
+	heir = { 
 		name = "'Abd Allâh Mîrzâ"
 		monarch_name = "'Abd Allâh Mîrzâ"
 		dynasty = "Timurid"
@@ -39,5 +37,4 @@ add_army_professionalism = 0.05
 	}
 	add_piety = -0.5
 }
-
-#1448.3.1 -> Ulugh Beg takes Herat and reunites the core of the Timurid Empire
+government_rank = 1

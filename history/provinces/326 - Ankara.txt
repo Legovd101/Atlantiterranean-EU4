@@ -1,7 +1,7 @@
 #326 - Ankara
 owner = NOV
 controller = NOV
-culture = galician
+culture = galatian
 religion = bogomilist
 capital = "Ankara"
 trade_goods = opium

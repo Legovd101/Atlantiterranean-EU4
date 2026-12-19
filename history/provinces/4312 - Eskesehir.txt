@@ -1,7 +1,7 @@
 #4312 - Eskisehir
 owner = NOV
 controller = NOV
-culture = cappadocian_greek
+culture = novgorodian
 religion = bogomilist
 capital = "Eskisehir"
 trade_goods = gunpowder

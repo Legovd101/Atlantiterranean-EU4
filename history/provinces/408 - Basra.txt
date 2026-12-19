@@ -1,7 +1,7 @@
 #408 - Basra
 owner = BSR
 controller = BSR
-culture = greek
+culture = eastern_greek
 religion = mandeaism
 capital = "Basra"
 trade_goods = salt

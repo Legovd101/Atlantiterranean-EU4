@@ -2,7 +2,7 @@
 owner = BHT
 controller = BHT
 culture = kurdish
-religion = sunni
+religion = nestorian
 capital = "Hisn Kayfa"
 trade_goods = wool
 base_tax = 2

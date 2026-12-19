@@ -1,8 +1,8 @@
 #1951 - Hunyad
 owner = SLO
 controller = SLO
-culture = transylvanian#Transylvanian Saxons
-religion = catholic
+culture = croatian#Transylvanian Saxons
+religion = slavic_pagan
 capital = "Sibiu"
 trade_goods = gunpowder
 base_tax = 3

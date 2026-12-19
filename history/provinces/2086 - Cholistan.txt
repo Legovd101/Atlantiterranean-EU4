@@ -2,7 +2,7 @@
 owner = MUL
 controller = MUL
 culture = panjabi
-religion = sunni
+religion = mahayana
 capital = "Uch"
 trade_goods = camel
 base_tax = 2

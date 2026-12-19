@@ -1,0 +1,372 @@
+
+POW_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_cultural_center = {
+		icon = a_real_roman_empire
+		position = 2
+		required_missions = { POW_develop_gidovium POW_limes_hesperiensis }
+		provinces_to_highlight = {
+			is_capital_of = ROOT
+		}
+		trigger = {
+			capital_scope = {
+				has_tax_building_trigger = yes
+				has_production_building_trigger = yes
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_tt
+			set_country_flag = POW_cultural_conversions
+			936 = { change_culture = cherokee }
+			933 = { change_culture = cherokee }
+			2541 = { change_culture = cherokee }
+		}
+	}
+}
+
+POW_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_limes_hesperiensis = {
+		icon = mission_expand_great_wall
+		position = 1
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2527
+				province_id = 935
+				province_id = 2548
+				province_id = 949
+				province_id = 2011
+				province_id = 2552
+				province_id = 2553
+			}
+			has_influencing_fort = no
+		}
+		trigger = {
+			2527 = { has_influencing_fort = yes }
+			935 = { has_influencing_fort = yes }
+			2548 = { has_influencing_fort = yes }
+			949 = { has_influencing_fort = yes }
+			2011 = { has_influencing_fort = yes }
+			2552 = { has_influencing_fort = yes }
+			2553 = { has_influencing_fort = yes }
+		}
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						province_id = 2527
+						province_id = 935
+						province_id = 2548
+						province_id = 949
+						province_id = 2011
+						province_id = 2552
+						province_id = 2553
+					}
+				}
+
+				add_province_modifier = {
+					name = limes_hesperiensis
+					duration = -1
+				}
+			}
+		}
+	}
+
+	POW_restore_border_forts = {
+		icon = alpine_fortifications
+		position = 3
+		required_missions = { POW_sieze_duo_sinus POW_limes_hesperiensis }
+		provinces_to_highlight = {
+			OR = {
+				province_id = 2556
+				province_id = 2557
+				province_id = 4876
+				province_id = 964
+				province_id = 2559
+			}
+			has_influencing_fort = no
+		}
+		trigger = {
+			2556 = { has_influencing_fort = yes }
+			2557 = { has_influencing_fort = yes }
+			4876 = { has_influencing_fort = yes }
+			964 = { has_influencing_fort = yes }
+			2559 = { has_influencing_fort = yes }
+		}
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						province_id = 2556
+						province_id = 2557
+						province_id = 4876
+						province_id = 964
+						province_id = 2559
+					}
+				}
+
+				add_province_modifier = {
+					name = limes_hesperiensis
+					duration = -1
+				}
+			}
+			give_claims = { region = great_lakes_region }
+		}
+	}
+
+	POW_cathemian_conquest = {
+		icon = mission_ne_great_lakes_conquest
+		position = 4
+		required_missions = { POW_restore_border_forts }
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = great_lakes_region
+				value = 18 #out of 24
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = taming_the_untameable
+				duration = 18250
+			}
+		}
+	}
+}
+
+POW_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_develop_gidovium = {
+		icon = spa_new_capital
+		position = 1
+		trigger = {
+			capital_scope = {
+				development = 20
+			}
+		}
+		effect = {
+			give_claims = { region = northeast_america_region }
+			add_country_modifier = {
+				name = new_rome_of_the_west
+				duration = 18250
+			}
+		}
+	}
+
+	POW_iberian_invasion = {
+		icon = hispaniae
+		position = 4
+		required_missions = { POW_national_navy }
+		provinces_to_highlight = {
+			region = iberia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = iberia_region
+				value = 40 #out of 62
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_iberia_tt
+			add_accepted_culture_or_dip_power = { culture = castillian }
+			add_casus_belli = {
+				type = cb_annex
+				target = MOR
+			}
+		}
+	}
+
+	POW_avenge_claudiopolis = {
+		icon = mission_moroccan_ports
+		position = 5
+		provinces_to_highlight = {
+			owned_by = MOR
+		}
+		required_missions = { POW_iberian_invasion }
+		trigger = {
+			NOT = { exists = MOR }
+		}
+		effect = {
+			custom_tooltip = POW_will_gain_cores_tt
+			hidden_effect = {
+				every_province = {
+					limit = {
+						is_core = MOR
+					}
+					remove_core = MOR
+					add_core = ROOT
+				}
+			}
+		}
+	}
+}
+
+POW_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_sieze_duo_sinus = {
+		icon = renaissance_city
+		position = 2
+		required_missions = { POW_defend_realm POW_develop_gidovium }
+		provinces_to_highlight = {
+			region = northeast_america_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = northeast_america_region
+				value = 25 #out of 38
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_duo_sinus_tt
+			give_claims = { region = canada_region }
+		}
+	}
+
+	POW_recover_brasenica = {
+		icon = mission_rb_colonise_canada
+		position = 4
+		required_missions = { POW_sieze_duo_sinus }
+		provinces_to_highlight = {
+			region = canada_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = canada_region
+				value = 35 #out of 46
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_brasenica_tt
+			give_claims = { region = france_region }
+		}
+	}
+}
+
+POW_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_defend_realm = {
+		icon = mission_mansure_army
+		position = 1
+		trigger = {
+			army_size_percentage = 0.9
+			num_of_generals = 2
+		}
+		effect = {
+			give_claims = { area = florida_area }
+			give_claims = { area = north_florida_area }
+			give_claims = { area = south_carolina_area }
+			give_claims = { area = south_carolina_piedmont_area }
+			give_claims = { area = american_georgia_area }
+			give_claims = { area = upper_american_georgia_area }
+		}
+	}
+
+	POW_neuter_nunii = {
+		icon = mission_colonize_florida
+		position = 2
+		required_missions = { POW_defend_realm }
+		provinces_to_highlight = {
+			region = southeast_america_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			southeast_america_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = mississippi_region }
+			give_claims = { region = rio_grande_region }
+		}
+	}
+
+	POW_national_navy = {
+		icon = imperial_navy
+		position = 3
+		required_missions = { POW_neuter_nunii POW_sieze_duo_sinus }
+		trigger = {
+			navy_size_percentage = 0.9
+		}
+		effect = {
+			give_claims = { region = iberia_region }
+			add_country_modifier = {
+				name = naval_reform
+				duration = 18250
+			}
+		}
+	}
+
+	POW_regain_gallia = {
+		icon = italia_transalpina
+		position = 5
+		required_missions = { POW_recover_brasenica POW_national_navy }
+		provinces_to_highlight = {
+			region = france_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region
+				value = 40 #out of 66
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_gallia_tt
+			add_accepted_culture_or_dip_power = { culture = gallian }
+			give_claims = { region = italy_region }
+		}
+	}
+}

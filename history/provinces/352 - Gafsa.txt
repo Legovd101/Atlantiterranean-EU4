@@ -2,7 +2,7 @@
 owner = FZA
 controller = FZA
 culture = berber
-religion = sunni
+religion = west_african_pagan
 capital = "Gafsa"
 trade_goods = salt
 base_tax = 2

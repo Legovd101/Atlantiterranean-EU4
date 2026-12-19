@@ -1,7 +1,7 @@
 #138 - Zeta
 owner = HUN
 controller = HUN
-culture = serbian
+culture = albanian
 religion = sethianism
 capital = "Zabljak"
 trade_goods = livestock

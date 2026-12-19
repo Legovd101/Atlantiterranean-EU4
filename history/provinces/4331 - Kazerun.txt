@@ -1,8 +1,8 @@
 #4331 - Kazerun
 owner = ERS
 controller = ERS
-culture = luri
-religion = sunni
+culture = persian
+religion = zoroastrian
 capital = "Kazerun"
 trade_goods = wine#and cotton and Dates
 base_tax = 3

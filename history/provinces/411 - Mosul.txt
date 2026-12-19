@@ -2,7 +2,7 @@
 owner = BHT
 controller = BHT
 culture = kurdish
-religion = sunni
+religion = nestorian
 capital = "Al Mawsil"
 trade_goods = apiculture
 base_tax = 4

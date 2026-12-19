@@ -2,7 +2,7 @@
 owner = SLO
 controller = SLO
 culture = slovak
-religion = catholic
+religion = slavic_pagan
 capital = "Hont"
 trade_goods = gold#Schemnitz / Banská Štiavnica
 base_tax = 3

@@ -1,7 +1,7 @@
 #4173 - Syrmia
 owner = PRM
 controller = PRM
-culture = serbian
+culture = komi
 religion = tengri_pagan_reformed
 capital = "Mitrovica"
 trade_goods = beer

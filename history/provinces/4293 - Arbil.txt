@@ -2,7 +2,7 @@
 owner = BHT
 controller = BHT
 culture = kurdish
-religion = sunni
+religion = nestorian
 capital = "Arbil"
 trade_goods = cloth
 base_tax = 2

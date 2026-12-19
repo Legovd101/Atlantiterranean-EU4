@@ -1,7 +1,7 @@
 #159 - Silistria
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = sethianism
 capital = "Silistra"
 trade_goods = seafood

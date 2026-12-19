@@ -2,7 +2,7 @@
 owner = BUL
 controller = BUL
 culture = azerbaijani
-religion = shiite
+religion = manichean
 capital = "Ardabil"
 trade_goods = mercury
 base_tax = 3

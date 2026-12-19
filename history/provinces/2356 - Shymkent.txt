@@ -1,15 +1,14 @@
 # 2356 - Shymkent
-owner = TIM
-controller = TIM
+owner = TRS
+controller = TRS
 culture = uzbehk
-religion = sunni
+religion = manichean
 capital = "Shymkent"
 trade_goods = tea
 base_tax = 1
 base_production = 1
 base_manpower = 1
 is_city = yes
-add_core = TIM
 add_core = TRS
 discovered_by = KAS
 discovered_by = muslim

@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = gulf_arabic
-religion = sunni
+religion = mahayana
 capital = "Jask"
 trade_goods = fish
 base_tax = 1

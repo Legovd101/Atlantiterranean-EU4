@@ -2,7 +2,7 @@
 owner = SLO
 controller = SLO
 culture = ruthenian
-religion = orthodox
+religion = slavic_pagan
 capital = "Huszt"
 trade_goods = naval_supplies
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = baluchi
-religion = sunni
+religion = nestorian
 capital = "Bampur"
 trade_goods = dates
 base_tax = 2

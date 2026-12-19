@@ -1,7 +1,7 @@
 # 4757 - Kolubara
 owner = PRM
 controller = PRM
-culture = serbian
+culture = komi
 religion = tengri_pagan_reformed
 capital = "Valjevo"
 trade_goods = grain

@@ -1,9 +1,9 @@
 #Leczyca
-owner = TEU
-controller = TEU
+owner = MAZ
+controller = MAZ
 capital = "Leczyca"
-culture = polish
-religion = catholic
+culture = pruthenian
+religion = baltic_pagan
 trade_goods = grain
 base_tax = 3
 base_production = 3
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = TEU
+add_core = MAZ

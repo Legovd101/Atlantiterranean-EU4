@@ -1,7 +1,7 @@
 owner = HUN
 controller = HUN
-culture = bulgarian
-religion = sethianism
+culture = hungarian
+religion = magyar_pagan
 capital = "Kostendil"
 trade_goods = copper
 base_tax = 2

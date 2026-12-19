@@ -2,7 +2,7 @@
 owner = TUN
 controller = TUN
 culture = tunisian
-religion = sunni
+religion = west_african_pagan
 capital = "Kairwan"
 trade_goods = elephants
 base_tax = 4

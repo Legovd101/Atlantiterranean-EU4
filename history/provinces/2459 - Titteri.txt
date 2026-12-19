@@ -2,7 +2,7 @@
 owner = TUN
 controller = TUN
 culture = tuareg
-religion = sunni
+religion = west_african_pagan
 capital = "Medea"
 trade_goods = dates
 base_tax = 1

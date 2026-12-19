@@ -2,7 +2,7 @@
 owner = ERS
 controller = ERS
 culture = persian
-religion = sunni
+religion = zoroastrian
 capital = "Bandar Langeh"
 trade_goods = saffron
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = HDR
 controller = HDR
 culture = yemeni_culture
-religion = sunni
+religion = coptic
 capital = "As Shihr"
 trade_goods = incense
 base_tax = 2

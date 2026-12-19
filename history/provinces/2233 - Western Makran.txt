@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = baluchi
-religion = sunni
+religion = nestorian
 capital = "Chabahar"
 trade_goods = rum
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = BHT
 controller = BHT
 culture = kurdish
-religion = sunni
+religion = nestorian
 capital = "Diyar Bekir"
 trade_goods = mercury
 base_tax = 3

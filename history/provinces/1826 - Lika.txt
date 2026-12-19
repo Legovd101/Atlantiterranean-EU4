@@ -1,7 +1,7 @@
 #1826 - Lika
 owner = RMN
 controller = RMN
-culture = croatian
+culture = romanian
 religion = hellenic_pagan
 capital = "Senj"
 trade_goods = fish

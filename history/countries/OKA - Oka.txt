@@ -3,13 +3,12 @@ government_rank = 1
 government = monarchy
 add_government_reform = principality
 primary_culture = ryazanian
-religion = orthodox
+religion = slavic_pagan
 technology_group = eastern
-capital = 4116	# Upper Oka
-fixed_capital = 4116 # Cannot move capital away from this province & no power cost to move to it
-
-1427.1.1 = {
-	monarch = {
+capital = 4116# Upper Oka
+fixed_capital = 4116# Cannot move capital away from this province & no power cost to move to it
+1427.1.1 = { 
+	monarch = { 
 		name = "Ivan"
 		dynasty = "Rurikovich"
 		adm = 2
@@ -17,9 +16,8 @@ fixed_capital = 4116 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1427.1.1 = {
-	heir = {
+1427.1.1 = { 
+	heir = { 
 		name = "Semen"
 		monarch_name = "Semen"
 		dynasty = "Rurikovich"
@@ -31,9 +29,8 @@ fixed_capital = 4116 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1459.1.1 = {
-	monarch = {
+1459.1.1 = { 
+	monarch = { 
 		name = "Semen"
 		dynasty = "Rurikovich"
 		adm = 1
@@ -41,9 +38,8 @@ fixed_capital = 4116 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1459.1.1 = {
-	heir = {
+1459.1.1 = { 
+	heir = { 
 		name = "Ivan"
 		monarch_name = "Ivan"
 		dynasty = "Rurikovich"
@@ -55,9 +51,8 @@ fixed_capital = 4116 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1470.1.1 = {
-	monarch = {
+1470.1.1 = { 
+	monarch = { 
 		name = "Ivan"
 		dynasty = "Rurikovich"
 		adm = 2
@@ -65,9 +60,8 @@ fixed_capital = 4116 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1470.1.1 = {
-	heir = {
+1470.1.1 = { 
+	heir = { 
 		name = "Roman"
 		monarch_name = "Roman"
 		dynasty = "Rurikovich"

@@ -1,7 +1,7 @@
 #2299 - Bolu
 owner = NOV
 controller = NOV
-culture = pontic_greek
+culture = novgorodian
 religion = bogomilist
 capital = "Bolu"
 trade_goods = fish

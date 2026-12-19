@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = afghani
-religion = sunni
+religion = manichean
 capital = "Gazni"
 trade_goods = rice
 base_tax = 2

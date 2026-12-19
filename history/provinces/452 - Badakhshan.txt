@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = afghani
-religion = sunni
+religion = manichean
 capital = "Munjan"
 trade_goods = gems#Rubies, Saphires
 base_tax = 1

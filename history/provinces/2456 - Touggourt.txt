@@ -2,7 +2,7 @@
 owner = FZA
 controller = FZA
 culture = berber
-religion = sunni
+religion = west_african_pagan
 capital = "Touggourt"
 trade_goods = spices
 base_tax = 1

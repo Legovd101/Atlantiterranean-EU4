@@ -5,4 +5,4 @@ tags={
 }
 name="Atlantiterranean"
 supported_version="v1.37.5.0"
-replace_path = "history"
+replace_path = "missions"

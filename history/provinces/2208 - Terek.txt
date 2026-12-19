@@ -1,8 +1,8 @@
 #2208 - Terek
 owner = BUL
 controller = BUL
-culture = dagestani
-religion = sunni
+culture = bulgarian
+religion = manichean
 capital = "Mozdok"
 trade_goods = livestock
 base_tax = 3

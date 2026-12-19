@@ -1,7 +1,7 @@
 #4309 - Aydin
 owner = POL
 controller = POL
-culture = greek
+culture = polish
 religion = bogomilist
 capital = "Aydin"
 trade_goods = salt#Major Ottoman Salt Work

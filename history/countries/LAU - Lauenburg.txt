@@ -3,13 +3,12 @@ add_government_reform = feudalism_reform
 government_rank = 1
 technology_group = western
 primary_culture = lower_saxon
-religion = catholic
-capital = 1857	# Lauenburg
-fixed_capital = 1857 # Cannot move capital away from this province & no power cost to move to it
-
+religion = anglo_pagan
+capital = 1857# Lauenburg
+fixed_capital = 1857# Cannot move capital away from this province & no power cost to move to it
 # Lüneburg (Dukes of Braunschweig-Lüneburg)
-1368.1.1 = {
-	monarch = {
+1368.1.1 = { 
+	monarch = { 
 		name = "Erich IV"
 		dynasty = "Askanier"
 		birth_date = 1354.1.1
@@ -18,9 +17,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1375.1.1 = {
-	heir = {
+1375.1.1 = { 
+	heir = { 
 		name = "Erich"
 		monarch_name = "Erich V"
 		dynasty = "Askanier"
@@ -32,9 +30,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 3
 	}
 }
-
-1411.1.1 = {
-	monarch = {
+1411.1.1 = { 
+	monarch = { 
 		name = "Erich V"
 		dynasty = "Askanier"
 		birth_date = 1375.1.1
@@ -43,9 +40,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 3
 	}
 }
-
-1411.1.1 = {
-	heir = {
+1411.1.1 = { 
+	heir = { 
 		name = "Bernhard"
 		monarch_name = "Bernhard II"
 		dynasty = "Askanier"
@@ -57,9 +53,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 3
 	}
 }
-
-1426.1.1 = {
-	monarch = {
+1426.1.1 = { 
+	monarch = { 
 		name = "Bernhard II"
 		dynasty = "Askanier"
 		birth_date = 1385.1.1
@@ -71,9 +66,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 	add_ruler_personality = inspiring_leader_personality
 	add_ruler_personality = benevolent_personality
 }
-
-1439.7.18 = {
-	heir = {
+1439.7.18 = { 
+	heir = { 
 		name = "Johann"
 		monarch_name = "Johann V"
 		dynasty = "Askanier"
@@ -85,9 +79,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 1
 	}
 }
-
-1463.7.16 = {
-	monarch = {
+1463.7.16 = { 
+	monarch = { 
 		name = "Johann V"
 		dynasty = "Askanier"
 		birth_date = 1439.7.18
@@ -96,9 +89,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 1
 	}
 }
-
-1488.1.1 = {
-	heir = {
+1488.1.1 = { 
+	heir = { 
 		name = "Magnus"
 		monarch_name = "Magnus I"
 		dynasty = "Askanier"
@@ -110,9 +102,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1507.8.15 = {
-	monarch = {
+1507.8.15 = { 
+	monarch = { 
 		name = "Magnus I"
 		dynasty = "Askanier"
 		birth_date = 1488.1.1
@@ -121,9 +112,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 2
 	}
 }
-
-1510.1.1 = {
-	heir = {
+1510.1.1 = { 
+	heir = { 
 		name = "Franz"
 		monarch_name = "Franz I"
 		dynasty = "Askanier"
@@ -135,9 +125,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 3
 	}
 }
-
-1543.8.1 = {
-	monarch = {
+1543.8.1 = { 
+	monarch = { 
 		name = "Franz I"
 		dynasty = "Askanier"
 		birth_date = 1510.1.1
@@ -146,9 +135,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 3
 	}
 }
-
-1547.8.10 = {
-	heir = {
+1547.8.10 = { 
+	heir = { 
 		name = "Franz"
 		monarch_name = "Franz II"
 		dynasty = "Askanier"
@@ -160,9 +148,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 2
 	}
 }
-
-1581.3.19 = {
-	monarch = {
+1581.3.19 = { 
+	monarch = { 
 		name = "Franz II"
 		dynasty = "Askanier"
 		birth_date = 1547.8.10
@@ -171,9 +158,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 2
 	}
 }
-	
-1581.3.19 = {
-	heir = {
+1581.3.19 = { 
+	heir = { 
 		name = "August"
 		monarch_name = "August"
 		dynasty = "Askanier"
@@ -185,9 +171,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 0
 	}
 }
-
-1619.7.2 = {
-	monarch = {
+1619.7.2 = { 
+	monarch = { 
 		name = "August"
 		dynasty = "Askanier"
 		birth_date = 1577.2.17
@@ -196,9 +181,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 0
 	}
 }
-
-1619.7.2 = {
-	heir = {
+1619.7.2 = { 
+	heir = { 
 		name = "Julius Heinrich"
 		monarch_name = "Julius Heinrich"
 		dynasty = "Askanier"
@@ -210,9 +194,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 0
 	}
 }
-
-1656.1.18 = {
-	monarch = {
+1656.1.18 = { 
+	monarch = { 
 		name = "Julius Heinrich"
 		dynasty = "Askanier"
 		birth_date = 1586.4.9
@@ -221,9 +204,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 0
 	}
 }
-
-1656.1.18 = {
-	heir = {
+1656.1.18 = { 
+	heir = { 
 		name = "Francis Erdmann"
 		monarch_name = "Francis Erdmann"
 		dynasty = "Askanier"
@@ -235,9 +217,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 0
 	}
 }
-
-1665.11.2 = {
-	monarch = {
+1665.11.2 = { 
+	monarch = { 
 		name = "Francis Erdmann"
 		dynasty = "Askanier"
 		birth_date = 1629.2.25
@@ -246,9 +227,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		adm = 0
 	}
 }
-
-1665.11.2 = {
-	heir = {
+1665.11.2 = { 
+	heir = { 
 		name = "Julius Franz"
 		monarch_name = "Julius Franz"
 		dynasty = "Askanier"
@@ -260,9 +240,8 @@ fixed_capital = 1857 # Cannot move capital away from this province & no power co
 		mil = 0
 	}
 }
-
-1666.7.30 = {
-	monarch = {
+1666.7.30 = { 
+	monarch = { 
 		name = "Julius Franz"
 		dynasty = "Askanier"
 		birth_date = 1641.9.16

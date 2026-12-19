@@ -2,14 +2,12 @@ government = tribal
 add_government_reform = tribal_federation
 technology_group = muslim
 primary_culture = bedouin_arabic
-religion = sunni
-capital = 392 # Deraiyah
+religion = arab_pagan
+capital = 392# Deraiyah
 religious_school = hanbali_school
-
 #Amirs of ad-Dar'iya
-
-1399.1.1 = {
-	monarch = {
+1399.1.1 = { 
+	monarch = { 
 		name = "Watban"
 		dynasty = "Sa'ud"
 		adm = 3
@@ -18,9 +16,8 @@ religious_school = hanbali_school
 	}
 	add_piety = 0.1
 }
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Mani"
 		monarch_name = "Mani"
 		dynasty = "Sa'ud"
@@ -32,9 +29,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1446.1.1 = {
-	monarch = {
+1446.1.1 = { 
+	monarch = { 
 		name = "Mani"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -42,9 +38,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1446.1.1 = {
-	heir = {
+1446.1.1 = { 
+	heir = { 
 		name = "Rabi'a"
 		monarch_name = "Rabi'a I"
 		dynasty = "Sa'ud"
@@ -56,9 +51,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1475.1.1 = {
-	monarch = {
+1475.1.1 = { 
+	monarch = { 
 		name = "Rabi'a I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -66,9 +60,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1475.1.1 = {
-	heir = {
+1475.1.1 = { 
+	heir = { 
 		name = "Musa"
 		monarch_name = "Musa I"
 		dynasty = "Sa'ud"
@@ -80,9 +73,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-		
-1500.1.1 = {
-	monarch = {
+1500.1.1 = { 
+	monarch = { 
 		name = "Musa I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -90,9 +82,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1500.1.1 = {
-	heir = {
+1500.1.1 = { 
+	heir = { 
 		name = "Ibrahim"
 		monarch_name = "Ibrahim I"
 		dynasty = "Sa'ud"
@@ -104,9 +95,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1533.1.1 = {
-	monarch = {
+1533.1.1 = { 
+	monarch = { 
 		name = "Ibrahim I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -114,9 +104,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1533.1.1 = {
-	heir = {
+1533.1.1 = { 
+	heir = { 
 		name = "Markhan"
 		monarch_name = "Markhan I"
 		dynasty = "Sa'ud"
@@ -128,9 +117,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1566.1.1 = {
-	monarch = {
+1566.1.1 = { 
+	monarch = { 
 		name = "Markhan I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -138,9 +126,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1566.1.1 = {
-	heir = {
+1566.1.1 = { 
+	heir = { 
 		name = "Rabi'a"
 		monarch_name = "Rabi'a II"
 		dynasty = "Sa'ud"
@@ -152,9 +139,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1600.1.1 = {
-	monarch = {
+1600.1.1 = { 
+	monarch = { 
 		name = "Rabi'a II"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -162,9 +148,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1600.1.1 = {
-	heir = {
+1600.1.1 = { 
+	heir = { 
 		name = "Watban"
 		monarch_name = "Watban"
 		dynasty = "Sa'ud"
@@ -176,9 +161,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1630.1.1 = {
-	monarch = {
+1630.1.1 = { 
+	monarch = { 
 		name = "Watban"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -186,9 +170,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1630.1.1 = {
-	heir = {
+1630.1.1 = { 
+	heir = { 
 		name = "Markhan"
 		monarch_name = "Markhan II"
 		dynasty = "Sa'ud"
@@ -200,9 +183,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1654.1.1 = {
-	monarch = {
+1654.1.1 = { 
+	monarch = { 
 		name = "Markhan II"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -210,9 +192,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1654.1.1 = {
-	heir = {
+1654.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad I"
 		dynasty = "Sa'ud"
@@ -224,9 +205,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1654.6.1 = {
-	monarch = {
+1654.6.1 = { 
+	monarch = { 
 		name = "Muhammad I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -234,9 +214,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1654.6.1 = {
-	heir = {
+1654.6.1 = { 
+	heir = { 
 		name = "Nasir"
 		monarch_name = "Nasir I"
 		dynasty = "Sa'ud"
@@ -248,9 +227,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1672.1.1 = {
-	monarch = {
+1672.1.1 = { 
+	monarch = { 
 		name = "Nasir I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -258,9 +236,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1672.1.1 = {
-	heir = {
+1672.1.1 = { 
+	heir = { 
 		name = "Markhan"
 		monarch_name = "Markhan III"
 		dynasty = "Sa'ud"
@@ -269,12 +246,11 @@ religious_school = hanbali_school
 		claim = 95
 		adm = 2
 		dip = 2
-		mil = 2 
+		mil = 2
 	}
 }
-
-1673.4.20 = {
-	monarch = {
+1673.4.20 = { 
+	monarch = { 
 		name = "Markhan III"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -282,9 +258,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1673.4.20 = {
-	heir = {
+1673.4.20 = { 
+	heir = { 
 		name = "Ibrahim"
 		monarch_name = "Ibrahim II"
 		dynasty = "Sa'ud"
@@ -296,9 +271,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	monarch = {
+1690.1.1 = { 
+	monarch = { 
 		name = "Ibrahim II"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -306,9 +280,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	heir = {
+1690.1.1 = { 
+	heir = { 
 		name = "Idris"
 		monarch_name = "Idris"
 		dynasty = "Sa'ud"
@@ -320,9 +293,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1694.1.1 = {
-	monarch = {
+1694.1.1 = { 
+	monarch = { 
 		name = "Idris"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -330,9 +302,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1694.1.1 = {
-	heir = {
+1694.1.1 = { 
+	heir = { 
 		name = "Sultan"
 		monarch_name = "Sultan"
 		dynasty = "Sa'ud"
@@ -344,9 +315,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1699.1.1 = {
-	monarch = {
+1699.1.1 = { 
+	monarch = { 
 		name = "Sultan"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -354,11 +324,10 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1699.1.1 = {
-	heir = {
+1699.1.1 = { 
+	heir = { 
 		name = "'Abd Allah"
-		monarch_name ="'Abd Allah"
+		monarch_name = "'Abd Allah"
 		dynasty = "Sa'ud"
 		birth_date = 1680.1.1
 		death_date = 1709.3.1
@@ -368,9 +337,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1708.1.1 = {
-	monarch = {
+1708.1.1 = { 
+	monarch = { 
 		name = "'Abd Allah"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -378,9 +346,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1708.1.1 = {
-	heir = {
+1708.1.1 = { 
+	heir = { 
 		name = "Musa"
 		monarch_name = "Musa I"
 		dynasty = "Sa'ud"
@@ -392,9 +359,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1709.3.1 = {
-	monarch = {
+1709.3.1 = { 
+	monarch = { 
 		name = "Musa I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -402,9 +368,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1709.3.1 = {
-	heir = {
+1709.3.1 = { 
+	heir = { 
 		name = "Sa'ud"
 		monarch_name = "Sa'ud I"
 		dynasty = "Sa'ud"
@@ -416,9 +381,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1720.1.1 = {
-	monarch = {
+1720.1.1 = { 
+	monarch = { 
 		name = "Sa'ud I"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -426,9 +390,8 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
-1720.1.1 = {
-	heir = {
+1720.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad II"
 		dynasty = "Sa'ud"
@@ -440,9 +403,8 @@ religious_school = hanbali_school
 		mil = 6
 	}
 }
-
-1720.12.1 = {
-	monarch = {
+1720.12.1 = { 
+	monarch = { 
 		name = "Muhammad II"
 		dynasty = "Sa'ud"
 		dip = 4
@@ -450,9 +412,8 @@ religious_school = hanbali_school
 		mil = 6
 	}
 }
-
-1720.12.1 = {
-	heir = {
+1720.12.1 = { 
+	heir = { 
 		name = "Zayid"
 		monarch_name = "Zayid"
 		dynasty = "Sa'ud"
@@ -464,10 +425,9 @@ religious_school = hanbali_school
 		mil = 2
 	}
 }
-
 # The First Saudi State
-1725.6.12 = {
-	monarch = {
+1725.6.12 = { 
+	monarch = { 
 		name = "Zayid"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -475,11 +435,10 @@ religious_school = hanbali_school
 		mil = 2
 	}
 	government = monarchy
-add_government_reform = iqta
+	add_government_reform = iqta
 }
-
-1725.6.12 = {
-	heir = {
+1725.6.12 = { 
+	heir = { 
 		name = "'Abd al-'Aziz"
 		monarch_name = "'Abd al-'Aziz I"
 		dynasty = "Sa'ud"
@@ -491,9 +450,8 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
-
-1765.6.20 = {
-	monarch = {
+1765.6.20 = { 
+	monarch = { 
 		name = "'Abd al-'Aziz I"
 		dynasty = "Saud"
 		dip = 3
@@ -501,9 +459,8 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
-
-1765.6.20 = {
-	heir = {
+1765.6.20 = { 
+	heir = { 
 		name = "Saud"
 		monarch_name = "Saud II"
 		dynasty = "Sa'ud"
@@ -515,9 +472,8 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
-
-1803.1.1 = {
-	monarch = {
+1803.1.1 = { 
+	monarch = { 
 		name = "Saud II"
 		dynasty = "Sa'ud"
 		dip = 2
@@ -525,9 +481,8 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
-
-1803.1.1 = {
-	heir = {
+1803.1.1 = { 
+	heir = { 
 		name = "Abdullah"
 		monarch_name = "Abdullah I"
 		dynasty = "Sa'ud"
@@ -539,9 +494,8 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
-
-1814.1.1 = {
-	monarch = {
+1814.1.1 = { 
+	monarch = { 
 		name = "Abdullah I"
 		dynasty = "Sa'ud"
 		dip = 3
@@ -549,3 +503,4 @@ add_government_reform = iqta
 		mil = 5
 	}
 }
+government_rank = 1

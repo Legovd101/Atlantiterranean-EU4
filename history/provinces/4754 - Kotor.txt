@@ -1,7 +1,7 @@
 # 4754 - Kotor
 owner = HUN
 controller = HUN
-culture = serbian
+culture = albanian
 religion = sethianism
 capital = "Kotor"
 trade_goods = naval_supplies

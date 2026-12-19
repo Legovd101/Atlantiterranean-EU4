@@ -1,6 +1,6 @@
 # 4767 - Zweibrücken
 capital = "Zweibrücken"
-culture = welsh
+culture = gallian
 religion = hellenic_pagan
 trade_goods = cloth
 owner = ENG

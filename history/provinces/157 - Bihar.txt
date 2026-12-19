@@ -1,8 +1,8 @@
 #157 - Bihar
 owner = SLO
 controller = SLO
-culture = transylvanian
-religion = orthodox
+culture = slovak
+religion = slavic_pagan
 capital = "Oradea"
 trade_goods = lumber
 base_tax = 2

@@ -2,7 +2,7 @@
 owner = AFG
 controller = AFG
 culture = uzbehk
-religion = sunni
+religion = manichean
 capital = "Kulob"
 trade_goods = carpet
 base_tax = 2

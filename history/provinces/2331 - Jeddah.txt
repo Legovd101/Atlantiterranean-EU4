@@ -2,7 +2,7 @@
 owner = HED
 controller = HED
 culture = hejazi_culture
-religion = sunni
+religion = coptic
 capital = "Jiddah"
 trade_goods = apiculture
 base_tax = 2

@@ -1,7 +1,7 @@
 # 4780 - Ohrid
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = sethianism
 capital = "Ohrid"
 trade_goods = wool

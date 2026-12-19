@@ -1,7 +1,7 @@
 #4318 - Atfih
 owner = EGY
 controller = EGY
-culture = old_egyptian
+culture = lower_egyptian
 religion = kemetism
 capital = "Atfih"
 trade_goods = paper

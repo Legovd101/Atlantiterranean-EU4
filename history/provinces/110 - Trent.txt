@@ -1,7 +1,7 @@
 #110 - Trent
 owner = MON
 controller = MON
-culture = croatian
+culture = montenegrin
 religion = slavic_pagan
 base_tax = 4
 base_production = 3

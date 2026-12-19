@@ -2,8 +2,8 @@
 owner = MOS
 controller = MOS
 capital = "Yur"
-culture = russian
-religion = orthodox
+culture = uralic
+religion = tengri_pagan_reformed
 trade_goods = grain
 base_tax = 3
 base_production = 3

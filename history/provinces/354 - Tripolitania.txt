@@ -1,7 +1,7 @@
 #354 - Tripoli
-owner = FZA
-controller = FZA
-culture = greek
+owner = VEN
+controller = VEN
+culture = egyptian_greek
 religion = valentinianism
 capital = "Tripoli"#Tripoli in the West.
 trade_goods = cloth
@@ -16,4 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 extra_cost = 16
 center_of_trade = 2
-add_core = FZA
+add_core = VEN

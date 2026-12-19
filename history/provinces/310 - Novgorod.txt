@@ -1,8 +1,8 @@
 # 310 - Novgorod
 owner = MOS
 controller = MOS
-culture = novgorodian
-religion = orthodox
+culture = karelian
+religion = finnish_pagan
 base_tax = 7
 base_production = 7
 trade_goods = fur

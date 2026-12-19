@@ -2,7 +2,7 @@
 owner = SWI
 controller = SWI
 culture = swiss
-religion = germanic_pagan
+religion = hellenic_pagan
 capital = "Lausanne"
 trade_goods = gunpowder
 base_tax = 3

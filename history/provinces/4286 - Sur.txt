@@ -2,7 +2,7 @@
 owner = ORM
 controller = ORM
 culture = omani_culture
-religion = ibadi
+religion = zoroastrian
 capital = "Qalhat"
 trade_goods = spices
 base_tax = 2

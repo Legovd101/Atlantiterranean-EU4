@@ -1,8 +1,8 @@
 #Ladoga
 owner = MOS
 controller = MOS
-culture = novgorodian
-religion = orthodox
+culture = karelian
+religion = finnish_pagan
 base_tax = 4
 base_production = 4
 trade_goods = tar

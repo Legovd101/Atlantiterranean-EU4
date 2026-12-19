@@ -1,8 +1,8 @@
 #255 - Kalisz
-owner = TEU
-controller = TEU
-culture = polish
-religion = catholic
+owner = KRA
+controller = KRA
+culture = schlesian
+religion = slavic_pagan
 capital = "Kalisz"
 trade_goods = cloth
 base_tax = 3
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = TEU
+add_core = KRA

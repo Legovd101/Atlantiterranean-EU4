@@ -1,7 +1,7 @@
 #152 - Varazd
 owner = RMN
 controller = RMN
-culture = croatian
+culture = romanian
 religion = hellenic_pagan
 capital = "Varazdin"
 trade_goods = cloth

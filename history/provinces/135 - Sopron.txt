@@ -1,8 +1,8 @@
 #135 - Sopron (Sopron + Vas + Moson + Zala)
 owner = SLO
 controller = SLO
-culture = hungarian
-religion = catholic
+culture = slovak
+religion = slavic_pagan
 capital = "Sopron"
 trade_goods = grain
 base_tax = 3

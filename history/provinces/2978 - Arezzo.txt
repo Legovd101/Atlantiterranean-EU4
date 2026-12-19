@@ -2,7 +2,7 @@
 owner = SER
 controller = SER
 culture = serbian
-religion = slavic_pagan
+religion = orthodox
 base_tax = 6
 base_production = 6
 trade_goods = livestock

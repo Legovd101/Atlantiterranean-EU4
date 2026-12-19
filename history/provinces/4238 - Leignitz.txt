@@ -3,7 +3,7 @@
 owner = GLG
 controller = GLG
 culture = schlesian
-religion = catholic
+religion = slavic_pagan
 capital = "Liegnitz"
 trade_goods = glass
 base_tax = 4

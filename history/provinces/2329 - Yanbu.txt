@@ -2,7 +2,7 @@
 owner = MDA
 controller = MDA
 culture = hejazi_culture
-religion = sunni
+religion = arab_pagan
 capital = "Yanbu"
 trade_goods = cloth
 base_tax = 1

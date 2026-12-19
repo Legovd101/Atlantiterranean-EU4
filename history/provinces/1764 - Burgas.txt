@@ -1,7 +1,7 @@
 #1764 - Burgas
 owner = HUN
 controller = HUN
-culture = bulgarian
+culture = hungarian
 religion = orthodox
 capital = "Burgas"
 trade_goods = salt

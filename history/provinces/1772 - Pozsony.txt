@@ -2,7 +2,7 @@
 owner = SLO
 controller = SLO
 culture = slovak
-religion = catholic
+religion = slavic_pagan
 capital = "Pressburg"
 trade_goods = apiculture
 base_tax = 5

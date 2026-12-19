@@ -2,7 +2,7 @@
 owner = YEM
 controller = YEM
 culture = yemeni_culture
-religion = sunni
+religion = coptic
 capital = "Al Mukha"
 trade_goods = coffee
 base_tax = 3

@@ -1,10 +1,9 @@
 # 4775 - Bielefeld
-owner = BRG
-controller = BRG
-add_core = BRG
+owner = HAN
+controller = HAN
 add_core = LPP
 culture = hannoverian
-religion = catholic
+religion = germanic_pagan
 trade_goods = cloth#linen
 capital = "Bielefeld"
 base_tax = 2
@@ -15,3 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = HAN

@@ -2,7 +2,7 @@
 owner = DAW
 controller = DAW
 culture = bedouin_arabic
-religion = sunni
+religion = arab_pagan
 capital = "Yabrin"
 trade_goods = dates
 base_tax = 1

@@ -2,7 +2,7 @@
 owner = YAS
 controller = YAS
 culture = gulf_arabic
-religion = sunni
+religion = zoroastrian
 capital = "Liwa"
 trade_goods = camel
 base_tax = 1

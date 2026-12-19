@@ -15,3 +15,4 @@ is_city = no
 owner = HAT
 controller = HAT
 add_core = HAT
+discovered_by = western
