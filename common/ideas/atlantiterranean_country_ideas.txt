@@ -1,0 +1,43 @@
+POW_ideas = {
+	start = {
+		no_religion_penalty = yes
+		global_prov_trade_power_modifier = 0.1
+	}
+	
+	bonus = {
+		province_warscore_cost = -0.05
+	}
+	
+	trigger = {
+		tag = POW
+	}
+	free = yes
+	
+	POW_1 = {
+		global_unrest = -2
+		global_autonomy = -0.05
+	}
+	POW_2 = {
+		years_of_nationalism = -5
+		core_creation = -0.1
+	}
+	POW_3 = {
+		development_cost = -0.05
+	}
+	POW_4 = {
+		governing_capacity_modifier = 0.15
+		merchants = 1
+	}
+	POW_5 = {
+		build_cost = -0.15
+		naval_forcelimit_modifier = 0.1
+	}
+	POW_6 = {
+		movement_speed = 0.1
+		land_attrition = -0.15
+	}
+	POW_7 = {
+		global_manpower_modifier = 0.15
+		land_forcelimit_modifier = 0.1
+	}
+}

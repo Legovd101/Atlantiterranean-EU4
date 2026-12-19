@@ -177,7 +177,7 @@ POW_3 = {
 			give_claims = { region = northeast_america_region }
 			add_country_modifier = {
 				name = new_rome_of_the_west
-				duration = 18250
+				duration = 36500
 			}
 		}
 	}
@@ -341,6 +341,7 @@ POW_5 = {
 			navy_size_percentage = 0.9
 		}
 		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_ziapana_tt
 			give_claims = { region = iberia_region }
 			add_country_modifier = {
 				name = naval_reform
