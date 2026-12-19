@@ -3,5 +3,4 @@ primary_culture = icelandic
 religion = catholic
 technology_group = western
 capital = 1096#Rejkyavik
-add_government_reform = 
 government_rank = 1

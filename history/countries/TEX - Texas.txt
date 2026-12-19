@@ -3,5 +3,4 @@ technology_group = western
 religion = totemism
 primary_culture = avian
 capital = 888
-add_government_reform = 
 government_rank = 1

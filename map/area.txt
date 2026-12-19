@@ -161,7 +161,8 @@ north_pacific_coast_area = {
 coast_of_brazil_sea_area = { 
 	1534 
 }
-coast_of_guyana_area = { 
+coast_of_guyana_area = {
+	367 
 }
 celtic_sea_area = { 
 	1285 1288 1289 
@@ -176,6 +177,7 @@ argentine_sea_area = {
 	1535 1536 1537 1538 1588 1594 1595 1607 
 }
 gulf_of_st_lawrence_area = { 
+	369
 }
 gulf_stream_area = { 
 	1499 1500 1501 1502 
@@ -354,7 +356,8 @@ central_italy_area = {
 munster_area = { 
 	4377 375 4118 1881 1096 
 }
-connacht_area = { 
+connacht_area = {
+	242
 }
 leinster_area = { 
 	4120 373 4379 4119 376 
@@ -362,21 +365,29 @@ leinster_area = {
 ulster_area = { 
 	4380 4121 4374 4373 233 
 }
-kingdom_of_the_isles_area = { 
+kingdom_of_the_isles_area = {
+	4364
 }
-highlands_area = { 
+highlands_area = {
+	4110
 }
-lowlands_area = { 
+lowlands_area = {
+	244
 }
-wales_area = { 
+wales_area = {
+	245
 }
-scottish_marches_area = { 
+scottish_marches_area = {
+	247
 }
-yorkshire_area = { 
+yorkshire_area = {
+	249
 }
-west_midlands_area = { 
+west_midlands_area = {
+	250
 }
 east_midlands_area = { 
+	251
 }
 wessex_area = { 
 	234 239 4130 372 
@@ -2449,6 +2460,7 @@ st_john_valley_area = {
 	2570 2571 4896 
 }
 newfoundland_area = { 
+	252
 }
 labrador_area = { 
 	997 4370 1860 243 

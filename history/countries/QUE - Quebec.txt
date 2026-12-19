@@ -3,6 +3,4 @@ religion = sol_invictus
 primary_culture = brasenican
 technology_group = western
 capital = 994
-add_government_reform = 
 government_rank = 1
-add_government_reform = 
