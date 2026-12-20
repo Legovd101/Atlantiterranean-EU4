@@ -4,6 +4,7 @@ tags={
 	"Map"
 }
 name="Atlantiterranean"
+replace_path="missions"
+replace_path="common/bookmarks"
 supported_version="v1.37.5.0"
-replace_path = "missions"
-replace_path = "common/bookmarks"
+remote_file_id="3859711248"
