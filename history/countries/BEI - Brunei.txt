@@ -1,13 +1,12 @@
 government = monarchy
 add_government_reform = mandala_reform
 primary_culture = bornean
-religion = sunni
+religion = hinduism
 technology_group = chinese
-capital = 636	# Brunei Town
+capital = 636# Brunei Town
 religious_school = shafii_school
-
-1399.1.1 = {
-	monarch = {
+1399.1.1 = { 
+	monarch = { 
 		name = "Muhammad"
 		dynasty = "Bolkiah"
 		adm = 2
@@ -16,9 +15,8 @@ religious_school = shafii_school
 	}
 	add_piety = 0.1
 }
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Pateh Berbai"
 		monarch_name = "Ahmad"
 		dynasty = "Bolkiah"
@@ -30,9 +28,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1415.1.1 = {
-	monarch = {
+1415.1.1 = { 
+	monarch = { 
 		name = "Ahmad"
 		dynasty = "Bolkiah"
 		adm = 1
@@ -40,9 +37,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1415.1.1 = {
-	heir = {
+1415.1.1 = { 
+	heir = { 
 		name = "Sulaymân"
 		monarch_name = "Sulaymân"
 		dynasty = "Bolkiah"
@@ -54,9 +50,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1432.1.1 = {
-	monarch = {
+1432.1.1 = { 
+	monarch = { 
 		name = "Sulaymân"
 		dynasty = "Bolkiah"
 		adm = 4
@@ -64,9 +59,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1460.1.1 = {
-	heir = {
+1460.1.1 = { 
+	heir = { 
 		name = "Bulkiah"
 		monarch_name = "Bulkiah"
 		dynasty = "Bolkiah"
@@ -76,23 +70,21 @@ religious_school = shafii_school
 		adm = 2
 		dip = 4
 		mil = 6
-		leader = {	name = "Bulkiah"               	type = general	fire = 4	shock = 3	manuever = 4	siege = 0}
+		leader = { name = "Bulkiah" type = general fire = 4 shock = 3 manuever = 4 siege = 0 }
 	}
 }
-
-1485.1.1 = {
-	monarch = {
+1485.1.1 = { 
+	monarch = { 
 		name = "Bulkiah"
 		dynasty = "Bolkiah"
 		adm = 2
 		dip = 4
 		mil = 6
-		leader = {	name = "Bulkiah"               	type = general	fire = 4	shock = 3	manuever = 4	siege = 0}
+		leader = { name = "Bulkiah" type = general fire = 4 shock = 3 manuever = 4 siege = 0 }
 	}
 }
-
-1485.1.1 = {
-	heir = {
+1485.1.1 = { 
+	heir = { 
 		name = "'Abd al-Qahhar"
 		monarch_name = "'Abd al-Qahhar"
 		dynasty = "Bolkiah"
@@ -104,9 +96,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1524.1.1 = {
-	monarch = {
+1524.1.1 = { 
+	monarch = { 
 		name = "'Abd al-Qahhar"
 		dynasty = "Bolkiah"
 		adm = 2
@@ -114,9 +105,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1524.1.1 = {
-	heir = {
+1524.1.1 = { 
+	heir = { 
 		name = "Sayf ar-Rijal"
 		monarch_name = "Sayf ar-Rijal"
 		dynasty = "Bolkiah"
@@ -128,9 +118,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1530.1.1 = {
-	monarch = {
+1530.1.1 = { 
+	monarch = { 
 		name = "Sayf ar-Rijal"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -138,9 +127,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1530.1.1 = {
-	heir = {
+1530.1.1 = { 
+	heir = { 
 		name = "Shâh Bruni"
 		monarch_name = "Shâh Bruni"
 		dynasty = "Bolkiah"
@@ -152,9 +140,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1578.1.1 = {
-	monarch = {
+1578.1.1 = { 
+	monarch = { 
 		name = "Shâh Brunî"
 		dynasty = "Bolkiah"
 		adm = 4
@@ -162,9 +149,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1578.1.1 = {
-	heir = {
+1578.1.1 = { 
+	heir = { 
 		name = "Hasan"
 		monarch_name = "Hasan"
 		dynasty = "Bolkiah"
@@ -176,9 +162,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1582.1.1 = {
-	monarch = {
+1582.1.1 = { 
+	monarch = { 
 		name = "Hasan"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -186,9 +171,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1582.1.1 = {
-	heir = {
+1582.1.1 = { 
+	heir = { 
 		name = "'Abd al-Jalîl"
 		monarch_name = "'Abd al-Jalîl I"
 		dynasty = "Bolkiah"
@@ -200,9 +184,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1598.1.1 = {
-	monarch = {
+1598.1.1 = { 
+	monarch = { 
 		name = "'Abd al-Jalîl I"
 		dynasty = "Bolkiah"
 		adm = 2
@@ -210,9 +193,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1598.1.1 = {
-	heir = {
+1598.1.1 = { 
+	heir = { 
 		name = "'Abd al-Jalîl II"
 		monarch_name = "'Abd al-Jalîl II"
 		dynasty = "Bolkiah"
@@ -224,9 +206,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-		
-1659.1.1 = {
-	monarch = {
+1659.1.1 = { 
+	monarch = { 
 		name = "'Abd al-Jalîl II"
 		dynasty = "Bolkiah"
 		adm = 6
@@ -234,9 +215,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1659.1.1 = {	
-	heir = {
+1659.1.1 = { 
+	heir = { 
 		name = "Muhammad 'Alî"
 		monarch_name = "Muhammad 'Alî"
 		dynasty = "Bolkiah"
@@ -248,9 +228,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1660.1.1 = {
-	monarch = {
+1660.1.1 = { 
+	monarch = { 
 		name = "Muhammad 'Alî"
 		dynasty = "Bolkiah"
 		adm = 2
@@ -258,9 +237,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1660.1.1 = {
-	heir = {
+1660.1.1 = { 
+	heir = { 
 		name = "'Abd al-Mubin"
 		monarch_name = "'Abd al-Mubin"
 		dynasty = "Bolkiah"
@@ -272,9 +250,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1661.11.7 = {
-	monarch = {
+1661.11.7 = { 
+	monarch = { 
 		name = "'Abd al-Mubin"
 		dynasty = "Bolkiah"
 		adm = 0
@@ -282,9 +259,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1661.11.7 = {
-	heir = {
+1661.11.7 = { 
+	heir = { 
 		name = "Muhyî ad-Dîn"
 		monarch_name = "Muhyî ad-Dîn"
 		dynasty = "Bolkiah"
@@ -296,9 +272,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1673.1.1 = {
-	monarch = {
+1673.1.1 = { 
+	monarch = { 
 		name = "Muhyî ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 4
@@ -306,9 +281,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1673.1.1 = {
-	heir = {
+1673.1.1 = { 
+	heir = { 
 		name = "Nasr ad-Dîn"
 		monarch_name = "Nasr ad-Dîn"
 		dynasty = "Bolkiah"
@@ -320,9 +294,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	monarch = {
+1690.1.1 = { 
+	monarch = { 
 		name = "Nasr ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -330,9 +303,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	heir = {
+1690.1.1 = { 
+	heir = { 
 		name = "Kamâl ad-Dîn"
 		monarch_name = "Kamâl ad-Dîn"
 		dynasty = "Bolkiah"
@@ -344,9 +316,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1710.1.1 = {
-	monarch = {
+1710.1.1 = { 
+	monarch = { 
 		name = "Kamâl ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 4
@@ -354,9 +325,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1710.1.1 = {
-	heir = {
+1710.1.1 = { 
+	heir = { 
 		name = "Alâ' ad-Dîn"
 		monarch_name = "Alâ' ad-Dîn"
 		dynasty = "Bolkiah"
@@ -368,9 +338,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1740.1.1 = {
-	monarch = {
+1740.1.1 = { 
+	monarch = { 
 		name = "Alâ' ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 2
@@ -378,9 +347,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1740.1.1 = {
-	heir = {
+1740.1.1 = { 
+	heir = { 
 		name = "Sayf ad-Dîn"
 		monarch_name = "Sayf ad-Dîn I"
 		dynasty = "Bolkiah"
@@ -392,9 +360,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1762.1.1 = {
-	monarch = {
+1762.1.1 = { 
+	monarch = { 
 		name = "Sayf ad-Dîn I"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -402,9 +369,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1762.1.1 = {
-	heir = {
+1762.1.1 = { 
+	heir = { 
 		name = "Muhammad Jamâl ad-Dîn"
 		monarch_name = "Muhammad Jamâl ad-Dîn"
 		dynasty = "Bolkiah"
@@ -416,9 +382,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1795.7.11 = {
-	monarch = {
+1795.7.11 = { 
+	monarch = { 
 		name = "Muhammad Jamâl ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -426,9 +391,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1795.7.11 = {
-	heir = {
+1795.7.11 = { 
+	heir = { 
 		name = "Muhammad Tâj ad-Dîn"
 		monarch_name = "Muhammad Tâj ad-Dîn"
 		dynasty = "Bolkiah"
@@ -440,9 +404,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1796.2.17 = {
-	monarch = {
+1796.2.17 = { 
+	monarch = { 
 		name = "Muhammad Tâj ad-Dîn"
 		dynasty = "Bolkiah"
 		adm = 3
@@ -450,9 +413,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1796.2.17 = {
-	heir = {
+1796.2.17 = { 
+	heir = { 
 		name = "Muhammad Khân dhul 'Alam"
 		monarch_name = "Muhammad Khân dhul 'Alam"
 		dynasty = "Bolkiah"
@@ -464,9 +426,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1807.2.14 = {
-	monarch = {
+1807.2.14 = { 
+	monarch = { 
 		name = "Muhammad Khân dhul 'Alam"
 		dynasty = "Bolkiah"
 		adm = 1
@@ -474,3 +435,4 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
+government_rank = 1

@@ -1,14 +1,13 @@
 government = monarchy
 add_government_reform = plutocratic_reform
 primary_culture = malayan
-religion = sunni
+religion = hinduism
 technology_group = chinese
-capital = 2394	# Kedah
-fixed_capital = 2394 # Cannot move capital away from this province & no power cost to move to it
+capital = 2394# Kedah
+fixed_capital = 2394# Cannot move capital away from this province & no power cost to move to it
 religious_school = maliki_school
-
-1136.1.1 = {
-	monarch = {
+1136.1.1 = { 
+	monarch = { 
 		name = "Mudzafar Shâh"
 		dynasty = "Kedah"
 		adm = 4
@@ -17,9 +16,8 @@ religious_school = maliki_school
 	}
 	add_piety = 0.1
 }
-
-1160.1.1 = {
-	heir = {
+1160.1.1 = { 
+	heir = { 
 		name = "Mu'adzam Shâh"
 		monarch_name = "Mu'adzam Shâh"
 		dynasty = "Kedah"
@@ -31,9 +29,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1179.1.1 = {
-	monarch = {
+1179.1.1 = { 
+	monarch = { 
 		name = "Mu'adzam Shâh"
 		dynasty = "Kedah"
 		adm = 3
@@ -41,9 +38,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1180.1.1 = {
-	heir = {
+1180.1.1 = { 
+	heir = { 
 		name = "Muhammad Shâh"
 		monarch_name = "Muhammad Shâh"
 		dynasty = "Kedah"
@@ -55,9 +51,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1201.1.1 = {
-	monarch = {
+1201.1.1 = { 
+	monarch = { 
 		name = "Muhammad Shâh"
 		dynasty = "Kedah"
 		adm = 2
@@ -65,9 +60,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1201.1.1 = {
-	heir = {
+1201.1.1 = { 
+	heir = { 
 		name = "Mudzaffar Shâh"
 		monarch_name = "Mudzaffar Shâh II"
 		dynasty = "Kedah"
@@ -79,9 +73,8 @@ religious_school = maliki_school
 		mil = 4
 	}
 }
-
-1236.1.1 = {
-	monarch = {
+1236.1.1 = { 
+	monarch = { 
 		name = "Mudzaffar Shâh II"
 		dynasty = "Kedah"
 		adm = 4
@@ -89,9 +82,8 @@ religious_school = maliki_school
 		mil = 4
 	}
 }
-
-1250.1.1 = {
-	heir = {
+1250.1.1 = { 
+	heir = { 
 		name = "Mahmûd Shâh"
 		monarch_name = "Mahmûd Shâh"
 		dynasty = "Kedah"
@@ -103,9 +95,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1280.1.1 = {
-	monarch = {
+1280.1.1 = { 
+	monarch = { 
 		name = "Mahmûd Shâh"
 		dynasty = "Kedah"
 		adm = 3
@@ -113,9 +104,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1300.1.1 = {
-	heir = {
+1300.1.1 = { 
+	heir = { 
 		name = "Ibrâhîm Shâh"
 		monarch_name = "Ibrâhîm Shâh"
 		dynasty = "Kedah"
@@ -127,19 +117,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1321.1.1 = {
-	monarch = {
+1321.1.1 = { 
+	monarch = { 
 		name = "Ibrâhîm Shâh"
 		dynasty = "Kedah"
 		adm = 3
-		dip =2
+		dip = 2
 		mil = 3
 	}
 }
-
-1350.1.1 = {
-	heir = {
+1350.1.1 = { 
+	heir = { 
 		name = "Sulaiman Shâh"
 		monarch_name = "Sulaiman Shâh"
 		dynasty = "Kedah"
@@ -151,19 +139,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1373.1.1 = {
-	monarch = {
+1373.1.1 = { 
+	monarch = { 
 		name = "Sulaiman Shâh"
 		dynasty = "Kedah"
 		adm = 3
-		dip =3
+		dip = 3
 		mil = 3
 	}
 }
-
-1400.1.1 = {
-	heir = {
+1400.1.1 = { 
+	heir = { 
 		name = "Ataullah Muhammad Shâh"
 		monarch_name = "Ataullah Muhammad Shâh"
 		dynasty = "Kedah"
@@ -175,19 +161,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1422.1.1 = {
-	monarch = {
+1422.1.1 = { 
+	monarch = { 
 		name = "Ataullah Muhammad Shâh"
 		dynasty = "Kedah"
 		adm = 3
-		dip =3
+		dip = 3
 		mil = 3
 	}
 }
-
-1430.1.1 = {
-	heir = {
+1430.1.1 = { 
+	heir = { 
 		name = "Muhammad Jiwa Zainal Adilin"
 		monarch_name = "Muhammad Jiwa Zainal Adilin"
 		dynasty = "Kedah"
@@ -199,19 +183,17 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1472.1.1 = {
-	monarch = {
+1472.1.1 = { 
+	monarch = { 
 		name = "Muhammad Jiwa Zainal Adilin"
 		dynasty = "Kedah"
 		adm = 3
-		dip =3
+		dip = 3
 		mil = 2
 	}
 }
-
-1480.1.1 = {
-	heir = {
+1480.1.1 = { 
+	heir = { 
 		name = "Mahmûd Shâh"
 		monarch_name = "Mahmûd Shâh II"
 		dynasty = "Kedah"
@@ -223,19 +205,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1506.1.1 = {
-	monarch = {
+1506.1.1 = { 
+	monarch = { 
 		name = "Mahmûd Shâh II"
 		dynasty = "Kedah"
 		adm = 2
-		dip =3
+		dip = 3
 		mil = 3
 	}
 }
-
-1520.1.1 = {
-	heir = {
+1520.1.1 = { 
+	heir = { 
 		name = "Mudzaffar Shâh"
 		monarch_name = "Mudzaffar Shâh II"
 		dynasty = "Kedah"
@@ -247,19 +227,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1546.1.1 = {
-	monarch = {
+1546.1.1 = { 
+	monarch = { 
 		name = "Mudzaffar Shâh II"
 		dynasty = "Kedah"
 		adm = 3
-		dip =3
+		dip = 3
 		mil = 3
 	}
 }
-
-1560.1.1 = {
-	heir = {
+1560.1.1 = { 
+	heir = { 
 		name = "Sulaiman Shâh"
 		monarch_name = "Sulaiman Shâh II"
 		dynasty = "Kedah"
@@ -271,19 +249,17 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1602.1.1 = {
-	monarch = {
+1602.1.1 = { 
+	monarch = { 
 		name = "Sulaiman Shâh II"
 		dynasty = "Kedah"
 		adm = 3
-		dip =3
+		dip = 3
 		mil = 3
 	}
 }
-
-1602.1.1 = {
-	heir = {
+1602.1.1 = { 
+	heir = { 
 		name = "Rijaluddin Muhammad Shâh"
 		monarch_name = "Rijaluddin Muhammad Shâh"
 		dynasty = "Kedah"
@@ -295,9 +271,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1625.1.1 = {
-	monarch = {
+1625.1.1 = { 
+	monarch = { 
 		name = "Rijaluddin Muhammad Shâh"
 		dynasty = "Kedah"
 		adm = 3
@@ -305,9 +280,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1625.1.1 = {
-	heir = {
+1625.1.1 = { 
+	heir = { 
 		name = "Muhyiddin Mansûr Shâh"
 		monarch_name = "Muhyiddin Mansûr Shâh"
 		dynasty = "Kedah"
@@ -319,9 +293,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1651.1.1 = {
-	monarch = {
+1651.1.1 = { 
+	monarch = { 
 		name = "Muhyiddin Mansûrad Shâh"
 		dynasty = "Kedah"
 		adm = 3
@@ -329,9 +302,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1651.1.1 = {
-	heir = {
+1651.1.1 = { 
+	heir = { 
 		name = "Dziaddin Mukarram Shâh"
 		monarch_name = "Dziaddin Mukarram Shâh"
 		dynasty = "Kedah"
@@ -343,9 +315,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1661.1.1 = {
-	monarch = {
+1661.1.1 = { 
+	monarch = { 
 		name = "Dziaddin Mukarram Shâh"
 		dynasty = "Kedah"
 		adm = 2
@@ -353,9 +324,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1661.1.1 = {
-	heir = {
+1661.1.1 = { 
+	heir = { 
 		name = "Ataullah Muhammad Shâh"
 		monarch_name = "Ataullah Muhammad Shâh II"
 		dynasty = "Kedah"
@@ -367,9 +337,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1687.1.1 = {
-	monarch = {
+1687.1.1 = { 
+	monarch = { 
 		name = "Ataullah Muhammad Shâh II"
 		dynasty = "Kedah"
 		adm = 2
@@ -377,9 +346,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1687.1.1 = {
-	heir = {
+1687.1.1 = { 
+	heir = { 
 		name = "Abdullah Mu'adzam  Shâh"
 		monarch_name = "Abdullah Mu'adzam  Shâh"
 		dynasty = "Kedah"
@@ -391,9 +359,8 @@ religious_school = maliki_school
 		mil = 1
 	}
 }
-
-1698.1.1 = {
-	monarch = {
+1698.1.1 = { 
+	monarch = { 
 		name = "Abdullah Mu'adzam Shâh"
 		dynasty = "Kedah"
 		adm = 1
@@ -401,9 +368,8 @@ religious_school = maliki_school
 		mil = 1
 	}
 }
-
-1698.1.1 = {
-	heir = {
+1698.1.1 = { 
+	heir = { 
 		name = "Ahmad Tajuddin Halim Shâh"
 		monarch_name = "Ahmad Tajuddin Halim  Shâh"
 		dynasty = "Kedah"
@@ -415,9 +381,8 @@ religious_school = maliki_school
 		mil = 1
 	}
 }
-
-1706.1.1 = {
-	monarch = {
+1706.1.1 = { 
+	monarch = { 
 		name = "Ahmad Tajuddin Halim Shâh"
 		dynasty = "Kedah"
 		adm = 1
@@ -425,9 +390,8 @@ religious_school = maliki_school
 		mil = 1
 	}
 }
-
-1706.1.1 = {
-	heir = {
+1706.1.1 = { 
+	heir = { 
 		name = "Muhammad Jiwa Zainal Adilin"
 		monarch_name = "Muhammad Jiwa Zainal Adilin II"
 		dynasty = "Kedah"
@@ -439,9 +403,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1709.1.1 = {
-	monarch = {
+1709.1.1 = { 
+	monarch = { 
 		name = "Muhammad Jiwa Zainal Adilin II"
 		dynasty = "Kedah"
 		adm = 3
@@ -449,9 +412,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1730.1.1 = {
-	heir = {
+1730.1.1 = { 
+	heir = { 
 		name = "Abdullah Mukarram Shâh"
 		monarch_name = "Abdullah Mukarram Shâh"
 		dynasty = "Kedah"
@@ -463,9 +425,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1778.1.1 = {
-	monarch = {
+1778.1.1 = { 
+	monarch = { 
 		name = "Abdullah Mukarram Shâh"
 		dynasty = "Kedah"
 		adm = 2
@@ -473,9 +434,8 @@ religious_school = maliki_school
 		mil = 2
 	}
 }
-
-1778.1.1 = {
-	heir = {
+1778.1.1 = { 
+	heir = { 
 		name = "Ahmad Tajuddin Halim Shâh"
 		monarch_name = "Ahmad Tajuddin Halim Shâh II"
 		dynasty = "Kedah"
@@ -487,9 +447,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1797.1.1 = {
-	monarch = {
+1797.1.1 = { 
+	monarch = { 
 		name = "Ahmad Tajuddin Halim Shâh"
 		dynasty = "Kedah"
 		adm = 2
@@ -497,9 +456,8 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
-
-1800.1.1 = {
-	heir = {
+1800.1.1 = { 
+	heir = { 
 		name = "Zainal Rashid Al-Mu'adzam Shâh"
 		monarch_name = "Zainal Rashid Al-Mu'adzam Shâh"
 		dynasty = "Kedah"
@@ -511,3 +469,4 @@ religious_school = maliki_school
 		mil = 3
 	}
 }
+government_rank = 1

@@ -2,7 +2,7 @@
 owner = BEI
 controller = BEI
 culture = bornean
-religion = sunni
+religion = hinduism
 capital = "Lehad Datu"
 trade_goods = cloves
 base_tax = 3

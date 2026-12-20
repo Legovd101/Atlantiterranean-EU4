@@ -1,121 +1,108 @@
 government = monarchy
 add_government_reform = mandala_reform
 primary_culture = sumatran
-religion = sunni
+religion = hinduism
 technology_group = chinese
-capital = 620	# Siak
+capital = 620# Siak
 religious_school = shafii_school
-
-1429.1.1 = {
-	monarch = {
-		name = "Tsau-Lha" # fictional
+1429.1.1 = { 
+	monarch = { 
+		name = "Tsau-Lha"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 3
 		mil = 1
 	}
 }
-
-1445.1.1 = {
+1445.1.1 = { 
 	government_rank = 1
 }
-
-1459.1.1 = {
-	monarch = {
-		name = "Menradza" # fictional
+1459.1.1 = { 
+	monarch = { 
+		name = "Menradza"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 3
 		mil = 2
 	}
 }
-
-1471.1.1 = {
+1471.1.1 = { 
 	government_rank = 2
 }
-
-1489.1.1 = {
-	monarch = {
-		name = "Mengtsekya" # fictional
+1489.1.1 = { 
+	monarch = { 
+		name = "Mengtsekya"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 2
 		mil = 3
 	}
 }
-
-1519.1.1 = {
-	monarch = {
-		name = "Gadzabadi" # fictional
+1519.1.1 = { 
+	monarch = { 
+		name = "Gadzabadi"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 1
 		mil = 3
 	}
 }
-
-1549.1.1 = {
-	monarch = {
-		name = "Menradza" # fictional
+1549.1.1 = { 
+	monarch = { 
+		name = "Menradza"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 2
 		mil = 3
 	}
 }
-
-1579.1.1 = {
-	monarch = {
-		name = "Tsalenggathu" # fictional
+1579.1.1 = { 
+	monarch = { 
+		name = "Tsalenggathu"# fictional
 		dynasty = "Siak"
 		adm = 2
 		dip = 2
 		mil = 1
 	}
 }
-
-1609.1.1 = {
-	monarch = {
-		name = "Mengtsekya" # fictional
+1609.1.1 = { 
+	monarch = { 
+		name = "Mengtsekya"# fictional
 		dynasty = "Siak"
 		adm = 1
 		dip = 1
 		mil = 3
 	}
 }
-
-1639.1.1 = {
-	monarch = {
-		name = "Gadzabadi" # fictional
+1639.1.1 = { 
+	monarch = { 
+		name = "Gadzabadi"# fictional
 		dynasty = "Siak"
 		adm = 3
 		dip = 2
 		mil = 2
 	}
 }
-
-1669.1.1 = {
-	monarch = {
-		name = "Tsau-Lha" # fictional
+1669.1.1 = { 
+	monarch = { 
+		name = "Tsau-Lha"# fictional
 		dynasty = "Siak"
 		adm = 3
 		dip = 1
 		mil = 1
 	}
 }
-
-1699.1.1 = {
-	monarch = {
-		name = "Inayat" # fictional
+1699.1.1 = { 
+	monarch = { 
+		name = "Inayat"# fictional
 		dynasty = "Siak"
 		adm = 3
 		dip = 3
 		mil = 4
 	}
 }
-
-1725.1.1 = {
-	monarch = {
+1725.1.1 = { 
+	monarch = { 
 		name = "Abdul Jalil Rahmad Syah"
 		dynasty = "Siak"
 		adm = 4
@@ -123,9 +110,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1725.1.1 = {
-	heir = {
+1725.1.1 = { 
+	heir = { 
 		name = "Abdul Jalil Rahmad Syah"
 		monarch_name = "Abdul Jalil Rahmad Syah II"
 		dynasty = "Siak"
@@ -137,9 +123,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1746.1.1 = {
-	monarch = {
+1746.1.1 = { 
+	monarch = { 
 		name = "Abdul Jalil Rahmad Syah II"
 		dynasty = "Siak"
 		adm = 3
@@ -147,9 +132,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1746.1.1 = {
-	heir = {
+1746.1.1 = { 
+	heir = { 
 		name = "Abdul Jalil Jalaluddin Syah"
 		monarch_name = "Abdul Jalil Jalaluddin Syah"
 		dynasty = "Siak"
@@ -161,9 +145,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1765.1.1 = {
-	monarch = {
+1765.1.1 = { 
+	monarch = { 
 		name = "Abdul Jalil Jalaluddin Syah"
 		dynasty = "Siak"
 		adm = 3
@@ -171,9 +154,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1765.1.1 = {
-	heir = {
+1765.1.1 = { 
+	heir = { 
 		name = "Abdul Jalil Alamuddin Syah"
 		monarch_name = "Abdul Jalil Alamuddin Syah"
 		dynasty = "Siak"
@@ -185,9 +167,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1766.1.1 = {
-	monarch = {
+1766.1.1 = { 
+	monarch = { 
 		name = "Abdul Jalil Alamuddin Syah"
 		dynasty = "Siak"
 		adm = 3
@@ -195,9 +176,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1766.1.1 = {
-	heir = {
+1766.1.1 = { 
+	heir = { 
 		name = "Muhammad Ali Abdul Jalil Muazzam Syah"
 		monarch_name = "Muhammad Ali Abdul Jalil Muazzam Syah"
 		dynasty = "Siak"
@@ -209,9 +189,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1780.1.1 = {
-	monarch = {
+1780.1.1 = { 
+	monarch = { 
 		name = "Muhammad Ali Abdul Jalil Muazzam Syah"
 		dynasty = "Siak"
 		adm = 2
@@ -219,9 +198,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1780.1.1 = {
-	heir = {
+1780.1.1 = { 
+	heir = { 
 		name = "Yahya Abdul Jalil Muzaffar Syah"
 		monarch_name = "Yahya Abdul Jalil Muzaffar Syah"
 		dynasty = "Siak"
@@ -233,9 +211,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1782.1.1 = {
-	monarch = {
+1782.1.1 = { 
+	monarch = { 
 		name = "Yahya Abdul Jalil Muzaffar Syah"
 		dynasty = "Siak"
 		adm = 2
@@ -243,9 +220,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1782.1.1 = {
-	heir = {
+1782.1.1 = { 
+	heir = { 
 		name = "Assaidis Asyarif Ali Abdul Jalil Syaifuddin Baalawi"
 		monarch_name = "Assaidis Asyarif Ali Abdul Jalil Syaifuddin Baalawi"
 		dynasty = "Siak"
@@ -257,9 +233,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1784.1.1 = {
-	monarch = {
+1784.1.1 = { 
+	monarch = { 
 		name = "Assaidis Asyarif Ali Abdul Jalil Syaifuddin Baalawi"
 		dynasty = "Siak"
 		adm = 2
@@ -267,9 +242,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1784.1.1 = {
-	heir = {
+1784.1.1 = { 
+	heir = { 
 		name = "Asyaidis Syarif Ibrahim Abdul Jalil Khaliluddin"
 		monarch_name = "Asyaidis Syarif Ibrahim Abdul Jalil Khaliluddin"
 		dynasty = "Siak"
@@ -281,9 +255,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1810.1.1 = {
-	monarch = {
+1810.1.1 = { 
+	monarch = { 
 		name = "Asyaidis Syarif Ibrahim Abdul Jalil Khaliluddin"
 		dynasty = "Siak"
 		adm = 2
@@ -291,9 +264,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1810.1.1 = {
-	heir = {
+1810.1.1 = { 
+	heir = { 
 		name = "Assyaidis Syarif Ismail Abdul Jalil Jalaluddin"
 		monarch_name = "Assyaidis Syarif Ismail Abdul Jalil Jalaluddin"
 		dynasty = "Siak"
@@ -305,9 +277,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1815.1.1 = {
-	monarch = {
+1815.1.1 = { 
+	monarch = { 
 		name = "Assyaidis Syarif Ismail Abdul Jalil Jalaluddin"
 		dynasty = "Siak"
 		adm = 1
@@ -315,3 +286,4 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
+government_rank = 1

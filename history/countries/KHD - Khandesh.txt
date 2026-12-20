@@ -2,15 +2,14 @@ government = monarchy
 add_government_reform = indian_sultanate_reform
 government_rank = 1
 technology_group = indian
-religion = sunni
+religion = hinduism
 primary_culture = marathi
-capital = 527	# Burhanpur
-fixed_capital = 527 # Cannot move capital away from this province & no power cost to move to it
+capital = 527# Burhanpur
+fixed_capital = 527# Cannot move capital away from this province & no power cost to move to it
 religious_school = hanafi_school
-
 #Sultans of Khandesh
-1399.1.1 = {
-	monarch = {
+1399.1.1 = { 
+	monarch = { 
 		name = "Nasir Khan"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -18,11 +17,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
- 
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Miran Adil Khan"
 		monarch_name = "Miran Adil Khan I"
 		dynasty = "Faruqi"
@@ -34,9 +30,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1437.9.20 = {
-	monarch = {
+1437.9.20 = { 
+	monarch = { 
 		name = "Miran Adil Khan I"
 		dynasty = "Faruqi"
 		ADM = 1
@@ -44,9 +39,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1437.9.20 = {
-	heir = {
+1437.9.20 = { 
+	heir = { 
 		name = "Miran Mubarak"
 		monarch_name = "Miran Mubarak Khan I"
 		dynasty = "Faruqi"
@@ -58,11 +52,10 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1441.4.28 = {
-	monarch = {
+1441.4.28 = { 
+	monarch = { 
 		name = "Miran Mubarak Khan I"
- 		dynasty = "Faruqi"
+		dynasty = "Faruqi"
 		ADM = 2
 		DIP = 2
 		MIL = 2
@@ -70,9 +63,8 @@ religious_school = hanafi_school
 	clear_scripted_personalities = yes
 	add_ruler_personality = greedy_personality
 }
-
-1441.4.28 = {
-	heir = {
+1441.4.28 = { 
+	heir = { 
 		name = "'Adil Khan"
 		monarch_name = "'Adil Khan II"
 		dynasty = "Faruqi"
@@ -84,9 +76,8 @@ religious_school = hanafi_school
 		MIL = 3
 	}
 }
-
-1457.6.5 = {
-	monarch = {
+1457.6.5 = { 
+	monarch = { 
 		name = "'Adil Khan II"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -94,9 +85,8 @@ religious_school = hanafi_school
 		MIL = 3
 	}
 }
-
-1480.1.1 = {
-	heir = {
+1480.1.1 = { 
+	heir = { 
 		name = "Da'ud Khan"
 		monarch_name = "Da'ud Khan"
 		dynasty = "Faruqi"
@@ -108,9 +98,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1503.9.6 = {
-	monarch = {
+1503.9.6 = { 
+	monarch = { 
 		name = "Da'ud Khan"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -118,9 +107,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1503.9.6 = {
-	heir = {
+1503.9.6 = { 
+	heir = { 
 		name = "Ghazni"
 		monarch_name = "Ghazni Khan"
 		dynasty = "Faruqi"
@@ -132,9 +120,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1510.8.6 = {
-	monarch = {
+1510.8.6 = { 
+	monarch = { 
 		name = "Ghazni Khan"
 		dynasty = "Faruqi"
 		ADM = 0
@@ -142,9 +129,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1510.8.6 = {
-	heir = {
+1510.8.6 = { 
+	heir = { 
 		name = "Alam"
 		monarch_name = "Alam Khan"
 		dynasty = "Faruqi"
@@ -156,9 +142,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1510.8.8 = {
-	monarch = {
+1510.8.8 = { 
+	monarch = { 
 		name = "Alam Khan"
 		dynasty = "Faruqi"
 		ADM = 0
@@ -166,9 +151,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1510.8.8 = {
-	heir = {
+1510.8.8 = { 
+	heir = { 
 		name = "'Adil"
 		monarch_name = "'Adil Khan"
 		dynasty = "Faruqi"
@@ -180,9 +164,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1510.10.1 = {
-	monarch = {
+1510.10.1 = { 
+	monarch = { 
 		name = "'Adil Khan"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -190,9 +173,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1510.10.1 = {
-	heir = {	
+1510.10.1 = { 
+	heir = { 
 		name = "Miran Muhammad"
 		monarch_name = "Miran Muhammad Khan I"
 		dynasty = "Faruqi"
@@ -204,9 +186,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1520.7.24 = {
-	monarch = {
+1520.7.24 = { 
+	monarch = { 
 		name = "Miran Muhammad Khan I"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -214,9 +195,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1520.7.24 = {
-	heir = {
+1520.7.24 = { 
+	heir = { 
 		name = "Miran Mubarak"
 		monarch_name = "Miran Mubarak Shah II"
 		dynasty = "Faruqi"
@@ -228,9 +208,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1537.5.4 = {
-	monarch = {
+1537.5.4 = { 
+	monarch = { 
 		name = "Miran Mubarak Shah II"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -238,9 +217,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1537.5.4 = {
-	heir = {
+1537.5.4 = { 
+	heir = { 
 		name = "Miran Mubarak Shah"
 		monarch_name = "Miran Mubarak Shah II"
 		dynasty = "Faruqi"
@@ -252,9 +230,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1566.12.19 = {
-	monarch = {
+1566.12.19 = { 
+	monarch = { 
 		name = "Miran Muhammad Shah II"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -262,9 +239,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1566.12.19 = {
-	heir = {
+1566.12.19 = { 
+	heir = { 
 		name = "Rajah 'Ali Khan"
 		monarch_name = "Raja 'Ali Khan"
 		dynasty = "Faruqi"
@@ -276,9 +252,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1576.1.1 = {
-	monarch = {
+1576.1.1 = { 
+	monarch = { 
 		name = "Rajah 'Ali Khan"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -286,9 +261,8 @@ religious_school = hanafi_school
 		MIL = 2
 	}
 }
-
-1580.1.1 = {
-	heir = {
+1580.1.1 = { 
+	heir = { 
 		name = "Miran Bahadur Shah"
 		monarch_name = "Miran Bahadur Shah"
 		dynasty = "Faruqi"
@@ -300,9 +274,8 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-
-1597.1.7 = {
-	monarch = {
+1597.1.7 = { 
+	monarch = { 
 		name = "Miran Bahadur Shah"
 		dynasty = "Faruqi"
 		ADM = 2
@@ -310,4 +283,3 @@ religious_school = hanafi_school
 		MIL = 0
 	}
 }
-

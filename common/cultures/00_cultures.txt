@@ -1495,7 +1495,7 @@ french	= {
 	graphical_culture = westerngfx
 	cosmopolitan_french = {
 		
-		primary = FRA
+		primary = THU
 		dynasty_names = {
 			"de Valois" "de Bourbon" Bonaparte "de la Tour" "d'Anjou" 
 			"de Lorraine" "de Foix" "de Montfort" "de Blois" "de Penthievre" "de Dreux"
@@ -1516,7 +1516,7 @@ french	= {
 	}
 	wallonian = {
 		
-		primary = HAI
+		primary = FKN
 	}
 	louisianans = {
 		
@@ -9953,7 +9953,7 @@ roman_group = {
 	}
 
 	gallian = {
-		primary = ROM
+		primary = FRA
 	}
 
 	occitain = {
@@ -9989,7 +9989,7 @@ roman_group = {
 	castillian = {
 		country = { } 
 		province = { local_has_caravel = yes local_has_galleon = yes }
-		primary = CAS
+		primary = ADU
 		dynasty_names = {
 			"de Trastámara" "de Guzmán" "Álvarez de Toledo" "de la Cerda" "de Castilla" "de Valencia"
 			Téllez-Girón "Manrique de Lara" "de Ávalos" Enríquez "Osuna" "Argavieso" Ruspoli "Lasso de la Vega" "de Hoyos" Zayas "de Alcalá"

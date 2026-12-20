@@ -2,14 +2,13 @@ government = monarchy
 add_government_reform = indian_sultanate_reform
 government_rank = 1
 technology_group = indian
-religion = sunni
+religion = hinduism
 primary_culture = vindhyan
-capital = 2059	# Kalpi
+capital = 2059# Kalpi
 religious_school = shafii_school
-
 #Malikzadas of Kalpi
-1399.1.1 = {
-	monarch = {
+1399.1.1 = { 
+	monarch = { 
 		name = "Nasir al-Din Mahmud Shah"
 		dynasty = "Malikzada"
 		adm = 5
@@ -17,9 +16,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Qadir"
 		monarch_name = "Qadir Shah"
 		dynasty = "Malikzada"
@@ -31,9 +29,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1411.1.1 = {
-	monarch = {
+1411.1.1 = { 
+	monarch = { 
 		name = "Qadir Shah"
 		dynasty = "Malikzada"
 		adm = 4
@@ -41,9 +38,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1411.1.1 = {
-	heir = {
+1411.1.1 = { 
+	heir = { 
 		name = "Fath al-Din Jalal"
 		monarch_name = "Fath al-Din Jalal Shah"
 		dynasty = "Malikzada"
@@ -55,9 +51,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1432.1.1 = {
-	monarch = {
+1432.1.1 = { 
+	monarch = { 
 		name = "Fath al-Din Jalal Shah"
 		dynasty = "Malikzada"
 		adm = 5
@@ -65,9 +60,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1432.1.1 = {
-	heir = {
+1432.1.1 = { 
+	heir = { 
 		name = "Nasir"
 		monarch_name = "Nasir Khan"
 		dynasty = "Malikzada"
@@ -79,9 +73,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1439.1.1 = {
-	monarch = {
+1439.1.1 = { 
+	monarch = { 
 		name = "Nasir Khan"
 		dynasty = "Malikzada"
 		adm = 6

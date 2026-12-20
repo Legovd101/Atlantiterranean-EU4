@@ -2,7 +2,7 @@
 owner = PSA
 controller = PSA
 culture = acehnese
-religion = sunni
+religion = hinduism
 capital = "Pasai"
 trade_goods = elephants
 base_tax = 6

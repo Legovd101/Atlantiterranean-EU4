@@ -2,7 +2,7 @@
 owner = SHY
 controller = SHY
 culture = khazak
-religion = sunni
+religion = tengri_pagan_reformed
 capital = "Kerey"
 trade_goods = copper
 base_tax = 2

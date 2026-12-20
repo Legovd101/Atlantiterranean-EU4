@@ -2,7 +2,7 @@
 owner = NOG
 controller = NOG
 culture = nogaybak
-religion = sunni
+religion = tengri_pagan_reformed
 capital = "Utva"
 trade_goods = livestock
 base_tax = 1

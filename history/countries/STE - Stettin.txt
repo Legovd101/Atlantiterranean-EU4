@@ -2,14 +2,11 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = pommeranian
-religion = catholic
+religion = germanic_pagan
 technology_group = western
-capital = 1858	# Stettin
-
-
-
-1435.4.13 = {
-	monarch = {
+capital = 1858# Stettin
+1435.4.13 = { 
+	monarch = { 
 		name = "Joachim I"
 		dynasty = "Gryf"
 		birth_date = 1425.1.1
@@ -18,9 +15,8 @@ capital = 1858	# Stettin
 		mil = 2
 	}
 }
-
-1443.1.1 = {
-	queen = {
+1443.1.1 = { 
+	queen = { 
 		country_of_origin = BRA
 		name = "Elisabeth"
 		dynasty = "von Hohenzollern"
@@ -32,9 +28,8 @@ capital = 1858	# Stettin
 		mil = 4
 	}
 }
-
-1444.5.29 = {
-	heir = {
+1444.5.29 = { 
+	heir = { 
 		name = "Ota"
 		monarch_name = "Ota III"
 		dynasty = "Gryf"
@@ -45,9 +40,8 @@ capital = 1858	# Stettin
 		mil = 3
 	}
 }
-
-1451.9.30 = {
-	monarch = {
+1451.9.30 = { 
+	monarch = { 
 		name = "Ota III"
 		dynasty = "Gryf"
 		birth_date = 1444.5.29
@@ -56,8 +50,5 @@ capital = 1858	# Stettin
 		mil = 3
 	}
 }
-
 #There are plenty more
-
-
 1534.1.1 = { religion = protestant }

@@ -2,7 +2,7 @@
 owner = PAH
 controller = PAH
 culture = malayan
-religion = sunni
+religion = hinduism
 capital = "Pahang"
 trade_goods = ebony
 base_tax = 2

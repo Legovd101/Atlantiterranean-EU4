@@ -2,7 +2,7 @@
 owner = SHY
 controller = SHY
 culture = uzbehk
-religion = sunni
+religion = tengri_pagan_reformed
 capital = "Chimbay"
 trade_goods = wool
 base_tax = 3

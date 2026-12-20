@@ -40,6 +40,6 @@
  limes_hesperiensis: "Limes Hesperiensis"
  desc_limes_hesperiensis: ""
 
- flavor_POW.1.title: "Effects of Resettlement into Barbarian Lands"
- flavor_POW.1.desc: ""
- flavor_POW.1.a: "Glorious Civilisation"
+ AT_flavor_POW.1.title: "Effects of Resettlement into Barbarian Lands"
+ AT_flavor_POW.1.desc: ""
+ AT_flavor_POW.1.a: "Glorious Civilisation"

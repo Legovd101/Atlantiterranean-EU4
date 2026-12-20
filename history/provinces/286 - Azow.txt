@@ -2,7 +2,7 @@
 owner = VEN
 controller = VEN
 culture = crimean
-religion = sunni
+religion = tengri_pagan_reformed
 base_tax = 3
 base_production = 3
 trade_goods = slaves

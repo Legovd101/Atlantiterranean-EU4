@@ -2,42 +2,37 @@ government = monarchy
 add_government_reform = plutocratic_reform
 government_rank = 1
 technology_group = chinese
-religion = sunni
+religion = hinduism
 primary_culture = malayan
-capital = 594	# Pattani
-fixed_capital = 594 # Cannot move capital away from this province & no power cost to move to it
+capital = 594# Pattani
+fixed_capital = 594# Cannot move capital away from this province & no power cost to move to it
 religious_school = shafii_school
-
-1399.1.1 = {
+1399.1.1 = { 
 	add_piety = -0.1
 }
-
-1440.1.1 = {
-	monarch = {
-		name = "Raja Emas Kelantan" # Fictional
+1440.1.1 = { 
+	monarch = { 
+		name = "Raja Emas Kelantan"# Fictional
 		dynasty = "Inland"
 		adm = 2
 		dip = 3
 		mil = 2
 	}
 }
-
-1470.1.1 = {
-	monarch = {
-		name = "Muzaffar Shah" # Fictional
+1470.1.1 = { 
+	monarch = { 
+		name = "Muzaffar Shah"# Fictional
 		dynasty = "Inland"
 		adm = 3
 		dip = 2
 		mil = 2
 	}
 }
-
-1500.1.1 = {
+1500.1.1 = { 
 	government_rank = 1
 }
-
-1511.8.24 = {
-	monarch = {
+1511.8.24 = { 
+	monarch = { 
 		name = "Raja Isma'il Shah"
 		dynasty = "Inland"
 		adm = 2
@@ -45,9 +40,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1530.1.1 = {
-	heir = {
+1530.1.1 = { 
+	heir = { 
 		name = "Muzaffar Shah"
 		monarch_name = "Muzaffar Shah"
 		dynasty = "Inland"
@@ -59,9 +53,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1550.1.1 = {
-	monarch = {
+1550.1.1 = { 
+	monarch = { 
 		name = "Muzaffar Shah"
 		dynasty = "Inland"
 		adm = 2
@@ -69,9 +62,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1550.1.1 = {
-	heir = {
+1550.1.1 = { 
+	heir = { 
 		name = "Mansur Shah"
 		monarch_name = "Mansur Shah"
 		dynasty = "Inland"
@@ -83,11 +75,9 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
 1550.1.1 = { set_legacy_government = administrative_monarchy }
-
-1564.1.1 = {
-	monarch = {
+1564.1.1 = { 
+	monarch = { 
 		name = "Mansur Shah"
 		dynasty = "Inland"
 		adm = 2
@@ -95,9 +85,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1572.1.1 = {
-	monarch = {
+1572.1.1 = { 
+	monarch = { 
 		name = "Patik Siam"
 		dynasty = "Inland"
 		adm = 2
@@ -105,9 +94,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1573.1.1 = {
-	monarch = {
+1573.1.1 = { 
+	monarch = { 
 		name = "Bahadur Shah"
 		dynasty = "Inland"
 		adm = 2
@@ -115,9 +103,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1573.1.1 = {
-	heir = {
+1573.1.1 = { 
+	heir = { 
 		name = "Raja Hijau"
 		monarch_name = "Raja Hijau"
 		dynasty = "Inland"
@@ -130,9 +117,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1584.1.1 = {
-	monarch = {
+1584.1.1 = { 
+	monarch = { 
 		name = "Raja Hijau"
 		dynasty = "Inland"
 		adm = 5
@@ -141,9 +127,8 @@ religious_school = shafii_school
 		female = yes
 	}
 }
-
-1584.1.1 = {
-	heir = {
+1584.1.1 = { 
+	heir = { 
 		name = "Raja Buru"
 		monarch_name = "Raja Buru"
 		female = yes
@@ -156,9 +141,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1616.1.1 = {
-	monarch = {
+1616.1.1 = { 
+	monarch = { 
 		name = "Raja Buru"
 		dynasty = "Inland"
 		female = yes
@@ -167,9 +151,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1616.1.1 = {
-	heir = {
+1616.1.1 = { 
+	heir = { 
 		name = "Raja Ungku"
 		monarch_name = "Raja Ungku"
 		female = yes
@@ -182,9 +165,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1624.1.1 = {
-	monarch = {
+1624.1.1 = { 
+	monarch = { 
 		name = "Raja Ungku"
 		female = yes
 		dynasty = "Inland"
@@ -193,9 +175,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1624.1.1 = {
-	heir = {
+1624.1.1 = { 
+	heir = { 
 		name = "Raja Kening"
 		monarch_name = "Raja Kening"
 		dynasty = "Inland"
@@ -208,14 +189,11 @@ religious_school = shafii_school
 		female = yes
 	}
 }
-
-1632.1.1 = {
+1632.1.1 = { 
 	government_rank = 2
 }
-
-
-1635.1.1 = {
-	monarch = {
+1635.1.1 = { 
+	monarch = { 
 		name = "Raja Kening"
 		dynasty = "Inland"
 		female = yes
@@ -224,9 +202,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1635.1.1 = {
-	heir = {
+1635.1.1 = { 
+	heir = { 
 		name = "Raja Shaktl Kelantan"
 		monarch_name = "Raja Shaktl Kelantan"
 		dynasty = "Kelantan"
@@ -238,13 +215,11 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1636.1.1 = {
+1636.1.1 = { 
 	government_rank = 1
 }
-
-1649.1.1 = {
-	monarch = {
+1649.1.1 = { 
+	monarch = { 
 		name = "Raja Shaktl Kelantan"
 		dynasty = "Kelantan"
 		adm = 2
@@ -252,9 +227,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1649.1.1 = {
-	heir = {
+1649.1.1 = { 
+	heir = { 
 		name = "Long Bahar"
 		monarch_name = "Sultan Long Bahar"
 		dynasty = "Kelantan"
@@ -266,9 +240,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1657.1.1 = {
-	monarch = {
+1657.1.1 = { 
+	monarch = { 
 		name = "Sultan Long Bahar"
 		dynasty = "Kelantan"
 		adm = 2
@@ -276,9 +249,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1657.1.1 = {
-	heir = {
+1657.1.1 = { 
+	heir = { 
 		name = "Raja Bakalan"
 		monarch_name = "Raja Bakalan"
 		dynasty = "Kelantan"
@@ -290,9 +262,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1688.1.1 = {
-	monarch = {
+1688.1.1 = { 
+	monarch = { 
 		name = "Raja Bakalan"
 		dynasty = "Kelantan"
 		adm = 2
@@ -300,9 +271,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1688.1.1 = {
-	heir = {
+1688.1.1 = { 
+	heir = { 
 		name = "Raja Emas Kelantan"
 		monarch_name = "Raja Emas Kelantan"
 		dynasty = "Kelantan"
@@ -314,9 +284,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	monarch = {
+1690.1.1 = { 
+	monarch = { 
 		name = "Raja Emas Kelantan"
 		dynasty = "Kelantan"
 		adm = 2
@@ -324,9 +293,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1690.1.1 = {
-	heir = {
+1690.1.1 = { 
+	heir = { 
 		name = "Raja Emas Jayam Baginda"
 		monarch_name = "Raja Emas Jayam Baginda"
 		dynasty = "Kelantan"
@@ -338,9 +306,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1704.1.1 = {
-	monarch = {
+1704.1.1 = { 
+	monarch = { 
 		name = "Raja Emas Jayam Baginda"
 		dynasty = "Kelantan"
 		adm = 2
@@ -348,9 +315,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1704.1.1 = {
-	heir = {
+1704.1.1 = { 
+	heir = { 
 		name = "Raja Dewi Perachu"
 		monarch_name = "Raja Dewi Perachu"
 		dynasty = "Kelantan"
@@ -362,9 +328,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1707.1.1 = {
-	monarch = {
+1707.1.1 = { 
+	monarch = { 
 		name = "Raja Dewi Perachu"
 		dynasty = "Kelantan"
 		adm = 2
@@ -372,9 +337,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1707.1.1 = {
-	heir = {
+1707.1.1 = { 
+	heir = { 
 		name = "Shah 'Alam"
 		monarch_name = "Shah 'Alam"
 		dynasty = "Kelantan"
@@ -386,9 +350,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1716.1.1 = {
-	monarch = {
+1716.1.1 = { 
+	monarch = { 
 		name = "Shah 'Alam"
 		dynasty = "Kelantan"
 		adm = 2
@@ -396,9 +359,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1720.1.1 = {
-	monarch = {
+1720.1.1 = { 
+	monarch = { 
 		name = "Raja Laksmana Dajang"
 		dynasty = "Kelantan"
 		adm = 2
@@ -406,9 +368,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1721.1.1 = {
-	monarch = {
+1721.1.1 = { 
+	monarch = { 
 		name = "Raja Emas Jayam Baginda"
 		dynasty = "Kelantan"
 		adm = 2
@@ -416,11 +377,9 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
 #Restored
-
-1728.1.1 = {
-	monarch = {
+1728.1.1 = { 
+	monarch = { 
 		name = "Alung Yunus"
 		dynasty = "Kelantan"
 		adm = 2
@@ -428,11 +387,9 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
 #State disintigrates upon the death of Alung Yunus, 12 August 1729
-
-1729.1.1 = {
-	monarch = {
+1729.1.1 = { 
+	monarch = { 
 		name = "Raja Yunus"
 		dynasty = "Kelantan"
 		adm = 1
@@ -440,9 +397,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1729.1.1 = {
-	heir = {
+1729.1.1 = { 
+	heir = { 
 		name = "Raja Long Nuh"
 		monarch_name = "Raja Long Nuh"
 		dynasty = "Kelantan"
@@ -454,9 +410,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1749.1.1 = {
-	monarch = {
+1749.1.1 = { 
+	monarch = { 
 		name = "Raja Long Nuh"
 		dynasty = "Kelantan"
 		adm = 1

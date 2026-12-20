@@ -2,7 +2,7 @@
 owner = SHY
 controller = SHY
 culture = khazak
-religion = sunni
+religion = tengri_pagan_reformed
 capital = "Alty-Kuduk"
 trade_goods = fish
 base_tax = 3

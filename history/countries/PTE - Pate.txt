@@ -1,21 +1,19 @@
 government = tribal
 add_government_reform = tribal_kingdom
 primary_culture = swahili
-religion = ibadi #Dominated by ibadi factions since 1408, province religion remains Sunni.
+religion = shamanism#Dominated by ibadi factions since 1408, province religion remains Sunni.
 religious_school = shafii_school
 technology_group = east_african
 unit_type = sub_saharan
-capital = 2796	# Pate
+capital = 2796# Pate
 historical_rival = MBA
-fixed_capital = 2796 # Cannot move capital away from this province & no power cost to move to it
+fixed_capital = 2796# Cannot move capital away from this province & no power cost to move to it
 religious_school = shafii_school
-
 #Malindi + Limu and Pate
 #Al-Malindi dynasty / Bauri Sheiks
-
 #Sultans of Pate:
-1436.1.1 = {
-	monarch = {
+1436.1.1 = { 
+	monarch = { 
 		name = "Abubakar I"
 		dynasty = "Nabhan"
 		adm = 2
@@ -23,9 +21,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1436.1.1 = {
-	heir = {
+1436.1.1 = { 
+	heir = { 
 		name = "Muhammad bin Abi Bakr"
 		monarch_name = "Muhammad IV"
 		dynasty = "Nabhan"
@@ -37,9 +34,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1470.1.1 = {
-	monarch = {
+1470.1.1 = { 
+	monarch = { 
 		name = "Muhammad IV"
 		dynasty = "Nabhan"
 		adm = 2
@@ -47,9 +43,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1470.1.1 = {
-	heir = {
+1470.1.1 = { 
+	heir = { 
 		name = "Abubakar bin Muhammad"
 		monarch_name = "Abubakar II"
 		dynasty = "Nabhan"
@@ -61,9 +56,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1495.1.1 = {
-	monarch = {
+1495.1.1 = { 
+	monarch = { 
 		name = "Abubakar II"
 		dynasty = "Nabhan"
 		adm = 1
@@ -71,9 +65,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1495.1.1 = {
-	heir = {
+1495.1.1 = { 
+	heir = { 
 		name = "Bwana Mkuu bin Muhammad"
 		monarch_name = "Bwana Mkuu I"
 		dynasty = "Nabhan"
@@ -85,9 +78,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1538.1.1 = {
-	monarch = {
+1538.1.1 = { 
+	monarch = { 
 		name = "Bwana Mkuu I"
 		dynasty = "Nabhan"
 		adm = 2
@@ -95,11 +87,9 @@ religious_school = shafii_school
 		mil = 2
 	}
 	religion = sunni
-	
 }
-
-1538.1.1 = {
-	heir = {
+1538.1.1 = { 
+	heir = { 
 		name = "Muhammad bin Abi Bakr"
 		monarch_name = "Muhammad V"
 		dynasty = "Nabhan"
@@ -111,9 +101,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1565.1.1 = {
-	monarch = {
+1565.1.1 = { 
+	monarch = { 
 		name = "Muhammad V"
 		dynasty = "Nabhan"
 		adm = 3
@@ -121,9 +110,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1565.1.1 = {
-	heir = {
+1565.1.1 = { 
+	heir = { 
 		name = "Bwana Bakari bin Bwana Mkuu"
 		monarch_name = "Bwana Bakari I"
 		dynasty = "Nabhan"
@@ -135,9 +123,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1594.1.1 = {
-	monarch = {
+1594.1.1 = { 
+	monarch = { 
 		name = "Bwana Bakari I"
 		dynasty = "Nabhan"
 		adm = 2
@@ -145,9 +132,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1594.1.1 = {
-	heir = {
+1594.1.1 = { 
+	heir = { 
 		name = "Abubakar Bwana Gogo bin Muhammad"
 		monarch_name = "Abubakar Bwana Gogo"
 		dynasty = "Nabhan"
@@ -159,9 +145,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1602.1.1 = {
-	monarch = {
+1602.1.1 = { 
+	monarch = { 
 		name = "Abubakar Bwana Gogo"
 		dynasty = "Nabhan"
 		adm = 1
@@ -169,9 +154,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1602.1.1 = {
-	heir = {
+1602.1.1 = { 
+	heir = { 
 		name = "Bwana Mkuu bin Bwana Bakari"
 		monarch_name = "Bwana Mkuu II"
 		dynasty = "Nabhan"
@@ -183,9 +167,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1651.1.1 = {
-	monarch = {
+1651.1.1 = { 
+	monarch = { 
 		name = "Bwana Mkuu II"
 		dynasty = "Nabhan"
 		adm = 2
@@ -193,9 +176,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1651.1.1 = {
-	heir = {
+1651.1.1 = { 
+	heir = { 
 		name = "Bwana Bakari bin Bwana Mkuu"
 		monarch_name = "Bwana Bakari II"
 		dynasty = "Nabhan"
@@ -207,9 +189,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1689.1.1 = {
-	monarch = {
+1689.1.1 = { 
+	monarch = { 
 		name = "Bwana Bakari II"
 		dynasty = "Nabhan"
 		adm = 3
@@ -217,9 +198,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1689.1.1 = {
-	heir = {
+1689.1.1 = { 
+	heir = { 
 		name = "Ahmad bin Abi Bakr"
 		monarch_name = "Ahmad IV"
 		dynasty = "Nabhan"
@@ -231,9 +211,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1692.1.1 = {
-	monarch = {
+1692.1.1 = { 
+	monarch = { 
 		name = "Ahmad IV"
 		dynasty = "Nabhan"
 		adm = 2
@@ -241,9 +220,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1692.1.1 = {
-	heir = {
+1692.1.1 = { 
+	heir = { 
 		name = "Bwana Tamu Mkuu Abubakr bin Muhammad Bwana Mtiti"
 		monarch_name = "Bwana Tamu Mkuu"
 		dynasty = "Nabhan"
@@ -255,9 +233,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1699.1.1 = {
-	monarch = {
+1699.1.1 = { 
+	monarch = { 
 		name = "Bwana Tamu Mkuu"
 		dynasty = "Nabhan"
 		adm = 1
@@ -265,9 +242,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1699.1.1 = {
-	heir = {
+1699.1.1 = { 
+	heir = { 
 		name = "Ahmad bin Abi Bakr bin Muhammad"
 		monarch_name = "Ahmad V"
 		dynasty = "Nabhan"
@@ -279,9 +255,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1739.1.1 = {
-	monarch = {
+1739.1.1 = { 
+	monarch = { 
 		name = "Ahmad V"
 		dynasty = "Nabhan"
 		adm = 3
@@ -289,9 +264,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1739.1.1 = {
-	heir = {
+1739.1.1 = { 
+	heir = { 
 		name = "Bwana Tamu Mtoto Abubakr"
 		monarch_name = "Bwana Tamu Mtoto"
 		dynasty = "Nabhan"
@@ -303,9 +277,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1747.1.1 = {
-	monarch = {
+1747.1.1 = { 
+	monarch = { 
 		name = "Bwana Tamu Mtoto"
 		dynasty = "Nabhan"
 		adm = 4
@@ -313,9 +286,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1747.1.1 = {
-	heir = {
+1747.1.1 = { 
+	heir = { 
 		name = "Mwana Khadija Bwana Mkuu bin Abi Bakr Bwana Gogo"
 		monarch_name = "Mwana Khadija"
 		dynasty = "Nabhan"
@@ -327,9 +299,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1763.1.1 = {
-	monarch = {
+1763.1.1 = { 
+	monarch = { 
 		name = "Mwana Khadija"
 		dynasty = "Nabhan"
 		adm = 2
@@ -337,9 +308,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1763.1.1 = {
-	heir = {
+1763.1.1 = { 
+	heir = { 
 		name = "Bwana Mkuu bin Shehe bin Abi Bakr Bwana Tamu"
 		monarch_name = "Bwana Mkuu IV"
 		dynasty = "Nabhan"
@@ -351,9 +321,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1773.1.1 = {
-	monarch = {
+1773.1.1 = { 
+	monarch = { 
 		name = "Bwana Mkuu IV"
 		dynasty = "Nabhan"
 		adm = 2
@@ -361,9 +330,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1773.1.1 = {
-	heir = {
+1773.1.1 = { 
+	heir = { 
 		name = "Bwana Fumo Madi Muhammad bin Abi Bakr Wana Tamu Mtoto"
 		monarch_name = "Bwana Fumo Madi"
 		dynasty = "Nabhan"
@@ -375,9 +343,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1777.1.1 = {
-	monarch = {
+1777.1.1 = { 
+	monarch = { 
 		name = "Bwana Fumo Madi"
 		dynasty = "Nabhan"
 		adm = 1
@@ -385,9 +352,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1777.1.1 = {
-	heir = {
+1777.1.1 = { 
+	heir = { 
 		name = "Ahmad bin Shehe bin Fumo Luti"
 		monarch_name = "Ahmad VI"
 		dynasty = "Nabhan"
@@ -399,9 +365,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1809.1.1 = {
-	monarch = {
+1809.1.1 = { 
+	monarch = { 
 		name = "Ahmad VI"
 		dynasty = "Nabhan"
 		adm = 2
@@ -409,9 +374,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1809.1.1 = {
-	heir = {
+1809.1.1 = { 
+	heir = { 
 		name = "Fumo Luti Kipanga bin Bwana Fumo Madi"
 		monarch_name = "Fumo Luti Kipanga"
 		dynasty = "Nabhan"
@@ -423,9 +387,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1815.1.1 = {
-	monarch = {
+1815.1.1 = { 
+	monarch = { 
 		name = "Fumo Luti Kipanga"
 		dynasty = "Nabhan"
 		adm = 3
@@ -433,9 +396,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1815.1.1 = {
-	heir = {
+1815.1.1 = { 
+	heir = { 
 		name = "Fumo Luti bin Shehe bin Fumo Luti"
 		monarch_name = "Fumo Luti"
 		dynasty = "Nabhan"
@@ -447,3 +409,4 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
+government_rank = 1

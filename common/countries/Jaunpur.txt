@@ -1,11 +1,8 @@
 #Country Name: See the Name of this File.
-
 graphical_culture = indiangfx
-
-color = { 100  94  125 }
+color = { 100 94 125 }
 revolutionary_colors = { 5 0 5 }
-
-historical_idea_groups = {
+historical_idea_groups = { 
 	innovativeness_ideas
 	quantity_ideas
 	offensive_ideas
@@ -15,8 +12,7 @@ historical_idea_groups = {
 	diplomatic_ideas
 	aristocracy_ideas
 }
-
-historical_units = {
+historical_units = { 
 	indian_footsoldier
 	rajput_hill_fighters
 	indian_arquebusier
@@ -29,8 +25,7 @@ historical_units = {
 	indian_rifle
 	tipu_sultan_rocket
 }
-
-monarch_names = {
+monarch_names = { 
 	"Malik Qaranful #0" = 20
 	"Mahmud #0" = 20
 	"Muhammad #0" = 20
@@ -57,28 +52,21 @@ monarch_names = {
 	"Bibi Raji #0" = -1
 	"Malika-i Jahan #0" = -1
 }
-
-leader_names = {
+leader_names = { 
 	Hindustani
 	Khan
 	Karrani
 	Chand
 	Awadhi
-	"ud Daula"
-	Khilji
+	"ud Daula" Khilji
 	Lodi
 	Pundir
 	Sharqi
 	Sarwar
 	Siddiqui
 }
-
-ship_names = {
-	Bagmati Budhi Devi Durga Falgu
-	Gandak Ganga Gayatri Jalsena
-	"Kali Nauk" Kosi Lakshmi "Lal Nauk"
-	"Loki Devi" "Manasa Devi" Parvati
-	Radha Ratri "Sagorer Bahini" Sarasvati
-	Shakti "Shaktir Nauk" "Shasti Ma" Sita
-	Son Trishool Uma
+ship_names = { 
+	Bagmati Budhi Devi Durga Falgu Gandak Ganga Gayatri Jalsena "Kali Nauk"
+	Kosi Lakshmi "Lal Nauk" "Loki Devi" "Manasa Devi" Parvati Radha Ratri "Sagorer Bahini" Sarasvati
+	Shakti "Shaktir Nauk" "Shasti Ma" Sita Son Trishool Uma 
 }

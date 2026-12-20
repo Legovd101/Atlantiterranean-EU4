@@ -1,18 +1,16 @@
 government = tribal
 add_government_reform = tribal_kingdom
 primary_culture = swahili
-religion = sunni
+religion = shamanism
 technology_group = east_african
 unit_type = sub_saharan
-capital = 1202	# Mombasa
-fixed_capital = 1202 # Cannot move capital away from this province & no power cost to move to it
+capital = 1202# Mombasa
+fixed_capital = 1202# Cannot move capital away from this province & no power cost to move to it
 historical_rival = MLI
 religious_school = shafii_school
-
 #1444 - 1589 Mvita Dynasty
-
-1444.1.1 = {
-	monarch = {
+1444.1.1 = { 
+	monarch = { 
 		name = "Yusuf"
 		dynasty = "Mvita"
 		adm = 2
@@ -20,9 +18,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1444.1.1 = {
-	heir = {
+1444.1.1 = { 
+	heir = { 
 		name = "Misham"
 		monarch_name = "Misham"
 		dynasty = "Mvita"
@@ -34,9 +31,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1470.1.1 = {
-	monarch = {
+1470.1.1 = { 
+	monarch = { 
 		name = "Misham"
 		dynasty = "Mvita"
 		adm = 3
@@ -44,9 +40,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1470.1.1 = {
-	heir = {
+1470.1.1 = { 
+	heir = { 
 		name = "Shehe bin Misham"
 		monarch_name = "Shehe"
 		dynasty = "Mvita"
@@ -58,9 +53,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1530.1.1 = {
-	monarch = {
+1530.1.1 = { 
+	monarch = { 
 		name = "Shehe"
 		dynasty = "Mvita"
 		adm = 3
@@ -68,13 +62,10 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
 #Mvita dynasty ended in 1589
-
 #Mazrui Sultans of Mombasa
-
-1744.1.1 = {
-	monarch = {
+1744.1.1 = { 
+	monarch = { 
 		name = "Muhammad"
 		dynasty = "Al-Mazrui"
 		adm = 3
@@ -82,9 +73,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1744.1.1 = {
-	heir = {
+1744.1.1 = { 
+	heir = { 
 		name = "'Alî"
 		monarch_name = "'Alî"
 		dynasty = "Al-Mazrui"
@@ -96,9 +86,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1746.1.1 = {
-	monarch = {
+1746.1.1 = { 
+	monarch = { 
 		name = "'Alî"
 		dynasty = "Al-Mazrui"
 		adm = 1
@@ -106,9 +95,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1746.1.1 = {
-	heir = {
+1746.1.1 = { 
+	heir = { 
 		name = "Mas'ûd"
 		monarch_name = "Mas'ûd"
 		dynasty = "Al-Mazrui"
@@ -120,9 +108,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1753.1.1 = {
-	monarch = {
+1753.1.1 = { 
+	monarch = { 
 		name = "Mas'ûd"
 		dynasty = "Al-Mazrui"
 		adm = 0
@@ -130,9 +117,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1753.1.1 = {
-	heir = {
+1753.1.1 = { 
+	heir = { 
 		name = "'Abd Allâh"
 		monarch_name = "'Abd Allâh I"
 		dynasty = "Al-Mazrui"
@@ -144,9 +130,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1775.1.1 = {
-	monarch = {
+1775.1.1 = { 
+	monarch = { 
 		name = "'Abd Allâh I"
 		dynasty = "Al-Mazrui"
 		adm = 3
@@ -154,9 +139,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1775.1.1 = {
-	heir = {
+1775.1.1 = { 
+	heir = { 
 		name = "Ahmad"
 		monarch_name = "Ahmad"
 		dynasty = "Al-Mazrui"
@@ -168,9 +152,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1782.1.1 = {
-	monarch = {
+1782.1.1 = { 
+	monarch = { 
 		name = "Ahmad"
 		dynasty = "Al-Mazrui"
 		adm = 1
@@ -178,9 +161,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1782.1.1 = {
-	heir = {
+1782.1.1 = { 
+	heir = { 
 		name = "'Abd Allâh"
 		monarch_name = "'Abd Allâh II"
 		dynasty = "Al-Mazrui"
@@ -192,9 +174,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1811.1.1 = {
-	monarch = {
+1811.1.1 = { 
+	monarch = { 
 		name = "'Abd Allâh II"
 		dynasty = "Al-Mazrui"
 		adm = 2
@@ -202,3 +183,4 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
+government_rank = 1

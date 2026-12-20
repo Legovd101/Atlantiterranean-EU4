@@ -2,7 +2,7 @@
 owner = INN
 controller = INN
 culture = swedish
-religion = catholic
+religion = norse_pagan
 base_tax = 1
 base_production = 1
 trade_goods = lumber

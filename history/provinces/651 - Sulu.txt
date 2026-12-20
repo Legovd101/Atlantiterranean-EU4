@@ -1,6 +1,6 @@
 #651 - Sulu
 culture = filipino
-religion = sunni
+religion = hinduism
 capital = "Jolo"
 trade_goods = amber
 base_tax = 4

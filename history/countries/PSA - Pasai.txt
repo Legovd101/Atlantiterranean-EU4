@@ -1,13 +1,12 @@
 government = monarchy
 add_government_reform = mandala_reform
 primary_culture = acehnese
-religion = sunni
+religion = hinduism
 technology_group = chinese
-capital = 2673	# Pasai
+capital = 2673# Pasai
 religious_school = shafii_school
-
-1267.1.1 = {
-	monarch = {
+1267.1.1 = { 
+	monarch = { 
 		name = "Malik as-Saleh"
 		dynasty = "Pasai"
 		adm = 4
@@ -16,9 +15,8 @@ religious_school = shafii_school
 	}
 	add_piety = -0.1
 }
-
-1297.1.1 = {
-	monarch = {
+1297.1.1 = { 
+	monarch = { 
 		name = "Muhammad Malik az-Zahir"
 		dynasty = "Pasai"
 		adm = 3
@@ -26,9 +24,8 @@ religious_school = shafii_school
 		mil = 4
 	}
 }
-
-1326.1.1 = {
-	monarch = {
+1326.1.1 = { 
+	monarch = { 
 		name = "Mahmud Malik az-Zahir I"
 		dynasty = "Pasai"
 		adm = 3
@@ -36,9 +33,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1345.1.1 = {
-	monarch = {
+1345.1.1 = { 
+	monarch = { 
 		name = "Ahmad Malik az-Zahir"
 		dynasty = "Pasai"
 		adm = 3
@@ -46,9 +42,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1383.1.1 = {
-	monarch = {
+1383.1.1 = { 
+	monarch = { 
 		name = "Zain al Abidin I"
 		dynasty = "Pasai"
 		adm = 4
@@ -56,9 +51,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1405.1.1 = {
-	monarch = {
+1405.1.1 = { 
+	monarch = { 
 		name = "Nahrasiyah"
 		dynasty = "Pasai"
 		adm = 3
@@ -67,9 +61,8 @@ religious_school = shafii_school
 		female = yes
 	}
 }
-
-1412.1.1 = {
-	monarch = {
+1412.1.1 = { 
+	monarch = { 
 		name = "Abu Zaid Malik az-Zahir"
 		dynasty = "Pasai"
 		adm = 3
@@ -77,9 +70,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1412.1.1 = {
-	heir = {
+1412.1.1 = { 
+	heir = { 
 		name = "Mahmud Malik az-Zahir"
 		monarch_name = "Mahmud Malik az-Zahir II"
 		dynasty = "Pasai"
@@ -91,9 +83,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1455.1.1 = {
-	monarch = {
+1455.1.1 = { 
+	monarch = { 
 		name = "Mahmud Malik az-Zahir II"
 		dynasty = "Pasai"
 		adm = 3
@@ -101,9 +92,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1455.1.1 = {
-	heir = {
+1455.1.1 = { 
+	heir = { 
 		name = "Zain al-Abidin"
 		monarch_name = "Zain al-Abidin II"
 		dynasty = "Pasai"
@@ -115,9 +105,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1477.1.1 = {
-	monarch = {
+1477.1.1 = { 
+	monarch = { 
 		name = "Zain al-Abidin II"
 		dynasty = "Pasai"
 		adm = 3
@@ -125,9 +114,8 @@ religious_school = shafii_school
 		mil = 3
 	}
 }
-
-1477.1.1 = {
-	heir = {
+1477.1.1 = { 
+	heir = { 
 		name = "Abd-Allah Malik az-Zahir"
 		monarch_name = "Abd-Allah Malik az-Zahir"
 		dynasty = "Pasai"
@@ -139,9 +127,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1500.1.1 = {
-	monarch = {
+1500.1.1 = { 
+	monarch = { 
 		name = "Abd-Allah Malik az-Zahir"
 		dynasty = "Pasai"
 		adm = 2
@@ -149,9 +136,8 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
-
-1500.1.1 = {
-	heir = {
+1500.1.1 = { 
+	heir = { 
 		name = "Zain al-Abidin"
 		monarch_name = "Zain al-Abidin III"
 		dynasty = "Pasai"
@@ -163,9 +149,8 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
-
-1513.1.1 = {
-	monarch = {
+1513.1.1 = { 
+	monarch = { 
 		name = "Zain al-Abidin III"
 		dynasty = "Pasai"
 		adm = 1
@@ -173,3 +158,4 @@ religious_school = shafii_school
 		mil = 1
 	}
 }
+government_rank = 1

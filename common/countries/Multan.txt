@@ -1,11 +1,8 @@
 #Country Name: See the Name of this File.
-
 graphical_culture = indiangfx
-
-color = { 95  139  214 }
+color = { 95 139 214 }
 revolutionary_colors = { 4 0 4 }
-
-historical_idea_groups = {
+historical_idea_groups = { 
 	offensive_ideas
 	trade_ideas
 	defensive_ideas
@@ -15,8 +12,7 @@ historical_idea_groups = {
 	diplomatic_ideas
 	aristocracy_ideas
 }
-
-historical_units = {
+historical_units = { 
 	indian_footsoldier
 	rajput_hill_fighters
 	indian_arquebusier
@@ -30,8 +26,7 @@ historical_units = {
 	indian_rifle
 	tipu_sultan_rocket
 }
-
-monarch_names = {
+monarch_names = { 
 	"Firuzshah #0" = 25
 	"Mahmud #0" = 25
 	"Ghazi Khan #0" = 25
@@ -70,8 +65,7 @@ monarch_names = {
 	"Shahzada #0" = -1
 	"Kanwal #0" = -1
 }
-
-leader_names = {
+leader_names = { 
 	Bahadur
 	Bhalla
 	Bhatia
@@ -100,10 +94,7 @@ leader_names = {
 	Patidar
 	Zamindar
 }
-
-ship_names = {
-	Beas Chenab Devi Gayatri Guru Indus
-	Jalsena Jhelum Lakshmi Nausena
-	"Nav ka Yudh" Parvati Radha Ratri
-	Ravi Sagar Sutlej Sarasvati Sita
+ship_names = { 
+	Beas Chenab Devi Gayatri Guru Indus Jalsena Jhelum Lakshmi Nausena
+	"Nav ka Yudh" Parvati Radha Ratri Ravi Sagar Sutlej Sarasvati Sita 
 }

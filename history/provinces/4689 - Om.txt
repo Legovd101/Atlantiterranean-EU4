@@ -2,7 +2,7 @@
 owner = SHY
 controller = SHY
 culture = siberian
-religion = sunni
+religion = tengri_pagan_reformed
 capital = "Om"
 trade_goods = fur
 base_tax = 2

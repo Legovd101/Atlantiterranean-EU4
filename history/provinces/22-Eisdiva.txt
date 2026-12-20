@@ -2,7 +2,7 @@
 owner = SMI
 controller = SMI
 culture = norwegian
-religion = catholic
+religion = finnish_pagan
 base_tax = 1
 base_production = 1
 trade_goods = lumber

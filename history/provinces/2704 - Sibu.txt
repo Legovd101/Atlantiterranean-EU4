@@ -2,7 +2,7 @@
 owner = BEI
 controller = BEI
 culture = bornean
-religion = sunni
+religion = hinduism
 capital = "Sibu"
 trade_goods = sea_turtle
 base_tax = 4

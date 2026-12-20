@@ -3,184 +3,166 @@ add_government_reform = tribal_despotism
 government_rank = 1
 technology_group = east_african
 unit_type = sub_saharan
-religion = sunni
+religion = shamanism
 primary_culture = somali
-capital = 2789 #Las Khorey
+capital = 2789#Las Khorey
 religious_school = shafii_school
-
-1392.1.1 = {
-	monarch = {
-		name= "Siciid"
+1392.1.1 = { 
+	monarch = { 
+		name = "Siciid"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1409.1.1 = {
-	monarch = {
-		name= "Ahmed"
+1409.1.1 = { 
+	monarch = { 
+		name = "Ahmed"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1430.1.1 = {
-	monarch = {
-		name= "Siciid II"
+1430.1.1 = { 
+	monarch = { 
+		name = "Siciid II"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1450.1.1 = {
-	monarch = {
-		name= "Mohamud II"
+1450.1.1 = { 
+	monarch = { 
+		name = "Mohamud II"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1479.1.1 = {
-	monarch = {
-		name= "Ciise II"
+1479.1.1 = { 
+	monarch = { 
+		name = "Ciise II"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1487.1.1 = {
-	monarch = {
-		name= "Omar II"
+1487.1.1 = { 
+	monarch = { 
+		name = "Omar II"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1491.1.1 = {
-	monarch = {
-		name= "Ali Dable"
+1491.1.1 = { 
+	monarch = { 
+		name = "Ali Dable"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1503.1.1 = {
-	monarch = {
-		name= "Liban"
+1503.1.1 = { 
+	monarch = { 
+		name = "Liban"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1525.1.1 = {
-	monarch = {
-		name= "Yuusuf"
+1525.1.1 = { 
+	monarch = { 
+		name = "Yuusuf"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1555.1.1 = {
-	monarch = {
-		name= "Mohamud III"
+1555.1.1 = { 
+	monarch = { 
+		name = "Mohamud III"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1585.1.1 = {
-	monarch = {
-		name= "Abdale"
+1585.1.1 = { 
+	monarch = { 
+		name = "Abdale"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1612.1.1 = {
-	monarch = {
-		name= "Ali"
+1612.1.1 = { 
+	monarch = { 
+		name = "Ali"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1655.1.1 = {
-	monarch = {
-		name= "Mohamud IV"
+1655.1.1 = { 
+	monarch = { 
+		name = "Mohamud IV"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1675.1.1 = {
-	monarch = {
-		name= "Naleye"
+1675.1.1 = { 
+	monarch = { 
+		name = "Naleye"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1705.1.1 = {
-	monarch = {
-		name= "Mohamud V"
+1705.1.1 = { 
+	monarch = { 
+		name = "Mohamud V"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1750.1.1 = {
-	monarch = {
-		name= "Ali II"
+1750.1.1 = { 
+	monarch = { 
+		name = "Ali II"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1789.1.1 = {
-	monarch = {
-		name= "Mohamud Ali"
+1789.1.1 = { 
+	monarch = { 
+		name = "Mohamud Ali"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1
 		adm = 1
 	}
 }
-
-1830.1.1 = {
-	monarch = {
-		name= "Aul"
+1830.1.1 = { 
+	monarch = { 
+		name = "Aul"
 		dynasty = "Gerad"
 		dip = 1
 		mil = 1

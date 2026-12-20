@@ -1,7 +1,7 @@
 owner = PAT
 controller = PAT
 culture = malayan
-religion = sunni
+religion = hinduism
 capital = "Gerik"
 trade_goods = exotic_fur
 base_tax = 2

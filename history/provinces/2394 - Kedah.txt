@@ -2,7 +2,7 @@
 owner = KED
 controller = KED
 culture = malayan
-religion = sunni
+religion = hinduism
 capital = "Kedah"
 trade_goods = rice
 base_tax = 4

@@ -2,13 +2,12 @@ government = tribal
 add_government_reform = tribal_despotism
 technology_group = east_african
 unit_type = sub_saharan
-religion = sunni
+religion = shamanism
 primary_culture = somali
-capital = 1207	# Ogaadeen
+capital = 1207# Ogaadeen
 religious_school = shafii_school
-
-1443.1.1 = {
-	monarch = {
+1443.1.1 = { 
+	monarch = { 
 		name = "Ahmed"
 		dynasty = "Darod"
 		adm = 2
@@ -16,3 +15,4 @@ religious_school = shafii_school
 		mil = 2
 	}
 }
+government_rank = 1

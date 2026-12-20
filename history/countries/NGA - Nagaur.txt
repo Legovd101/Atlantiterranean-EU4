@@ -1,14 +1,13 @@
 government = monarchy
 add_government_reform = indian_sultanate_reform
 primary_culture = rajput
-religion = sunni
+religion = hinduism
 technology_group = indian
-capital = 2066	# Nagaur
-fixed_capital = 2066 # Cannot move capital away from this province & no power cost to move to it
+capital = 2066# Nagaur
+fixed_capital = 2066# Cannot move capital away from this province & no power cost to move to it
 religious_school = hanafi_school
-
-1399.1.1 = {
-	monarch = {
+1399.1.1 = { 
+	monarch = { 
 		name = "Firuz Khan"
 		dynasty = "Dandani"
 		culture = afghani
@@ -17,9 +16,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1399.1.1 = {
-	heir = {
+1399.1.1 = { 
+	heir = { 
 		name = "Qiyam"
 		monarch_name = "Qiyam Khan"
 		dynasty = "Dandani"
@@ -32,9 +30,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1428.1.1 = {
-	monarch = {
+1428.1.1 = { 
+	monarch = { 
 		name = "Qiyam Khan"
 		dynasty = "Dandani"
 		culture = afghani
@@ -43,9 +40,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1428.1.1 = {
-	heir = {
+1428.1.1 = { 
+	heir = { 
 		name = "Shams"
 		monarch_name = "Shams Khan"
 		culture = afghani
@@ -58,9 +54,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1453.1.1 = {
-	monarch = {
+1453.1.1 = { 
+	monarch = { 
 		name = "Shams Khan"
 		dynasty = "Dandani"
 		culture = afghani
@@ -69,9 +64,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1453.1.1 = {
-	heir = {
+1453.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad Khan"
 		culture = afghani
@@ -84,13 +78,11 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1465.1.1 = {
+1465.1.1 = { 
 	government_rank = 1
 }
-
-1500.1.1 = {
-	monarch = {
+1500.1.1 = { 
+	monarch = { 
 		name = "Muhammad Khan"
 		dynasty = "Dandani"
 		culture = afghani
@@ -99,3 +91,4 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
+government_rank = 1

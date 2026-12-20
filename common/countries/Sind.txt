@@ -1,11 +1,8 @@
 #Country Name: See the Name of this File.
-
 graphical_culture = indiangfx
-
-color = { 135  104  85 }
+color = { 135 104 85 }
 revolutionary_colors = { 9 0 9 }
-
-historical_idea_groups = {
+historical_idea_groups = { 
 	trade_ideas
 	maritime_ideas
 	religious_ideas
@@ -15,8 +12,7 @@ historical_idea_groups = {
 	spy_ideas
 	diplomatic_ideas
 }
-
-historical_units = {
+historical_units = { 
 	indian_footsoldier
 	rajput_hill_fighters
 	indian_arquebusier
@@ -30,8 +26,7 @@ historical_units = {
 	indian_rifle
 	tipu_sultan_rocket
 }
-
-monarch_names = {
+monarch_names = { 
 	"Ali Sher #0" = 20
 	"Fath Khan #0" = 20
 	"Tughluq #0" = 20
@@ -73,8 +68,7 @@ monarch_names = {
 	"Chaguli #0" = -1
 	"Khair #0" = -1
 }
-
-leader_names = {
+leader_names = { 
 	Arghun
 	Desai
 	Jinnah
@@ -111,11 +105,8 @@ leader_names = {
 	Tarkhan
 	Zamindar
 }
-
-ship_names = {
-	Alia Arusa Baran Fatimah Haleji
-	Indus Kalri Khan Malir Manchhar
-	Mol Niknaz Niloufa Noor Salima
-	Sari Shameena Suhalia Suk
-	Yasmine Zahira
+ship_names = { 
+	Alia Arusa Baran Fatimah Haleji Indus Kalri Khan Malir Manchhar
+	Mol Niknaz Niloufa Noor Salima Sari Shameena Suhalia Suk Yasmine
+	Zahira 
 }

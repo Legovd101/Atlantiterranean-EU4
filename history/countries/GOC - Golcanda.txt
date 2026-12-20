@@ -1,13 +1,12 @@
 government = monarchy
 add_government_reform = indian_sultanate_reform
 technology_group = indian
-religion = shiite
+religion = hinduism
 primary_culture = telegu
-capital = 542	# Golcanda 
-fixed_capital = 542 # Cannot move capital away from this province & no power cost to move to it
-
-1490.1.1 = {
-	monarch = {
+capital = 542# Golcanda 
+fixed_capital = 542# Cannot move capital away from this province & no power cost to move to it
+1490.1.1 = { 
+	monarch = { 
 		name = "Quli Qutb-ul-Mulk"
 		dynasty = "Qutb Shahi"
 		DIP = 3
@@ -16,13 +15,11 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 	}
 	government_rank = 1
 }
-
-1518.1.1 = {
+1518.1.1 = { 
 	government_rank = 2
 }
-
-1520.12.18 = {
-	heir = {
+1520.12.18 = { 
+	heir = { 
 		name = "Jamshid"
 		monarch_name = "Jamshid Quli"
 		dynasty = "Qutb Shahi"
@@ -34,9 +31,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 2
 	}
 }
-
-1543.9.2 = {
-	monarch = {
+1543.9.2 = { 
+	monarch = { 
 		name = "Jamshid Quli"
 		dynasty = "Qutb Shahi"
 		DIP = 3
@@ -44,9 +40,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 2
 	}
 }
-
-1543.9.2 = {
-	heir = {
+1543.9.2 = { 
+	heir = { 
 		name = "Subhan Quli"
 		monarch_name = "Subhan Quli"
 		dynasty = "Qutb Shahi"
@@ -58,9 +53,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1550.1.22 = {
-	monarch = {
+1550.1.22 = { 
+	monarch = { 
 		name = "Subhan Quli"
 		dynasty = "Qutb Shahi"
 		DIP = 0
@@ -68,9 +62,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1550.1.22 = {
-	heir = {
+1550.1.22 = { 
+	heir = { 
 		name = "Ibrahim Quli"
 		monarch_name = "Ibrahim Quli"
 		dynasty = "Qutb Shahi"
@@ -82,9 +75,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 6
 	}
 }
-
-1550.7.22 = {
-	monarch = {
+1550.7.22 = { 
+	monarch = { 
 		name = "Ibrahim Quli"
 		dynasty = "Qutb Shahi"
 		DIP = 4
@@ -92,9 +84,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 6
 	}
 }
-
-1565.1.1 = {
-	heir = {
+1565.1.1 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad I"
 		dynasty = "Qutb Shahi"
@@ -106,9 +97,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 1
 	}
 }
-
-1580.6.6 = {
-	monarch = {
+1580.6.6 = { 
+	monarch = { 
 		name = "Muhammad I"
 		dynasty = "Qutb Shahi"
 		DIP = 1
@@ -116,9 +106,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 1
 	}
 }
-
-1580.6.6 = {
-	heir = {
+1580.6.6 = { 
+	heir = { 
 		name = "Muhammad"
 		monarch_name = "Muhammad II"
 		dynasty = "Qutb Shahi"
@@ -130,9 +119,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 3
 	}
 }
-
-1612.1.11 = {
-	monarch = {
+1612.1.11 = { 
+	monarch = { 
 		name = "Muhammad II"
 		dynasty = "Qutb Shahi"
 		DIP = 0
@@ -140,9 +128,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 3
 	}
 }
-
-1626.1.31 = {
-	heir = {
+1626.1.31 = { 
+	heir = { 
 		name = "Abd Allah"
 		monarch_name = "Abd Allah"
 		dynasty = "Qutb Shahi"
@@ -154,9 +141,8 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1626.1.31 = {
-	monarch = {
+1626.1.31 = { 
+	monarch = { 
 		name = "Abd Allah"
 		dynasty = "Qutb Shahi"
 		DIP = 3
@@ -164,13 +150,11 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1636.1.1 = {
+1636.1.1 = { 
 	government_rank = 1
 }
-
-1640.1.1 = {
-	heir = {
+1640.1.1 = { 
+	heir = { 
 		name = "Abu'l-Hasan"
 		monarch_name = "Abu'l-Hasan"
 		dynasty = "Qutb Shahi"
@@ -182,14 +166,11 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1656.1.1 = {
+1656.1.1 = { 
 	government_rank = 2
 }
-
-
-1672.4.21 = {
-	monarch = {
+1672.4.21 = { 
+	monarch = { 
 		name = "Abu'l-Hasan"
 		dynasty = "Qutb Shahi"
 		DIP = 0
@@ -197,13 +178,11 @@ fixed_capital = 542 # Cannot move capital away from this province & no power cos
 		MIL = 0
 	}
 }
-
-1677.1.1 = {
+1677.1.1 = { 
 	government_rank = 1
 }
-
-1684.1.1 = {
+1684.1.1 = { 
 	government_rank = 2
 }
-
 #Annexed by the Mughals October 1687
+government_rank = 1

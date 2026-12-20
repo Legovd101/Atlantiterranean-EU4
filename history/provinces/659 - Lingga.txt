@@ -2,7 +2,7 @@
 owner = JMB
 controller = JMB
 culture = sumatran
-religion = sunni
+religion = hinduism
 capital = "Lingga"
 trade_goods = sea_turtle
 base_tax = 1

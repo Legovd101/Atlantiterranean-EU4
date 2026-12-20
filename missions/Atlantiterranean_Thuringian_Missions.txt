@@ -1,0 +1,299 @@
+
+THU_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+
+	THU_italian_ambition = {
+		icon = mission_rule_italy
+		position = 3
+		required_missions = { THU_unite_region }
+		provinces_to_highlight = {
+			owned_by = CLI
+		}
+		trigger = {
+			CLI = { is_subject_of = ROOT }
+		}
+		effect = {
+			italy_region = { add_core = CLI }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = HUN
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = SLO
+				months = 300
+			}
+		}
+	}
+
+	THU_haemian_hegemony = {
+		icon = mission_balkan_conquest
+		position = 4
+		required_missions = { THU_italian_ambition }
+		provinces_to_highlight = {
+			OR = {
+				owned_by = SLO
+				owned_by = HUN
+			}
+		}
+		trigger = {
+			SLO = { is_subject_of = ROOT }
+			HUN = { is_subject_of = ROOT }
+		}
+		effect = {
+			carpathia_region = { add_core = SLO }
+			balkan_region = { add_core = HUN }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = POL
+				months = 300
+			}
+		}
+	}
+}
+
+THU_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+
+	THU_unite_region = {
+		icon = mission_unite_home_region
+		position = 2
+		required_missions = { THU_call_gaul }
+		provinces_to_highlight = {
+			region = france_region
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			france_region = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+		effect = {
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = CLI
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = ENG
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = SWA
+				months = 300
+			}
+		}
+	}
+}
+
+THU_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+
+	THU_call_gaul = {
+		icon = centralize_france
+		position = 1
+		trigger = {
+			army_size_percentage = 1.0
+			navy_size_percentage = 1.0
+		}
+		effect = {
+			france_region = { add_core = ROOT }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = ADU
+				months = 300
+			}
+		}
+	}
+
+	THU_return_germania = {
+		icon = interfere_in_germany
+		position = 3
+		required_missions = { THU_unite_region }
+		provinces_to_highlight = {
+			OR = {
+				owned_by = ENG
+				owned_by = SWA
+			}
+		}
+		trigger = {
+			ENG = { is_subject_of = ROOT }
+			SWA = { is_subject_of = ROOT }
+		}
+		effect = {
+			low_countries_region = { add_core = ENG }
+			north_german_region = { add_core = ENG }
+			south_german_region = { add_core = SWA }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = MAZ
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = LIT
+				months = 300
+			}
+		}
+	}
+
+	THU_question_slavic_sovereignty = {
+		icon = mission_partition_poland
+		position = 4
+		required_missions = { THU_return_germania }
+		provinces_to_highlight = {
+			OR = {
+				owned_by = MAZ
+				owned_by = LIT
+			}
+		}
+		trigger = {
+			MAZ = { is_subject_of = ROOT }
+			LIT = { is_subject_of = ROOT }
+		}
+		effect = {
+			baltic_region = { add_core = LIT }
+			poland_region = { add_core = MAZ }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = MOS
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = UKR
+				months = 300
+			}
+		}
+	}
+}
+
+THU_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+
+	THU_ispaynie = {
+		icon = hispaniae
+		position = 2
+		required_missions = { THU_call_gaul }
+		provinces_to_highlight = {
+			owned_by = ADU
+		}
+		trigger = {
+			ADU = { is_subject_of = ROOT }
+		}
+		effect = {
+			iberia_region = { add_core = ADU }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = QUE
+				months = 300
+			}
+		}
+	}
+}
+
+THU_5_1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+}
+
+THU_5_2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = THU
+			was_tag = THU
+		}
+	}
+
+	THU_cross_sea = {
+		icon = mission_rb_colonise_canada
+		position = 3
+		required_missions = { THU_ispaynie }
+		provinces_to_highlight = {
+			owned_by = QUE
+		}
+		trigger = {
+			QUE = { is_subject_of = ROOT }
+		}
+		effect = {
+			canada_region = { add_core = QUE }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = PEQ
+				months = 300
+			}
+		}
+	}
+
+	THU_foothold_in_hesperia = {
+		icon = mission_ruler_of_north_america
+		position = 4
+		required_missions = { THU_cross_sea }
+		provinces_to_highlight = {
+			owned_by = PEQ
+		}
+		trigger = {
+			PEQ = { is_subject_of = ROOT }
+		}
+		effect = {
+			northeast_america_region = { add_core = PEQ }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = POW
+				months = 300
+			}
+		}
+	}
+}

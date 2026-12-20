@@ -2,13 +2,12 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 technology_group = western
-religion = catholic
+religion = germanic_pagan
 primary_culture = pommeranian
-capital = 46	# Mecklenburg
-fixed_capital = 46 # Cannot move capital away from this province & no power cost to move to it
-
-1384.1.1 = {
-	monarch = {
+capital = 46# Mecklenburg
+fixed_capital = 46# Cannot move capital away from this province & no power cost to move to it
+1384.1.1 = { 
+	monarch = { 
 		name = "Albert III"
 		dynasty = "von Mecklenburg"
 		birth_date = 1338.1.1
@@ -17,9 +16,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 4
 	}
 }
-
-1412.4.1 = {
-	monarch = {
+1412.4.1 = { 
+	monarch = { 
 		name = "Johann IV"
 		dynasty = "von Mecklenburg"
 		birth_date = 1370.1.1
@@ -28,9 +26,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
-1417.3.9 = {
-	heir = {
+1417.3.9 = { 
+	heir = { 
 		name = "Heinrich"
 		monarch_name = "Heinrich IV"
 		dynasty = "von Mecklenburg"
@@ -42,9 +39,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1422.1.1 = {
-	monarch = {
+1422.1.1 = { 
+	monarch = { 
 		name = "Heinrich IV"
 		dynasty = "von Mecklenburg"
 		birth_date = 1417.1.1
@@ -56,9 +52,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 	add_ruler_personality = embezzler_personality
 	add_ruler_personality = drunkard_personality
 }
-
-1441.1.1 = {
-	heir = {
+1441.1.1 = { 
+	heir = { 
 		name = "Magnus"
 		monarch_name = "Magnus II"
 		dynasty = "von Mecklenburg"
@@ -70,9 +65,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1477.3.9 = {
-	monarch = {
+1477.3.9 = { 
+	monarch = { 
 		name = "Magnus II"
 		dynasty = "von Mecklenburg"
 		birth_date = 1441.1.1
@@ -81,9 +75,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1479.5.3 = {
-	heir = {
+1479.5.3 = { 
+	heir = { 
 		name = "Heinrich"
 		monarch_name = "Heinrich V"
 		dynasty = "von Mecklenburg"
@@ -95,9 +88,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1503.12.27 = {
-	monarch = {
+1503.12.27 = { 
+	monarch = { 
 		name = "Heinrich V"
 		dynasty = "von Mecklenburg"
 		birth_date = 1479.5.3
@@ -106,10 +98,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-
-1525.12.23 = {
-	heir = {
+1525.12.23 = { 
+	heir = { 
 		name = "Johann Albrecht"
 		monarch_name = "Johann Albrecht I"
 		dynasty = "von Mecklenburg"
@@ -121,11 +111,9 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
 1531.1.1 = { religion = protestant }
-
-1552.2.6 = {
-	monarch = {
+1552.2.6 = { 
+	monarch = { 
 		name = "Johann Albrecht I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1525.12.23
@@ -134,9 +122,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
-1558.3.7 = {
-	heir = {
+1558.3.7 = { 
+	heir = { 
 		name = "Johann"
 		monarch_name = "Johann VII"
 		dynasty = "von Mecklenburg"
@@ -148,9 +135,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
-1585.1.1 = {
-	monarch = {
+1585.1.1 = { 
+	monarch = { 
 		name = "Johann VII"
 		dynasty = "von Mecklenburg"
 		birth_date = 1558.3.7
@@ -159,9 +145,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
-1588.12.15 = {
-	heir = {
+1588.12.15 = { 
+	heir = { 
 		name = "Adolf Friedrich"
 		monarch_name = "Adolf Friedrich I"
 		dynasty = "von Mecklenburg"
@@ -173,9 +158,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 4
 	}
 }
-
-1592.1.1 = {
-	monarch = {
+1592.1.1 = { 
+	monarch = { 
 		name = "Adolf Friedrich I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1588.12.15
@@ -184,9 +168,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 4
 	}
 }
-
-1623.12.1 = {
-	heir = {
+1623.12.1 = { 
+	heir = { 
 		name = "Christian Ludwig"
 		monarch_name = "Christian Ludwig I"
 		dynasty = "von Mecklenburg"
@@ -198,17 +181,14 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1625.5.9 = {
+1625.5.9 = { 
 	join_league = protestant
 }
-
-1626.8.27 = {
+1626.8.27 = { 
 	leave_league = protestant
 }
-
-1628.1.1 = {
-	monarch = {
+1628.1.1 = { 
+	monarch = { 
 		name = "Albrecht Wenzel"
 		dynasty = "von Waldstein"
 		birth_date = 1583.9.24
@@ -217,13 +197,11 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 5
 	}
 }
-
-1628.1.1 = {
+1628.1.1 = { 
 	join_league = catholic
 }
-
-1631.1.1 = {
-	monarch = {
+1631.1.1 = { 
+	monarch = { 
 		name = "Adolf Friedrich I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1588.12.15
@@ -232,14 +210,12 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 4
 	}
 }
-
-1631.1.1 = {
+1631.1.1 = { 
 	leave_league = catholic
 	join_league = protestant
 }
-
-1631.1.1 = {
-	heir = {
+1631.1.1 = { 
+	heir = { 
 		name = "Christian Ludwig"
 		monarch_name = "Christian Ludwig I"
 		dynasty = "von Mecklenburg"
@@ -251,14 +227,11 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-
-1648.10.24 = {
+1648.10.24 = { 
 	leave_league = protestant
 }
-
-1658.2.26 = {
-	monarch = {
+1658.2.26 = { 
+	monarch = { 
 		name = "Christian Ludwig I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1623.12.1
@@ -267,9 +240,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1675.3.28 = {
-	heir = {
+1675.3.28 = { 
+	heir = { 
 		name = "Friedrich Wilhelm"
 		monarch_name = "Friedrich Wilhelm I"
 		dynasty = "von Mecklenburg"
@@ -281,10 +253,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-		
-
-1692.6.22 = {
-	monarch = {
+1692.6.22 = { 
+	monarch = { 
 		name = "Friedrich Wilhelm I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1675.3.28
@@ -293,9 +263,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1692.6.22 = {
-	heir = {
+1692.6.22 = { 
+	heir = { 
 		name = "Karl Leopold"
 		monarch_name = "Karl Leopold"
 		dynasty = "von Mecklenburg"
@@ -307,9 +276,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1713.7.30 = {
-	monarch = {
+1713.7.30 = { 
+	monarch = { 
 		name = "Karl Leopold"
 		dynasty = "von Mecklenburg"
 		birth_date = 1678.11.26
@@ -318,9 +286,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 2
 	}
 }
-
-1713.7.30 = {
-	heir = {
+1713.7.30 = { 
+	heir = { 
 		name = "Christian Ludwig"
 		monarch_name = "Christian Ludwig II"
 		dynasty = "von Mecklenburg"
@@ -332,9 +299,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1728.1.1 = {
-	monarch = {
+1728.1.1 = { 
+	monarch = { 
 		name = "Christian Ludwig II"
 		dynasty = "von Mecklenburg"
 		birth_date = 1683.11.15
@@ -343,9 +309,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1728.1.1 = {
-	heir = {
+1728.1.1 = { 
+	heir = { 
 		name = "Friedrich"
 		monarch_name = "Friedrich der Fromme"
 		dynasty = "von Mecklenburg"
@@ -357,13 +322,12 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1740.1.1 = { government = monarchy
-# add_government_reform = letat_cest_moi_reform 
+1740.1.1 = { 
+	government = monarchy
+	# add_government_reform = letat_cest_moi_reform 
 }
-
-1756.5.30 = {
-	monarch = {
+1756.5.30 = { 
+	monarch = { 
 		name = "Friedrich der Fromme"
 		dynasty = "von Mecklenburg"
 		birth_date = 1717.11.9
@@ -372,9 +336,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 3
 	}
 }
-
-1756.12.10 = {
-	heir = {
+1756.12.10 = { 
+	heir = { 
 		name = "Friedrich Franz"
 		monarch_name = "Friedrich Franz I"
 		dynasty = "von Mecklenburg"
@@ -386,9 +349,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1785.4.25 = {
-	monarch = {
+1785.4.25 = { 
+	monarch = { 
 		name = "Friedrich Franz I"
 		dynasty = "von Mecklenburg"
 		birth_date = 1756.12.10
@@ -397,9 +359,8 @@ fixed_capital = 46 # Cannot move capital away from this province & no power cost
 		mil = 1
 	}
 }
-
-1800.9.15 = {
-	heir = {
+1800.9.15 = { 
+	heir = { 
 		name = "Paul Friedrich"
 		monarch_name = "Paul Friedrich"
 		dynasty = "von Mecklenburg"

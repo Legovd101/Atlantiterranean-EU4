@@ -2,16 +2,15 @@ government = tribal
 add_government_reform = tribal_kingdom
 government_rank = 1
 primary_culture = nyasa
-religion = sunni
+religion = shamanism
 technology_group = east_african
 unit_type = sub_saharan
-capital = 1186	# Sofala
-fixed_capital = 1186 # Cannot move capital away from this province & no power cost to move to it
+capital = 1186# Sofala
+fixed_capital = 1186# Cannot move capital away from this province & no power cost to move to it
 religious_school = shafii_school
-
-1444.1.1 = {
-	monarch = {
-		name= "Suleiman I"
+1444.1.1 = { 
+	monarch = { 
+		name = "Suleiman I"
 		dynasty = "al-Mawahib"
 		dip = 3
 		mil = 2
@@ -19,9 +18,8 @@ religious_school = shafii_school
 	}
 	add_piety = 0.1
 }
-
-1444.1.1 = {
-	heir = {
+1444.1.1 = { 
+	heir = { 
 		name = "Yussuf"
 		monarch_name = "Yussuf I"
 		dynasty = "al-Mawahib"
@@ -33,19 +31,17 @@ religious_school = shafii_school
 		adm = 3
 	}
 }
-
-1490.1.1 = {
-	monarch = {
-		name= "Yussuf I"
+1490.1.1 = { 
+	monarch = { 
+		name = "Yussuf I"
 		dynasty = "al-Mawahib"
 		dip = 3
 		mil = 2
 		adm = 3
 	}
 }
-
-1490.1.1 = {
-	heir = {
+1490.1.1 = { 
+	heir = { 
 		name = "Yussuf"
 		monarch_name = "Yussuf I"
 		dynasty = "al-Mawahib"
@@ -57,10 +53,9 @@ religious_school = shafii_school
 		adm = 1
 	}
 }
-
-1505.1.1 = {
-	monarch = {
-		name= "Suleiman II"
+1505.1.1 = { 
+	monarch = { 
+		name = "Suleiman II"
 		dynasty = "al-Mawahib"
 		dip = 1
 		mil = 2

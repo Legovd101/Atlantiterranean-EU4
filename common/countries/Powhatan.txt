@@ -27,25 +27,23 @@ historical_units = {
 }
 
 monarch_names = {
-	"Wahunsenacawh #0" = 20
-	"Debedeavon #0" = 10
-	"Okiawampe #0" = 10
-	"Kiptopeke #0" = 10
-	"Opechancanough #0" = 20
-	"Nectowance #0" = 10
-	"Totopotomoi #0" = 10
-	"Nemattanew #0" = 10
-	"Tomocomo #0" = 10
-	"Parahunt #0" = 10
-	"Pochins #0" = 10
-	"Opitchapan #0" = 10
-	"Catataugh #0" = 10
-	"Ashaquid #0" = 10
-	"Chauco #0" = 10
-
-	"Cockacoeske #0" = -1
-	"Pocahontas #0" = -1
-	"Amonute #0" = -1
+	"Debdawonus #0" = 10
+	"Okiawampus #0" = 10
+	"Kiptoecus #0" = 10
+	"Opetiancanus #0" = 10
+	"Nectowancus #0" = 10
+	"Totopotomus #0" = 10
+	"Nemattanus #0" = 10
+	"Parachuntus #0" = 10
+	"Pochinus #0" = 10
+	"Opitiapanus #0" = 10
+	"Catatus #0" = 10
+	"Asiaquidus #0" = 10
+	"Taucus #0" = 10
+	"Tomocomus #0" = 10
+	"Cocoesca #0" = -1
+	"Poachonta #0" = -1
+	"Amonuta #0" = -1
 	"Nandua #0" = -1
 }
 

@@ -23,69 +23,68 @@ historical_units = {
 	ali_bey_reformed_infantry
 }
 monarch_names = { 
-	"Muhammad #0" = 200
-	"Ahmad #0" = 80
-	"'Abdallâh #0" = 60
-	"'Abd al-Malik #0" = 40
-	"'Alî #0" = 40
-	"'Uthmân #2" = 20
-	"'Abd al-Haqq #1" = 20
-	"Isma'îl #1" = 20
-	"Yahyâ #1" = 20
-	"'al-Walîd #0" = 20
-	"al-Mustadî #0" = 20
-	"al-Rashîd #0" = 20
-	"Hishâm #0" = 20
-	"Idrîsid #0" = 20
-	"Sulaymân #0" = 20
-	"Zaydân #0" = 20
-	"Zayn #0" = 20
-	"'Abd ar-Rahmân #0" = 15
-	"al-Yazîd #0" = 15
-	"Mansur #0" = 15
-	"Muhraz #0" = 15
-	"Nasir #0" = 15
-	"Abû Faris #0" = 10
-	"Abbas #0" = 10
-	"Abû Merwan #0" = 10
-	"al-Talib #0" = 10
-	"Hammada #0" = 10
-	"Hasam #0" = 10
-	"Hashim #0" = 10
-	"Ibrahim #0" = 10
-	"Ja'far #0" = 10
-	"Maimun #0" = 10
-	"Maslama #0" = 10
-	"Said #0" = 10
-	"Umar #0" = 10
-	"Yûsuf #0" = 10
-	"Ataullah #0" = 0
-	"Jabril #0" = 0
-	"Rasul #0" = 0
-	"Zulfiqar #0" = 0
-	"Thamina #0" = -1
-	"Widad #0" = -1
-	"Aisha #0" = -1
-	"Zaidana #0" = -5
-	"Khnata #0" = -5
-	"Bilqis #0" = -1
-	"Halima #0" = -1
-	"Alwa #0" = -1
+	"Akhamouk #0" = 80
+	"Amastan #0" = 60
+	"Ag Ammi #0" = 40
+	"Ibah #0" = 40
+	"Abakrit #2" = 20
+	"Ag Hammad #1" = 20
+	"Tin Hinan #1" = 20
+	"Maqala #1" = 20
+	"Timit #0" = 20
+	"Meda #0" = 20
+	"Tamasheq #0" = 20
+	"Issouf #0" = 20
+	"Aghrar #0" = 20
+	"Ag Sidalam #0" = 20
+	"Ag Itisen #0" = 20
+	"Asref #0" = 20
+	"Ag Tènit #0" = 15
+	"Taghmat #0" = 15
+	"Tagerakt #0" = 15
+	"Dada #0" = 15
+	"Bismilla #0" = 15
+	"Aïchat #0" = 10
+	"Tafsit #0" = 10
+	"Tin Taghert #0" = 10
+	"Farwa #0" = 10
+	"Imas #0" = 10
+	"Tened #0" = 10
+	"Tadak #0" = 10
+	"Keltoum #0" = 10
+	"Mennan #0" = 10
+	"Nana #0" = 10
+	"Tafadek #0" = 10
+	"Tissilit #0" = 10
+	"Tiwaldi #0" = 10
+	"Wammt #0" = 10
+	"Taya #0" = 0
+	"Madal #0" = 0
+	"Timitnin #0" = 0
+	"Tanout #0" = 0
+	"Tadla #0" = -1
+	"Tamalat #0" = -1
+	"Tifrit #0" = -1
+	"Tala #0" = -5
+	"Kella #0" = -5
+	"Massuda #0" = -1
+	"Tineda #0" = -1
+	"Amsid #0" = -1
 }
 leader_names = { 
-	Sahiri
-	Haida
-	Sellami
-	Arazi
-	Berui
-	Lahsini
-	Skah
-	Barek
-	Alami
-	Behar
+	Akhamouk
+	Agama
+	Imuhagh
+	Iferouane
+	Kel-Ahaggar
+	Kel-Ayr
+	Kel-Tadmekka
+	Kel-Tafidet
+	Tiniri
+	Azawagh
 }
 ship_names = { 
-	Tawwab Muntaqim Afuww Fa'uf "Malik Mulk" "Jalal Ikram" Muqsit Jami Ghani Mughni
-	Mani Darr Nafi Nur Hadi Badi Baqi Warith Rashid Sabur
-	"Fazl Azim" 
+	Tiniri Ténéré Kel-Ahaggar Kel-Ayr Azawagh
+	Tamahaq Amazigh Ahaggar Assodey Tazalak 
+	"Tifinagh" 
 }
