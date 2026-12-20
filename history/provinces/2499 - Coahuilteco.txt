@@ -19,3 +19,4 @@ is_city = no
 owner = AZT
 controller = AZT
 add_core = AZT
+add_core = TEX

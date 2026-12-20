@@ -1,6 +1,6 @@
 #981 - Taqamkuk
 culture = norwegian
-religion = briton_pagan
+religion = norse_pagan
 capital = "Taqamkuk"
 trade_goods = unknown
 base_tax = 4

@@ -78,10 +78,8 @@ monarch_names = {
 	"Torhild #0" = 0
 }
 leader_names = { 
-	Arnesson Amundsen Bjelke Bolt Egilsson Eriksson Haraldsson
-	Larsson Leifsson Magnusson
-	Nansen Norheim Olavsson
-	Sverresson Arason Torgeirsson Nikulásson Pálsson
+	Arnesson Amundsen Bjelke Bolt Egilsson Eriksson Haraldsson Larsson Leifsson Magnusson
+	Nansen Norheim Olavsson Sverresson Arason Torgeirsson Nikulásson Pálsson 
 }
 ship_names = { 
 	Vattnajökul

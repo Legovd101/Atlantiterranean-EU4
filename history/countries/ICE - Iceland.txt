@@ -1,6 +1,7 @@
 government = republic
 primary_culture = icelandic
-religion = catholic
+religion = norse_pagan
 technology_group = western
 capital = 1096#Rejkyavik
 government_rank = 1
+add_government_reform = 

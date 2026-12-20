@@ -95,7 +95,7 @@
  sicilian: "Sikilanu"
  neapolitan: "Savinno"
  umbrian: "Mediani"
- romagnol: "Rumagnôl"
+ romagnan: "Rumagnôl"
  lombard: "Lumbart"
  venetian: "Vèneto"
  dalmatian: "Delmazi"
@@ -137,3 +137,4 @@
  tuareg: "Amašegh"
  maghrebo_tuareg: "Imuhagh"
  romano_tuareg: "Maséki"
+ transylvanian: "Siilbanu"

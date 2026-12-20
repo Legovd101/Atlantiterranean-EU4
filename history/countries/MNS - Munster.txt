@@ -2,14 +2,12 @@ government = monarchy
 add_government_reform = tanistry_reform
 government_rank = 1
 technology_group = western
-religion = catholic
+religion = gaelic_pagan
 primary_culture = irish
-capital = 375	# Cork
-
+capital = 375# Cork
 # Kings of Thomond
-
-1375.1.1 = {
-	monarch = {
+1375.1.1 = { 
+	monarch = { 
 		name = "Turlough III"
 		dynasty = "O'Brien"
 		adm = 1
@@ -17,13 +15,12 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1380.4.13 = {
-	heir = {
+1380.4.13 = { 
+	heir = { 
 		name = "Conchobhar"
 		monarch_name = "Conchobhar III"
 		dynasty = "O'Brien"
-		birth_date = 1380.1.1 # Estimate
+		birth_date = 1380.1.1# Estimate
 		death_date = 1426.4.26
 		claim = 95
 		adm = 0
@@ -31,9 +28,8 @@ capital = 375	# Cork
 		mil = 0
 	}
 }
-
-1400.1.1 = {
-	monarch = {
+1400.1.1 = { 
+	monarch = { 
 		name = "Conchobhar III"
 		dynasty = "O'Brien"
 		adm = 0
@@ -41,9 +37,8 @@ capital = 375	# Cork
 		mil = 0
 	}
 }
-
-1406.1.1 = {
-	heir = {
+1406.1.1 = { 
+	heir = { 
 		name = "Tadhg"
 		monarch_name = "Tadhg III"
 		dynasty = "O'Brien"
@@ -55,9 +50,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1426.1.1 = {
-	monarch = {
+1426.1.1 = { 
+	monarch = { 
 		name = "Tadhg III"
 		dynasty = "O'Brien"
 		adm = 3
@@ -65,11 +59,9 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
 # Tadhg deposed
-
-1438.1.1 = {
-	monarch = {
+1438.1.1 = { 
+	monarch = { 
 		name = "Mathghamhain Dall"
 		dynasty = "O'Brien"
 		adm = 2
@@ -77,11 +69,9 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
 # Mathghamhain deposed
-
-1444.1.1 = {
-	monarch = {
+1444.1.1 = { 
+	monarch = { 
 		name = "Turlough IV"
 		dynasty = "O'Brien"
 		adm = 1
@@ -89,13 +79,12 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1444.1.1 = {
-	heir = {
+1444.1.1 = { 
+	heir = { 
 		name = "Tadhg"
 		monarch_name = "Tadhg IV"
 		dynasty = "O'Brien"
-		birth_date = 1434.1.1 # Estimate
+		birth_date = 1434.1.1# Estimate
 		death_date = 1466.1.1
 		claim = 95
 		adm = 3
@@ -103,9 +92,8 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1459.1.1 = {
-	monarch = {
+1459.1.1 = { 
+	monarch = { 
 		name = "Tadhg IV"
 		dynasty = "O'Brien"
 		adm = 3
@@ -113,9 +101,8 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1460.1.1 = {
-	monarch = {
+1460.1.1 = { 
+	monarch = { 
 		name = "Donnchad VIII"
 		dynasty = "O'Brien"
 		adm = 1
@@ -123,9 +110,8 @@ capital = 375	# Cork
 		mil = 0
 	}
 }
-
-1460.1.1 = {
-	heir = {
+1460.1.1 = { 
+	heir = { 
 		name = "Conchobhar"
 		monarch_name = "Conchobhar IV"
 		dynasty = "O'Brien"
@@ -137,9 +123,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1466.1.1 = {
-	monarch = {
+1466.1.1 = { 
+	monarch = { 
 		name = "Conchobhar IV"
 		dynasty = "O'Brien"
 		adm = 4
@@ -147,9 +132,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1476.1.1 = {
-	heir = {
+1476.1.1 = { 
+	heir = { 
 		name = "Turlough"
 		monarch_name = "Turlough V"
 		dynasty = "O'Brien"
@@ -161,9 +145,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1496.1.1 = {
-	monarch = {
+1496.1.1 = { 
+	monarch = { 
 		name = "Turlough V"
 		dynasty = "O'Brien"
 		adm = 1
@@ -171,9 +154,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1496.1.1 = {
-	heir = {
+1496.1.1 = { 
+	heir = { 
 		name = "Turlough"
 		monarch_name = "Turlough VI"
 		dynasty = "O'Brien"
@@ -185,9 +167,8 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1498.1.1 = {
-	monarch = {
+1498.1.1 = { 
+	monarch = { 
 		name = "Turlough VI"
 		dynasty = "O'Brien"
 		adm = 4
@@ -195,9 +176,8 @@ capital = 375	# Cork
 		mil = 2
 	}
 }
-
-1500.1.1 = {
-	heir = {
+1500.1.1 = { 
+	heir = { 
 		name = "Conchobhar"
 		monarch_name = "Conchobhar V"
 		dynasty = "O'Brien"
@@ -209,9 +189,8 @@ capital = 375	# Cork
 		mil = 0
 	}
 }
-
-1528.1.1 = {
-	monarch = {
+1528.1.1 = { 
+	monarch = { 
 		name = "Conchobhar V"
 		dynasty = "O'Brien"
 		adm = 2
@@ -219,9 +198,8 @@ capital = 375	# Cork
 		mil = 0
 	}
 }
-
-1528.1.1 = {
-	heir = {
+1528.1.1 = { 
+	heir = { 
 		name = "Muireadhach"
 		monarch_name = "Muireadhach II"
 		dynasty = "O'Brien"
@@ -233,9 +211,8 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
-1539.1.1 = {
-	monarch = {
+1539.1.1 = { 
+	monarch = { 
 		name = "Muireadhach II"
 		dynasty = "O'Brien"
 		adm = 3
@@ -243,7 +220,5 @@ capital = 375	# Cork
 		mil = 1
 	}
 }
-
 1617.1.1 = { set_legacy_government = administrative_monarchy }
-
 1707.1.1 = { set_legacy_government = constitutional_monarchy }

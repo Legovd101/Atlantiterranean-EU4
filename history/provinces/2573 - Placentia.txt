@@ -1,6 +1,6 @@
 #2573 - Placientia
 culture = norwegian
-religion = briton_pagan
+religion = norse_pagan
 capital = "Placentia"
 trade_goods = unknown
 base_tax = 3

@@ -1,0 +1,18 @@
+bookmark = {
+	name = "A_DIFFERENT_WORLD"
+	desc = "A_DIFFERENT_WORLD_DESC"
+	date = 1444.11.11
+	
+	center = 1566
+	default = yes
+	
+	country = THU
+	country = NAV
+	country = POW
+	country = MOR
+	country = SLE
+	
+	easy_country = THU
+	easy_country = MOR
+	easy_country = POW
+}

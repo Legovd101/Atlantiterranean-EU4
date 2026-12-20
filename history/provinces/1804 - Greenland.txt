@@ -7,3 +7,4 @@ culture = norwegian
 add_core = NOR
 owner = NOR
 controller = NOR
+religion = norse_pagan

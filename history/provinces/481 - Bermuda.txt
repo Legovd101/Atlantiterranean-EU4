@@ -12,3 +12,4 @@ owner = ICE
 controller = ICE
 culture = inuit
 add_core = ICE
+religion = totemism

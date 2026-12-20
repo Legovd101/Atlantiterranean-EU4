@@ -1,6 +1,6 @@
 #500 - St. Vincent
 culture = norwegian
-religion = animism
+religion = norse_pagan
 capital = "St. Vincent"
 trade_goods = unknown
 base_tax = 7

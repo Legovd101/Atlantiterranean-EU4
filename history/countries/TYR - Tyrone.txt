@@ -3,13 +3,11 @@ add_government_reform = tanistry_reform
 government_rank = 1
 technology_group = western
 primary_culture = irish
-religion = catholic
-capital = 372	# Carrickfergus
-
+religion = gaelic_pagan
+capital = 372# Carrickfergus
 # Kings of Tír Eógain
-
-1397.1.1 = {
-	monarch = {
+1397.1.1 = { 
+	monarch = { 
 		name = "Niall"
 		dynasty = "O'Neill"
 		adm = 2
@@ -17,9 +15,8 @@ capital = 372	# Carrickfergus
 		mil = 0
 	}
 }
-
-1397.1.1 = {
-	heir = {
+1397.1.1 = { 
+	heir = { 
 		name = "Donal"
 		monarch_name = "Donal"
 		dynasty = "O'Neill"
@@ -31,10 +28,8 @@ capital = 372	# Carrickfergus
 		mil = 3
 	}
 }
-		
-
-1403.1.1 = {
-	monarch = {
+1403.1.1 = { 
+	monarch = { 
 		name = "Donal"
 		dynasty = "O'Neill"
 		adm = 1
@@ -42,9 +37,8 @@ capital = 372	# Carrickfergus
 		mil = 3
 	}
 }
-
-1412.1.1 = {
-	heir = {
+1412.1.1 = { 
+	heir = { 
 		name = "Eoghan"
 		monarch_name = "Eoghan II"
 		dynasty = "O'Neill"
@@ -56,9 +50,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1432.1.1 = {
-	monarch = {
+1432.1.1 = { 
+	monarch = { 
 		name = "Eoghan II"
 		dynasty = "O'Neill"
 		adm = 2
@@ -69,9 +62,8 @@ capital = 372	# Carrickfergus
 	add_ruler_personality = fertile_personality
 	add_ruler_personality = bold_fighter_personality
 }
-
-1435.1.1 = {
-	heir = {
+1435.1.1 = { 
+	heir = { 
 		name = "Einrí"
 		monarch_name = "Einrí I"
 		dynasty = "O'Neill"
@@ -83,9 +75,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1455.1.1 = {
-	monarch = {
+1455.1.1 = { 
+	monarch = { 
 		name = "Einrí I"
 		dynasty = "O'Neill"
 		adm = 1
@@ -93,9 +84,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1463.1.1 = {
-	heir = {
+1463.1.1 = { 
+	heir = { 
 		name = "Conn"
 		monarch_name = "Conn I"
 		dynasty = "O'Neill"
@@ -107,9 +97,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1483.1.1 = {
-	monarch = {
+1483.1.1 = { 
+	monarch = { 
 		name = "Conn I"
 		dynasty = "O'Neill"
 		adm = 2
@@ -117,9 +106,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1483.1.1 = {
-	heir = {
+1483.1.1 = { 
+	heir = { 
 		name = "Einrí"
 		monarch_name = "Einrí II"
 		dynasty = "O'Neill"
@@ -131,9 +119,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1493.1.1 = {
-	monarch = {
+1493.1.1 = { 
+	monarch = { 
 		name = "Einrí II"
 		dynasty = "O'Neill"
 		adm = 3
@@ -141,9 +128,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1493.1.1 = {
-	heir = {
+1493.1.1 = { 
+	heir = { 
 		name = "Donal"
 		monarch_name = "Donal XIV"
 		dynasty = "O'Neill"
@@ -155,9 +141,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1498.1.1 = {
-	monarch = {
+1498.1.1 = { 
+	monarch = { 
 		name = "Donal XIV"
 		dynasty = "O'Neill"
 		adm = 2
@@ -165,9 +150,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1498.1.1 = {
-	heir = {
+1498.1.1 = { 
+	heir = { 
 		name = "Art"
 		monarch_name = "Art I"
 		dynasty = "O'Neill"
@@ -179,9 +163,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1509.1.1 = {
-	monarch = {
+1509.1.1 = { 
+	monarch = { 
 		name = "Art I"
 		dynasty = "O'Neill"
 		adm = 2
@@ -189,9 +172,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1509.1.1 = {
-	heir = {
+1509.1.1 = { 
+	heir = { 
 		name = "Art"
 		monarch_name = "Art II"
 		dynasty = "O'Neill"
@@ -203,9 +185,8 @@ capital = 372	# Carrickfergus
 		mil = 0
 	}
 }
-
-1514.1.1 = {
-	monarch = {
+1514.1.1 = { 
+	monarch = { 
 		name = "Art II"
 		dynasty = "O'Neill"
 		adm = 2
@@ -213,9 +194,8 @@ capital = 372	# Carrickfergus
 		mil = 0
 	}
 }
-
-1514.1.1 = {
-	heir = {
+1514.1.1 = { 
+	heir = { 
 		name = "Conn Bacach"
 		monarch_name = "Conn II Bacach"
 		dynasty = "O'Neill"
@@ -227,9 +207,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1519.1.1 = {
-	monarch = {
+1519.1.1 = { 
+	monarch = { 
 		name = "Conn II Bacach"
 		dynasty = "O'Neill"
 		adm = 2
@@ -237,9 +216,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1530.1.1 = {
-	heir = {
+1530.1.1 = { 
+	heir = { 
 		name = "Séan"
 		monarch_name = "Séan I"
 		dynasty = "O'Neill"
@@ -251,9 +229,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1559.1.1 = {
-	monarch = {
+1559.1.1 = { 
+	monarch = { 
 		name = "Séan I"
 		dynasty = "O'Neill"
 		adm = 1
@@ -261,9 +238,8 @@ capital = 372	# Carrickfergus
 		mil = 2
 	}
 }
-
-1559.1.1 = {
-	heir = {
+1559.1.1 = { 
+	heir = { 
 		name = "Turlough"
 		monarch_name = "Turlough I"
 		dynasty = "O'Neill"
@@ -275,9 +251,8 @@ capital = 372	# Carrickfergus
 		mil = 3
 	}
 }
-
-1567.6.21 = {
-	monarch = {
+1567.6.21 = { 
+	monarch = { 
 		name = "Turlough I"
 		dynasty = "O'Neill"
 		adm = 0
@@ -285,9 +260,8 @@ capital = 372	# Carrickfergus
 		mil = 3
 	}
 }
-
-1567.6.21 = {
-	heir = {
+1567.6.21 = { 
+	heir = { 
 		name = "Áed"
 		monarch_name = "Áed XIV"
 		dynasty = "O'Neill"
@@ -299,9 +273,8 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
-1593.1.1 = {
-	monarch = {
+1593.1.1 = { 
+	monarch = { 
 		name = "Áed XIV"
 		dynasty = "O'Neill"
 		adm = 1
@@ -309,7 +282,5 @@ capital = 372	# Carrickfergus
 		mil = 1
 	}
 }
-
 1617.1.1 = { set_legacy_government = administrative_monarchy }
-
 1707.1.1 = { set_legacy_government = constitutional_monarchy }

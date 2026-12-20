@@ -3,12 +3,11 @@ add_government_reform = tanistry_reform
 government_rank = 1
 technology_group = western
 primary_culture = irish
-religion = catholic
-capital = 376	# Galway
-
+religion = gaelic_pagan
+capital = 376# Galway
 #House Burke / De Burgh
-1430.1.1 = {
-	monarch = {
+1430.1.1 = { 
+	monarch = { 
 		name = "Ulick Ruadh"
 		dynasty = "Burke"
 		adm = 2
@@ -19,9 +18,8 @@ capital = 376	# Galway
 	add_ruler_personality = scholar_personality
 	add_ruler_personality = cruel_personality
 }
-
-1440.1.1 = {
-	heir = {
+1440.1.1 = { 
+	heir = { 
 		name = "Ulick Fionn"
 		monarch_name = "Ulick Fionn"
 		dynasty = "Burke"
@@ -33,9 +31,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1485.1.1 = {
-	monarch = {
+1485.1.1 = { 
+	monarch = { 
 		name = "Ulick Fionn"
 		dynasty = "Burke"
 		adm = 2
@@ -43,9 +40,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1485.1.1 = {
-	heir = {
+1485.1.1 = { 
+	heir = { 
 		name = "Richard Óge"
 		monarch_name = "Richard Óge"
 		dynasty = "Burke"
@@ -57,9 +53,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1509.1.1 = {
-	monarch = {
+1509.1.1 = { 
+	monarch = { 
 		name = "Richard Óge"
 		dynasty = "Burke"
 		adm = 1
@@ -67,13 +62,12 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1509.1.1 = {
-	heir = {
+1509.1.1 = { 
+	heir = { 
 		name = "Richard Mór"
 		monarch_name = "Richard Mór"
 		dynasty = "Burke"
-		birth_date = 1482.1.1 #Brother
+		birth_date = 1482.1.1#Brother
 		death_date = 1530.1.1
 		claim = 95
 		adm = 3
@@ -81,9 +75,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1520.1.1 = {
-	monarch = {
+1520.1.1 = { 
+	monarch = { 
 		name = "Richard Óge"
 		dynasty = "Burke"
 		adm = 3
@@ -91,9 +84,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1520.1.1 = {
-	heir = {
+1520.1.1 = { 
+	heir = { 
 		name = "John"
 		monarch_name = "John mac Richard Mór"
 		dynasty = "Burke"
@@ -105,9 +97,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1530.1.1 = {
-	monarch = {
+1530.1.1 = { 
+	monarch = { 
 		name = "John mac Richard Mór"
 		dynasty = "Burke"
 		adm = 2
@@ -115,9 +106,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1530.1.1 = {
-	heir = {
+1530.1.1 = { 
+	heir = { 
 		name = "Richard Bacach"
 		monarch_name = "Richard Bacach"
 		dynasty = "Burke"
@@ -129,9 +119,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1536.1.1 = {
-	monarch = {
+1536.1.1 = { 
+	monarch = { 
 		name = "Richard Bacach"
 		dynasty = "Burke"
 		adm = 1
@@ -139,13 +128,12 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1536.1.1 = {
-	heir = {
+1536.1.1 = { 
+	heir = { 
 		name = "Ulick na gCeann"
 		monarch_name = "Ulick na gCeann"
 		dynasty = "Burke"
-		birth_date = 1505.1.1 #Son of Richard Mór
+		birth_date = 1505.1.1#Son of Richard Mór
 		death_date = 1544.1.1
 		claim = 95
 		adm = 3
@@ -153,9 +141,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1538.1.1 = {
-	monarch = {
+1538.1.1 = { 
+	monarch = { 
 		name = "Ulick na gCeann"
 		dynasty = "Burke"
 		adm = 3
@@ -163,9 +150,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1538.1.1 = {
-	heir = {
+1538.1.1 = { 
+	heir = { 
 		name = "Richard"
 		monarch_name = "Richard"
 		dynasty = "Burke"
@@ -177,9 +163,8 @@ capital = 376	# Galway
 		mil = 4
 	}
 }
-
-1544.1.1 = {
-	monarch = {
+1544.1.1 = { 
+	monarch = { 
 		name = "Richard"
 		dynasty = "Burke"
 		adm = 1
@@ -187,9 +172,8 @@ capital = 376	# Galway
 		mil = 4
 	}
 }
-
-1544.1.1 = {
-	heir = {
+1544.1.1 = { 
+	heir = { 
 		name = "Ulick"
 		monarch_name = "Ulick"
 		dynasty = "Burke"
@@ -201,9 +185,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1582.1.1 = {
-	monarch = {
+1582.1.1 = { 
+	monarch = { 
 		name = "Ulick"
 		dynasty = "Burke"
 		adm = 1
@@ -211,9 +194,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1582.1.1 = {
-	heir = {
+1582.1.1 = { 
+	heir = { 
 		name = "Richard"
 		monarch_name = "Richard"
 		dynasty = "Burke"
@@ -225,9 +207,8 @@ capital = 376	# Galway
 		mil = 4
 	}
 }
-
-1601.1.1 = {
-	monarch = {
+1601.1.1 = { 
+	monarch = { 
 		name = "Richard"
 		dynasty = "Burke"
 		adm = 3
@@ -235,9 +216,8 @@ capital = 376	# Galway
 		mil = 4
 	}
 }
-
-1604.1.1 = {
-	heir = {
+1604.1.1 = { 
+	heir = { 
 		name = "Ulick"
 		monarch_name = "Ulick"
 		dynasty = "Burke"
@@ -249,9 +229,8 @@ capital = 376	# Galway
 		mil = 5
 	}
 }
-
-1635.11.12 = {
-	monarch = {
+1635.11.12 = { 
+	monarch = { 
 		name = "Ulick"
 		dynasty = "Burke"
 		adm = 3
@@ -259,9 +238,8 @@ capital = 376	# Galway
 		mil = 5
 	}
 }
-
-1635.11.12 = {
-	heir = {
+1635.11.12 = { 
+	heir = { 
 		name = "Richard"
 		monarch_name = "Richard"
 		dynasty = "Burke"
@@ -273,9 +251,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1657.7.1 = {
-	monarch = {
+1657.7.1 = { 
+	monarch = { 
 		name = "Richard"
 		dynasty = "Burke"
 		adm = 2
@@ -283,9 +260,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1657.7.1 = {
-	heir = {
+1657.7.1 = { 
+	heir = { 
 		name = "William"
 		monarch_name = "William"
 		dynasty = "Burke"
@@ -297,9 +273,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1666.8.1 = {
-	monarch = {
+1666.8.1 = { 
+	monarch = { 
 		name = "William"
 		dynasty = "Burke"
 		adm = 2
@@ -307,9 +282,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1666.8.1 = {
-	heir = {
+1666.8.1 = { 
+	heir = { 
 		name = "Richard"
 		monarch_name = "Richard"
 		dynasty = "Burke"
@@ -321,9 +295,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1687.1.1 = {
-	monarch = {
+1687.1.1 = { 
+	monarch = { 
 		name = "Richard"
 		dynasty = "Burke"
 		adm = 3
@@ -331,13 +304,12 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1687.1.1 = {
-	heir = {
+1687.1.1 = { 
+	heir = { 
 		name = "John"
 		monarch_name = "John"
 		dynasty = "Burke"
-		birth_date = 1642.1.1 #Younger son of William
+		birth_date = 1642.1.1#Younger son of William
 		death_date = 1722.1.1
 		claim = 95
 		adm = 2
@@ -345,9 +317,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1708.1.1 = {
-	monarch = {
+1708.1.1 = { 
+	monarch = { 
 		name = "John"
 		dynasty = "Burke"
 		adm = 2
@@ -355,9 +326,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1708.1.1 = {
-	heir = {
+1708.1.1 = { 
+	heir = { 
 		name = "Michael"
 		monarch_name = "Michael"
 		dynasty = "Burke"
@@ -369,9 +339,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1722.1.1 = {
-	monarch = {
+1722.1.1 = { 
+	monarch = { 
 		name = "Michael"
 		dynasty = "Burke"
 		adm = 4
@@ -379,9 +348,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1722.1.1 = {
-	heir = {
+1722.1.1 = { 
+	heir = { 
 		name = "John Smith"
 		monarch_name = "John Smith"
 		dynasty = "Burke"
@@ -393,9 +361,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1726.1.1 = {
-	monarch = {
+1726.1.1 = { 
+	monarch = { 
 		name = "John Smith"
 		dynasty = "Burke"
 		adm = 1
@@ -403,9 +370,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1742.1.8 = {
-	heir = {
+1742.1.8 = { 
+	heir = { 
 		name = "Henry"
 		monarch_name = "Henry"
 		dynasty = "Burke"
@@ -417,9 +383,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1782.4.21 = {
-	monarch = {
+1782.4.21 = { 
+	monarch = { 
 		name = "Henry"
 		dynasty = "Burke"
 		adm = 2
@@ -427,9 +392,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1782.4.21 = {
-	heir = {
+1782.4.21 = { 
+	heir = { 
 		name = "John"
 		monarch_name = "John"
 		dynasty = "Burke"
@@ -441,9 +405,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1797.12.8 = {
-	monarch = {
+1797.12.8 = { 
+	monarch = { 
 		name = "John"
 		dynasty = "Burke"
 		adm = 2
@@ -451,9 +414,8 @@ capital = 376	# Galway
 		mil = 3
 	}
 }
-
-1802.12.20 = {
-	heir = {
+1802.12.20 = { 
+	heir = { 
 		name = "Ulick"
 		monarch_name = "Ulick"
 		dynasty = "Burke"
@@ -465,9 +427,8 @@ capital = 376	# Galway
 		mil = 2
 	}
 }
-
-1808.7.27 = {
-	monarch = {
+1808.7.27 = { 
+	monarch = { 
 		name = "Ulick"
 		dynasty = "Burke"
 		adm = 5
