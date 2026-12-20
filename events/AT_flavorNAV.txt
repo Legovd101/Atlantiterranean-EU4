@@ -1,0 +1,36 @@
+
+country_event = {
+	id = AT_flavor_NAV.1
+	title = AT_flavor_NAV.1.title
+	desc = AT_flavor_NAV.1.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes	
+	
+	option = {
+		name = AT_flavor_NAV.1.a
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+		NAV = {
+			create_union = ROOT
+		}
+	}
+
+	option = {
+		name = AT_flavor_NAV.1.b
+
+		ai_chance = {
+			factor = 0
+		}
+
+		NAV = {
+			declare_war_with_cb = {
+				casus_belli = cb_vassalize_mission
+				who = ROOT
+			}
+		}
+	}
+}

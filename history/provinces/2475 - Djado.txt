@@ -1,4 +1,7 @@
 # - Djado
+owner = AIR
+controller = AIR
+add_core = AIR
 culture = tuareg
 religion = west_african_pagan
 capital = "Djado"

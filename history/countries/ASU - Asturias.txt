@@ -5,3 +5,5 @@ religion = adoptianist
 technology_group = western
 capital = 207#Asturias
 government_rank = 1
+add_historical_friend = NAV
+add_historical_friend = GAL

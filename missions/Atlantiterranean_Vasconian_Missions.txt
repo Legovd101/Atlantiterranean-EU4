@@ -1,0 +1,285 @@
+
+NAV_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = NAV
+			was_tag = NAV
+		}
+	}
+
+	NAV_friends_iberia = {
+		icon = mission_subjugate_navarra
+		position = 1
+		trigger = {
+			alliance_with = GAL
+			alliance_with = ASU
+		}
+		effect = {
+			add_accepted_culture = galician
+			add_accepted_culture = leonese
+			add_accepted_culture = mikmaq
+		}
+	}
+
+	NAV_cultural_consolidation = {
+		icon = assert_our_sovereignty
+		position = 3
+		required_missions = { NAV_friends_iberia }
+		trigger = {
+			grown_by_development = 16
+		}
+		effect = {
+			capital_scope = {
+				add_or_upgrade_tax_building = yes
+			}
+		}
+	}
+}
+
+NAV_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = NAV
+			was_tag = NAV
+		}
+	}
+
+	NAV_fostering_ties = {
+		icon = mission_diplomatic_relation
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				is_capital_of = GAL
+				is_capital_of = ASU
+			}
+		}
+		required_missions = { NAV_cultural_consolidation }
+		trigger = {
+			reverse_has_opinion = {
+				who = GAL
+				value = 150
+			}
+			reverse_has_opinion = {
+				who = ASU
+				value = 150
+			}
+		}
+		effect = {
+			ASU = {
+				country_event = {
+					id = AT_flavor_NAV.1
+				}
+			}
+			GAL = {
+				country_event = {
+					id = AT_flavor_NAV.1
+				}
+			}
+		}
+	}
+
+	NAV_expel_erromatarrak = {
+		icon = mission_expel_the_moriscos
+		position = 7
+		required_missions = { NAV_victory_iberia }
+		trigger = {
+			NOT = {
+				any_owned_province = {
+					OR = {
+						culture_group = maghrebi
+						culture_group = roman_group
+					}
+				}
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					culture = mikmaq
+				}
+				change_culture = vasco_mikmaq
+				add_random_development = 2
+			}
+		}
+	}
+}
+
+NAV_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = NAV
+			was_tag = NAV
+		}
+	}
+
+	NAV_ready_levies = {
+		icon = mission_levantine_restoration
+		position = 2
+		required_missions = { NAV_enemies_iberia NAV_friends_iberia }
+		trigger = {
+			army_size_percentage = 0.75
+			navy_size_percentage = 0.75
+		}
+		effect = {
+			add_country_modifier = {
+				name = c_a_preparing_for_war
+				duration = 5475
+			}
+		}
+	}
+
+	NAV_war_iberia = {
+		icon = hispaniae
+		position = 5
+		required_missions = { NAV_war_economy NAV_fostering_ties NAV_ready_levies }
+		trigger = {
+		}
+		effect = {
+			declare_war_with_cb = {
+				casus_belli = cb_humiliate
+				who = ADU
+			}
+			MOR = { join_all_defensive_wars_of = ADU }
+			CAT = { join_all_defensive_wars_of = ADU }
+		}
+	}
+
+	NAV_victory_iberia = {
+		icon = mission_hundred_years_war
+		position = 6
+		required_missions = { NAV_war_iberia }
+		trigger = {
+			all_province = {
+				region = iberia_region
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					controlled_by = ROOT
+					controlled_by = GAL
+					controlled_by = ASU
+				}
+			}
+		}
+		effect = {
+			white_peace = MOR
+			NAV_iberian_war_victory_effect = yes
+		}
+	}
+}
+
+NAV_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = NAV
+			was_tag = NAV
+		}
+	}
+
+	NAV_war_economy = {
+		icon = mission_industria_sedera
+		position = 4
+		required_missions = { NAV_hamsters_and_elderberries }
+		provinces_to_highlight = {
+			
+		}
+		trigger = {
+			all_owned_province = {
+				base_production = 3
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = INC_conscripting_warriors
+				duration = 18250
+			}
+		}
+	}
+
+	NAV_trade_dominance = {
+		icon = mal_trade_with_europeans
+		position = 7
+		required_missions = { NAV_victory_iberia }
+		trigger = {
+			1288 = {
+				is_strongest_trade_power = NAV
+			}
+			1276 = {
+				is_strongest_trade_power = NAV
+			}
+			1295 = {
+				is_strongest_trade_power = NAV
+			}
+			1293 = {
+				is_strongest_trade_power = NAV
+			}
+		}
+		effect = {
+			add_years_of_income = 5
+		}
+	}
+}
+
+NAV_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = NAV
+			was_tag = NAV
+		}
+	}
+
+	NAV_enemies_iberia = {
+		icon = a_roman_empire
+		position = 1
+		trigger = {
+			is_rival = MOR
+			is_rival = ADU
+			is_rival = CAT
+		}
+		effect = {
+			add_country_modifier = {
+				name = blockade_tactics
+				duration = 5475
+			}
+		}
+	}
+
+	NAV_hamsters_and_elderberries = {
+		icon = personal_diplomacy
+		position = 3
+		required_missions = { NAV_enemies_iberia }
+		trigger = {
+			MOR = {
+				has_been_insulted_by_root = yes
+			}
+			CAT = {
+				has_been_insulted_by_root = yes
+			}
+			ADU = {
+				has_been_insulted_by_root = yes
+			}
+		}
+		effect = {
+			add_prestige_or_monarch_power = { amount = 15 }
+			add_power_projection_mission = { amount = 5 }
+		}
+	}
+}

@@ -5,3 +5,5 @@ religion = celtiberian_pagan
 technology_group = western
 capital = 206# Galicia
 government_rank = 1
+add_historical_friend = ASU
+add_historical_friend = NAV

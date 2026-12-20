@@ -1,0 +1,51 @@
+﻿l_english:
+
+ #Blessings
+ mazdaki_blessings: "Rituals"
+ pick_mazdaki_blessing: "Pick Ritual"
+ zurvanism_blessings: "Rituals"
+ pick_zurvanism_blessing: "Pick Ritual"
+ gayomarthianism_blessings: "Rituals"
+ pick_gayomarthianism_blessing: "Pick Ritual"
+ nestorian_blessings: "Blessings"
+ pick_nestorian_blessing: "Pick Blessing"
+
+
+ ##Fetishist Cults
+ west_african_pagan_reformed_cult:: "Eldership"
+ west_african_pagan_reformed_cult_desc:: "We follow the ways of our kin who have shown us the greater truths in the universe and we have become stronger as a result."
+ tengri_cult:: "Tengri"
+ tengri_cult_desc:: "We follow Tengri, lord of the sky and chief among all the gods. Under his guidance, we have mastered the art of horsemanship."
+ baltic_cult:: "Romuva"
+ baltic_cult_desc:: "We are the defenders of Pelkkunas. We stand strong and fast for the glory of Divas, Pelkkunas and our people. With their blessing we shall never flag or fail."
+ finnish_cult:: "Suomenusko"
+ finnish_cult_desc:: "We honor the animals of our land and appease their ancestral mothers, the Emmus with the proper rituals and rites."
+ slavic_cult:: "Rodnovery"
+ slavic_cult_desc:: "We believe in the Three-Tiered world tree. Offerings are made to Pelun, Dagbbog, Mokkoss and Ladah who look over the tree from above. Care is made to not neglect Vales who sustains the structure and cares for the dead."
+ zunist_cult:: "Zunism"
+ zunist_cult_desc:: "We follow the teachings of Zun the Lawgiver who judges all equally and fairly. There is no greater thing than to be just, fair and kind in the eyes of Zun. Our people work hard to live up to those ideals and our leaders are held accountable when they do not meet the expectations of Zun."
+ bon_cult:: "Bön"
+ bon_cult_desc:: "We dedicate ourselves to prayer, diligence and devotion so that we may incarnate and achieve sutra, tantra and Dzogchen. Our homes have been fortified with the protection of gods, whom we build seats for in our houses."
+ hellenic_cult:: "Hellenic"
+ hellenic_cult_desc:: "We honor the gods of Olympus and dedicate ourselves to becoming the best of men."
+ pagan_cult:: "Paken"
+ pagan_cult_desc:: "We have embraced those whose beliefs are different than our own, adopting their practices and sacrificing to their gods. We have only become stronger for it."
+ gnostic_cult:: "Nostikk"
+ gnostic_cult_desc:: "We recognize that the material world is a false and terrible creation ruled by the demiurge. We look forward to our salvation from the material world."
+ yazidi_cult:: "Yazidi"
+ yazidi_cult_desc:: "We honor Melek Taus, the first among the 7 angels, companion of Adam, savior of Abraham and chosen ruler of God. Through him we find salvation with the Almighty."
+
+ ##Personal Deities
+ #Khurmazta
+ ZZZ_enhanced_desi:: "Desi"
+ ZZZ_enhanced_desi_desc:: "Desi is the goddess of the bounty. The use of her idols as devotional items is widespread as are sacrifices in her name."
+ ZZZ_enhanced_parn:: "Parn"
+ ZZZ_enhanced_parn_desc:: "Parn is the god of good fortune and royal glory."
+ ZZZ_enhanced_nanaiya:: "Nanaiya"
+ ZZZ_enhanced_nanaiya_desc:: "Nanaiya the Sensual One is the four-armed goddess of love and pleasure."
+ ZZZ_enhanced_weshparkar:: "Weshparkar"
+ ZZZ_enhanced_weshparkar_desc:: "Weshparkar is the god of the wind."
+ ZZZ_enhanced_wishaghn:: "Wishaghn"
+ ZZZ_enhanced_wishaghn_desc:: "Wishaghn is the god of victory."
+ ZZZ_enhanced_zurvan:: "Zurvan"
+ ZZZ_enhanced_zurvan_desc:: "Zurvan is the god of knowledge and the king of the gods."

@@ -1,7 +1,6 @@
 # 129 - Krain
 owner = RMN
 controller = RMN
-add_core = CLI
 add_core = STY
 culture = romanian
 religion = hellenic_pagan

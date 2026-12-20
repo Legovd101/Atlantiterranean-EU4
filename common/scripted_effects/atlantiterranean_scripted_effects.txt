@@ -62,3 +62,44 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 	}
 }
 
+NAV_iberian_war_victory_effect = {
+	trigger_switch = {
+		on_trigger = province_id
+		216 = { cede_province = ASU }
+		4788 = { cede_province = ASU }
+		1747 = { cede_province = ASU }
+		218 = { cede_province = ASU }
+		4548 = { cede_province = ASU }
+		224 = { cede_province = ASU }
+		1749 = { cede_province = ASU }
+		226 = { cede_province = ASU }
+		4546 = { cede_province = ASU }
+		225 = { cede_province = ASU }
+		223 = { cede_province = ASU }
+		222 = { cede_province = ASU }
+		1748 = { cede_province = ASU }
+		2754 = { cede_province = ASU }
+		219 = { cede_province = ASU }
+		4551 = { cede_province = ASU }
+		215 = { cede_province = ASU }
+		4789 = { cede_province = ASU }
+
+		227 = { cede_province = GAL }
+		4787 = { cede_province = GAL }
+		4150 = { cede_province = GAL }
+		229 = { cede_province = GAL }
+		230 = { cede_province = GAL }
+
+		221 = { cede_province = NAV }
+	}
+	CAS = {
+		every_owned_province = {
+			cede_province = NAV
+		}
+	}
+	CAT = {
+		every_owned_province = {
+			cede_province = NAV
+		}
+	}
+}

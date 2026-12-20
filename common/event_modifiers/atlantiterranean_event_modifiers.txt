@@ -14,3 +14,25 @@ new_rome_of_the_west = {
 	build_cost = -0.25
 	global_prosperity_growth = 0.01
 }
+
+decree_of_isef = {
+	reform_progress_growth = 0.5
+}
+
+decree_of_ihaha = {
+	num_accepted_cultures = 1
+	culture_conversion_cost = -0.15
+}
+
+decree_of_wunka = {
+	global_manpower_modifier = 0.25
+	land_forcelimit_modifier = 0.1
+}
+
+izemian_decrees = {
+	reform_progress_growth = 0.5
+	num_accepted_cultures = 1
+	culture_conversion_cost = -0.15
+	global_manpower_modifier = 0.25
+	land_forcelimit_modifier = 0.1
+}

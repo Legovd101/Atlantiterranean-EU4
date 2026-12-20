@@ -1,8 +1,8 @@
 
 province_event = {
-	id = Flavor_POW.1
-	title = Flavor_POW.1.t
-	desc = Flavor_POW.1.d
+	id = flavor_POW.1
+	title = flavor_POW.1.title
+	desc = flavor_POW.1.desc
 	picture = FARMING_eventPicture
 	
 	trigger = {
@@ -55,7 +55,7 @@ province_event = {
 	}
 	
 	option = {
-		name = Flavor_POW.1.a
+		name = flavor_POW.1.a
 		
 		ai_chance = {
 			factor = 1

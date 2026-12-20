@@ -1,0 +1,347 @@
+
+MOR_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = MOR
+			was_tag = MOR
+		}
+	}
+
+	MOR_decree_of_ihaha = {
+		icon = mission_book_of_royal_degrees
+		position = 1
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = { num_of_times_improved = 1 }
+		}
+		trigger = {
+			all_owned_province = {
+				if = {
+					limit = { culture = tuareg }
+					num_of_times_improved = 1
+				}
+			}
+			num_of_owned_provinces_with = {
+				value = 3
+				has_tax_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = decree_of_ihaha
+				duration = 1
+			}
+			add_accepted_culture_or_dip_power = {
+				culture = moroccan
+			}
+		}
+	}
+
+	MOR_consolidate_tribes = {
+		icon = mission_saharan_route
+		position = 3
+		required_missions = { MOR_decree_of_ihaha }
+		trigger = {
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 70
+			}
+			estate_influence = {
+				estate = estate_nobles
+				influence = 50
+			}
+		}
+		effect = {
+			distribute_development = {
+				amount = 10
+				type = manpower
+				limit = "
+					culture = tuareg
+				"
+			}
+		}
+	}
+}
+
+MOR_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = MOR
+			was_tag = MOR
+		}
+	}
+
+	MOR_decree_of_isef = {
+		icon = mission_book_of_royal_degrees
+		position = 1
+		trigger = {
+			government_reform_progress = 100
+		}
+		effect = {
+			change_government_reform_progress = -100
+			add_country_modifier = {
+				name = decree_of_isef
+				duration = 1
+			}
+		}
+	}
+
+	MOR_izemian_decrees = {
+		required_missions = { MOR_decree_of_wunka MOR_decree_of_isef MOR_decree_of_ihaha }
+		icon = reform_the_nomocanon
+		position = 2
+		trigger = {
+			reform_level = 2
+		}
+		effect = {
+			change_government = monarchy
+			add_government_reform = parliamentary_reform
+			custom_tooltip = consolidation_of_modifiers_tt
+			hidden_effect = {
+				remove_country_modifier = decree_of_ihaha
+				remove_country_modifier = decree_of_isef
+				remove_country_modifier = decree_of_wunka
+				add_country_modifier = {
+					name = izemian_decrees
+					duration = -1
+				}
+			}
+		}
+	}
+
+	MOR_edict_of_akser = {
+		icon = law_of_the_pious
+		position = 4
+		required_missions = { MOR_izemian_decrees MOR_consolidate_tribes MOR_standardise_script }
+		trigger = {
+		}
+		effect = {
+			every_owned_province = {
+				limit = { culture = tuareg }
+				add_base_manpower = 1
+				add_base_production = 1
+				add_base_tax = 1
+			}
+		}
+	}
+}
+
+MOR_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = MOR
+			was_tag = MOR
+		}
+	}
+
+	MOR_decree_of_wunka = {
+		icon = mission_book_of_royal_degrees
+		position = 1
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 3
+				has_trade_building_trigger = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = decree_of_wunka
+				duration = 1
+			}
+			add_years_of_income = 3
+		}
+	}
+
+	MOR_standardise_script = {
+		icon = mission_consulate_of_the_sea
+		position = 3
+		required_missions = { MOR_decree_of_wunka }
+		trigger = {
+			dip_tech = 5
+		}
+		effect = {
+			country_event = {
+				id = AT_flavor_MOR.1
+			}
+		}
+	}
+}
+
+MOR_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = MOR
+			was_tag = MOR
+		}
+	}
+
+	MOR_african_incursion = {
+		icon = africa_proconsulare
+		position = 2
+		required_missions = { MOR_claim_claudiopolis }
+		provinces_to_highlight = {
+			region = maghreb_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			maghreb_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = sahel_region }
+		}
+	}
+
+	MOR_cross_the_mountains = {
+		icon = mission_traverse_the_sahara
+		position = 3
+		required_missions = { MOR_african_incursion }
+		provinces_to_highlight = {
+			region = sahel_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			sahel_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = niger_region }
+			give_claims = { region = guinea_region }
+		}
+	}
+
+	MOR_tame_jungles = {
+		icon = mission_mal_west_african_great_power
+		position = 4
+		required_missions = { MOR_cross_the_mountains }
+		provinces_to_highlight = {
+			OR = {
+				region = niger_region
+				region = guinea_region
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			niger_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			guinea_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = colombia_region }
+		}
+	}
+
+	MOR_cross_continental_empire = {
+		icon = mission_jungle
+		position = 5
+		required_missions = { MOR_tame_jungles }
+		provinces_to_highlight = {
+			region = colombia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			colombia_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = peru_region }
+			give_claims = { region = brazil_region }
+		}
+	}
+}
+
+MOR_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = MOR
+			was_tag = MOR
+		}
+	}
+
+	MOR_claim_claudiopolis = {
+		icon = mission_defeat_mewar
+		position = 1
+		provinces_to_highlight = {
+			province_id = 1751
+		}
+		trigger = {
+			owns = 1751
+		}
+		effect = {
+			1751 = {
+				add_or_upgrade_tax_building = yes
+				upgrade_tax_building = yes
+			}
+			give_claims = { region = iberia_region }
+		}
+	}
+
+	MOR_advance_iberia = {
+		icon = a_question_of_spain
+		position = 2
+		required_missions = { MOR_claim_claudiopolis }
+		provinces_to_highlight = {
+			region = iberia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			iberia_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = france_region }
+		}
+	}
+
+	MOR_ighallen = {
+		icon = centralize_france
+		position = 3
+		required_missions = { MOR_advance_iberia }
+		provinces_to_highlight = {
+			region = france_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			france_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = italy_region }
+		}
+	}
+}

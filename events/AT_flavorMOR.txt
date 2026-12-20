@@ -1,0 +1,46 @@
+
+country_event = {
+	id = AT_flavor_MOR.1
+	title = AT_flavor_MOR.1.title
+	desc = AT_flavor_MOR.1.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes	
+	
+	option = {
+		name = AT_flavor_MOR.1.a
+		
+		add_prestige = 15
+		add_power_projection_mission = {
+			amount = 5
+		}
+	}
+
+	option = {
+		name = AT_flavor_MOR.1.b
+
+		custom_tooltip = maghrebo_tuareg_tt
+		hidden_effect = {
+			every_owned_province = {
+				change_culture = maghrebo_tuareg
+			}
+			change_primary_culture = maghrebo_tuareg
+			set_heir_culture = maghrebo_tuareg
+			set_ruler_culture = maghrebo_tuareg
+		}
+	}
+
+	option = {
+		name = AT_flavor_MOR.1.c
+
+		custom_tooltip = romano_tuareg_tt
+		hidden_effect = {
+			every_owned_province = {
+				change_culture = romano_tuareg
+			}
+			change_primary_culture = romano_tuareg
+			set_heir_culture = maghrebo_tuareg
+			set_ruler_culture = maghrebo_tuareg
+		}
+	}
+}
