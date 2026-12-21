@@ -123,8 +123,8 @@ seasons = "seasons.txt"
 trade_winds = "trade_winds.txt"
 canal_definition = { #this sets the coordinates for where the panama_canal_river map file is inserted (starting from its bottom left corner)
 	name = "panama_canal"
-	x = 1490
-	y = 948
+	x = 2203
+	y = 851
 }
 canal_definition = {
 	name = "suez_canal"
