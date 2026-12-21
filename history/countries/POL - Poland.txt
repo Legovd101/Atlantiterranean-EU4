@@ -19,6 +19,5 @@ government_rank = 2
 		adm = 4
 		mil = 4
 		dip = 4
-		regent = yes
 	}
 }
