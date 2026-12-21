@@ -8,5 +8,5 @@ government_rank = 1
 primary_culture = caddo
 religion = totemism
 technology_group = north_american
-capital = 2669 # Caddo
+# capital = 2669 # Caddo
 

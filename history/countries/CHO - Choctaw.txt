@@ -6,5 +6,5 @@ government_rank = 1
 primary_culture = choctaw
 religion = totemism
 technology_group = north_american
-capital = 920	# Choctaw
+# capital = 920	# Choctaw
 

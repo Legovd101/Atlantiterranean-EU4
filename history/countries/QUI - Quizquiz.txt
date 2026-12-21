@@ -8,6 +8,6 @@ government_rank = 1
 primary_culture = natchez
 religion = totemism
 technology_group = north_american
-capital = 2528
+# capital = 2528
 
 # 1600.1.1 Represent the Yazoo people after the collapse of Mississippians.

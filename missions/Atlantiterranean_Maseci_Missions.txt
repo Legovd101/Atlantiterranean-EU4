@@ -302,7 +302,9 @@ MOR_5 = {
 			1751 = {
 				add_or_upgrade_tax_building = yes
 				upgrade_tax_building = yes
+				change_culture = tuareg
 			}
+			set_capital = 1751
 			give_claims = { region = iberia_region }
 		}
 	}
