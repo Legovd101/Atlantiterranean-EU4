@@ -421,66 +421,6 @@ germanic = {
 
 scandinavian = {
 	graphical_culture = westerngfx
-	swedish = {
-		primary = SWE
-		male_names = {
-			Christian Christoph Oskar Adolf August Göran Sigismund Alfred Axel Edvard Gottfrid Jakob
-			Ludvig Mikael Olof Patrik Rangvald Rettil Sigvard Simon Sture Svante Tomas Ulrik Albrikt
-			Albert Alf Algot Anders Arne Arnfast Astrad Bengt Benedict Bertil Birger Björn Bo Borkvard
-			Brage Bror Dag Dan Dyre Egil Einar Erik Eskild Faste Fredrik Frederick Filip Folke Georg
-			Greger Gregory Gunnar Gustav Halsten Hans Harald Harold Helge Henrik Hjalmar Holmger Håkan
-			Inge Ingemar Ingvar Edward Johan John Karl Klas Knut Lars Magnus Markus Marcus Mats
-			Matthew Nils Nicholas Niklas Odd Olaf Peter Ragnar Rolf Ragnvald Sörkver Sigurd Starkad
-			Sten Styrbjörn Sune Sven Sverker Sölve Thomas Tjudmund Toke Torbjörn Tord Torbrand Torkel
-			Torolf Thorolf Torsten Toste Totil Tyke Ulf Valdemar Åke Östen
-		}
-		female_names = {
-			Christina Ulrika Eleonora Hedwig Anna Asta Astrid Beata Birgitta Brigid Bothild Cecilia
-			Elin Elisabet Gunhild Helena Holmfrid Iliana Inga Ingeborg Ingegerd Ingfrid Ingrid Karin
-			Katarina Kristina Linda Margareta Märta Martha Ragnhild Sara Sarah Sigrid Sofia Sophia
-			Thordis Ulvhilde Åsa
-		}
-		dynasty_names = {
-			Bonde Vasa "Tre Rosor" Oxenstierna Sparre Sture Tott Trolle Bielke Brahe Horn Ribbing
-			Skytte Banér Fleming Gyllenstierna "de la Gardie" Leijonhufvud "Natt och Dag" Grip
-			Stenbock Bure Drake Hand Burensköld Böllja Cruus Geete Grubbenhielm Soop Ekeblad
-			Svinhufvud Hård Forstena Kurck Eka Hjort Jägerhorn Lilliehöök Porse Palme Gumsehuvud Bååt
-			Ulv Sjöblad Läma Posse Rosenstråle Thott Bagge Bese Gädda Hatt Marsvin Oxhufvud Stake
-			"Tre Rutor" Hästesko Ulfsax "Tre Sjöblad" Bratt Munk Eketrä Gera Gylta Lillie Puke Slatte
-			Stiernkors Fincke Dufva Cronstedt
-		}
-	}
-	danish = {
-		primary = DAN
-		male_names = {
-			Anders Andrew Anund Asger Balder Benedikt Benedict Bjørn Beorn Bo Christopher Edvard
-			Edward Einar Ernest Fredrik Frederick Frej Glum Gorm Gotfred Godfrey Gregers Gregory Grim
-			Hårik Halfdan Halvor Harold Helge Hemming Henry Hjalmar Ingolf Jørn Jakob Jacob Jens
-			Joakim Johann John Charles Knut Kristian Leif Lennart Ludvig Louis Malthe Mads Matthew
-			Mikkel Michael Mogens Nicholas Odd Olav Olaf Peder Pridbjørn Ragnar Ragnvald Rolf Rune
-			Rørik Rurik Severin Sigfred Sigtryg Sigurd Sivard Steen Svend Sven Sämund Thorolf Thorvald
-			Torben Torbjørn Torbjörn Tord Torfinn Torgils Torkel Ture Ubbe Uffe Ulf Vladimir Valentin
-			Yngvar Ingvar Christian Frederik Erik Christoffer Adolf Niels Karl Magnus Maximilian Ulrik
-			Abel Vilhelm Knud Valdemar Harald Oluf Alfred Anton Bent Emanuel Esben Fritjof Frode
-			Gunnar Hans Henrik Holger Jørgen Kasper Peter Poul Rudolf Stefan Tobias Torbald Viktor
-			Vilfred Joachim Ernst Frans Gnupa
-		}
-		female_names = {
-			Sophie Dorothe Margrete Sigrun Agnethe Anna Asta Benedikte Benedicta Birgitta Brigid Bodil
-			Cecilie Cecilia Christina Dagmar Dorothea Dorothy Elisabeth Ellinor Eleanor Emilie Emily
-			Erika Ester Estrid Astrid Frederikke Frederique Freja Grethe Gudrun Gunhild Gyda Gytha
-			Helena Helen Ida Ingeborg Ingegerd Ingrid Johanne Jutta Karin Karoline Katarina Katrine
-			Catherine Kirsten Klara Lise Luitgard Lykke Magdalene Magdalena Maren Margrethe Margaret
-			Maria Martha Ragnfrid Ragnhild Rikissa Runa Sanna Signe Sigrid Silje Sofie Sophia Svanhild
-			Thyra Tora Thora Thordis Åse Åsa
-		}
-		dynasty_names = {
-			Hvide Galen Due Saltensee Urup Neb Brahe Gøye Trolle Rantzau Friis Gyllenstierna Bille
-			Adeler Arenstorff Brockenhuus Beck Brock Grubbe Holck Huitfeldt Juel Kaas Krabbe Lindenov
-			Lykke Marsvin Mule Munk Oxe Reedtz Rodsteen Rosenkrantz Skeel Skram Urne Vind Ahlefeldt
-			Frille Rønnow Porse Glysing Banner Thott Ulfstand Grøn Daa Reventlow Juul Ulfeldt Bang
-		}
-	}
 	norwegian = {
 		primary = NOR
 		male_names = {
@@ -521,7 +461,7 @@ scandinavian = {
 			Balke Vedel Bjelke Galle Griis
 		}
 	}
-	icelandic = {
+	vinlander = {
 		primary = ICE
 		male_names = {
 			Andreas Arnaldur Arnmundur Ari Axel Baldur Bjargmundur Bernhard Benedikt Brynjar Carl
@@ -619,6 +559,50 @@ scandinavian = {
 			Áslaugsson Ástriğarson Ásvaldsson Eindriğesson Eiríksson Gormsson Hákonarson Haraldsson
 			Loğbrok Munsö Ragnarsson Sigurğarson Skjöldung Snorrason Şórgilsson Şórsteinsson
 			Şórvaldsson Tryggvason Völsung Wægmunding Ylfing Yngling
+		}
+	}
+	vanderer = {
+		primary = NOR
+		male_names = {
+				Ale Alfr Alf Alfgeir Anders Andrew Anlaufr Anundr Anund Arnbjörn Arngrimr Arni Arne Arnfast 
+				Asbjörn Bagge Baldr Balder Barid Bengt Benedict Bersi Bertil Birger Björn Beorn Bo Borkvard 
+				Botulfr Bragi Brage Buğli Dag Dan Dyre Eilif Egill Egil Emund Einarr Einar Eirikr Erik 
+				Eskild Falki Faste Filip Philip Fredrik Frederick Frirek Frode Freyr Frej Folki Folke 
+				Gandalfr Geirr Georg George Gnupa Gorm Greger Gregory Grimr Grim Godfrey Guğmundr 
+				Gudmund Gudröd Gunnarr Gunnar Hakon Halsten Haraldr Harold Haukr Helgi Helge Hemming 
+				Holmger Hrafn Hrolfr Rolf Hrane Hæsteinn Hjalmar Hysing 
+				Ingólfr Ingolf Ingemar Ingjald Ivar Jedvard Edward Jon John Karl Charles Kettil Kettilmund 
+				Kjartan Klas Knut Kol Kolbjörn Magnus Markus Marcus Mats Matthew Nils Niklas Nicholas Oddr 
+				Odd Ofeig Olafr Olaf Ormr Orm Ottarr Ottar Refr Refil Ragnarr Ragnar Rikulfr Rögnvaldr 
+				Ragnvald Skuli Skule Snorri Sigbjörn Sigtrygg Sigurğr Sigurd Starkad Steinn Sten 
+				Sturla Styrbjörn Styrkar Somerled Suni Sune Sveinn Sven Sverker Sæmundr Sämund 
+				Sölvi Sölve Sörkver Tjudmund Toke Tolir Şorbjörn Torbjörn Şorfinn Torfinn Şorbrandr Torbrand 
+				Şordr Tord Şorgil Torkel Şorsteinn Torsten Şorolfr Thorolf Toste Totil Tryggve Tyke Ulfr Ulf 
+				Vagn Valdemar Vladimir Åke Yngvar Ingvar Örvar Orvar Öysteinn Eysteinn Håkon Olav 
+				Christoffer Harald Inge Aksel Ansgard Arvid Bernt Bjørn Daniel Edvard Eilert Elias Esben 
+				Kasper Kennet Knut Ludvig Mikael Njåld Njord Oddmund Peder Rikard Simon Søren Tollak
+		}
+		female_names = {
+			Torhild Aleta Alfhildr Alfhild Alfridh Alvör Anna Asa Åsa Aslaug Asta Astrid Beata 
+			Birgitta Brigid Björg Bodil Bothildr Bothild Cecilia Edla Elin Elisabet Elizabeth Freyja Freja 	
+			Grima Gunnhildr Gunhild Gurli Gudrun Gyla Gytha Hafrid Halla Helena 
+			Helen Holmfrid Iliana Inga Ingfrid Ingibjörg Ingeborg Ingjerğr Ingegerd Ingrid Karin 
+			Katarina Catherine Kraka Kristina Christina Linda Maer Malmfriğ Malmfrid Margareta Margaret 
+			Maria Rikissa Rögnfrid Ragnfrid Rögnhildr Ragnhild Saga Sara Sarah Sif Sigrid Skuld Sofia 
+			Sophia Svanhildr Svanhild Ulfhildr Ulvhilde Vigdis Ylva Yrsa Şora Thora Şordis Thordis Şyra 
+			Thyra
+		}
+		dynasty_names = {
+			"Hårfagreætta" "Bielke" "Bildt" "Galte" "Paus" "Smør" "Benkestok" "Kane" "Bonde"
+			"Drake" "av Hafrsfjord" "Ytra" "av Askø" "Koss" "av Røra" "av Nordland" "Hylling"
+			"Alfr" "Herja" "Vansö" "Flod" "af Vendel" "av Alfheim" Vidfamne "Bille"
+			"Iuel" "Kaas" "Rosenkrantz" "Urne" "Adeler" "Blixenskiold" "Gyldenpalm" "Holberg"
+			"Rosenheim" "Schouboe" "Tordenskiold" "Wessel" "Westervick" "Falsen" "Knagenhjelm"
+			"Galtung" "Heubsch" "Kløcker" "Løvenskiold" "Rosenvinge" "Werenskiold" "Kruckow"
+			"Mowat" "Rømer" "Handingmann" "Skaktavl" "Tordenstierne" Roos 
+			# CKII
+			"Skanke" "Bolt" "Giske" "Brockenhuus" "Adelswärd" "Kane" "Blixen" "Løvendal" "Balke"
+			"Vedel" "Bjelke" "Galle" "Griis"
 		}
 	}
 }
@@ -10421,4 +10405,62 @@ north_semitic = {
 		}
 	}
 }
+western_turkic = {
+	graphical_culture = muslimgfx
 
+	hunnic = {
+		primary = BOH
+		male_names = {
+			Attila Balamber Bleda Charaton Dengizich Ellac Ernak Octar Rugila Tuldila Uldin Edeko
+			Adamis Atakam Emnetzur 
+		}
+		female_names = {
+			Kreka Sifka 
+		}
+	}
+	sarmatian = {
+		primary = BOH
+		male_names = {
+			Attila Balamber Bleda Charaton Dengizich Ellac Ernak Octar Rugila Tuldila Uldin Edeko
+			Adamis Atakam Emnetzur 
+		}
+		female_names = {
+			Kreka Sifka 
+		}
+		dynasty_names = {
+		}
+	}
+	uzbehk = {
+		primary = SHY
+		male_names = {
+			Agatay Anusha Avanesh Bahadur Bakht Baqi Budjuga Bureke 
+			Djuchi Dost Habash Hadji Hadji Hassan Quli Haydar Imam Quli Ilbars Irdana Isfandiyar Isim 
+			Janibek Kal Khudayar Khudaydad Kochkunju Narbuta Navruz Ahmad Niyaz Pir 
+			Sevinch Shadi Shahmurad Shahrukh Shaykh Subhan Quli Sufyan Suleyman Tahir Timur 
+			Vali Yadgar Daniyal Haidar Iskandar
+		}
+		female_names = {
+			"Temlen" "Brte" "Mandukhai" "Samar" "Zaufishan" "Mulan" "Aigiarn" "Borte" "Chabi" "Conchaka" "Doquez-khatum" "Goland" "Ho'elun" "Khultulun" "Kokachin" "Mandughai" "Oghul" "Qamish" "Orqina" "Sorghaghtani" "Beki" "Toregene"
+        }
+			dynasty_names = {
+		}
+	}
+	khitan = {
+		primary = WOL
+		male_names = {
+			Abaoji Yel Deguang Yel Dashi Yel Bei Yel Longxu Yel Zongzhen
+			Yel Hongji Yel Yanjing Yel Yuzhi Yel Taizi Xiao Han Xiao Xian
+			Tuyu Yel Shile Yel Helu Yel Yuyue Yel Anzhe Yel Ciyu
+		}
+		female_names = {
+			"Shul Ping" "Xiao Yanyan" "Xiao Guanyin" "Xiao Talan" "Xiao Dulan" "Xiao Nuo Zhi"
+			"Xiao Nuoyin" "Xiao Xian" "Xiao Suge" "Xiao Lugu" "Xiao Yaxian"
+		}
+	dynasty_names = {
+		"Chagatay" "Edigid" "Giray" "Borjigin" "Shaybanid" "Janid" "Mangit"
+		Kirghiz
+		# CKII - KHANTY
+		"Sibirid" "Narima" "Mansi" "Khantys"
+		}
+	}
+}
