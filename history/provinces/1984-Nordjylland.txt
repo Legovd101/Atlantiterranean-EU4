@@ -15,7 +15,7 @@ base_manpower = 1
 
 trade_goods = amber
 
-culture = lowlander
+culture = highland_scottish
 religion = norse_pagan
 capital = "Aalborg"
 

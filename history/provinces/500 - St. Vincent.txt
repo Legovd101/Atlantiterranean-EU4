@@ -15,7 +15,7 @@ base_manpower = 7
 
 trade_goods = unknown
 
-culture = vinlander
+culture = norwegian
 religion = norse_pagan
 capital = "St. Vincent"
 

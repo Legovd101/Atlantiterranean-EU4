@@ -15,7 +15,7 @@ base_manpower = 6
 
 trade_goods = fish
 
-culture = lowlander
+culture = highland_scottish
 religion = norse_pagan
 capital = "Lund"
 

@@ -12,7 +12,7 @@ base_manpower = 1
 
 trade_goods = unknown
 
-culture = vanderer
+culture = icelandic
 religion = totemism
 capital = "Quenebigon"
 

@@ -15,7 +15,7 @@ base_manpower = 3
 
 trade_goods = livestock
 
-culture = lowlander
+culture = highland_scottish
 religion = anglo_pagan
 capital = "Slesvig"
 

@@ -15,7 +15,7 @@ base_manpower = 2
 
 trade_goods = beer
 
-culture = lowlander
+culture = highland_scottish
 religion = norse_pagan
 capital = "Kolding"
 

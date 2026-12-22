@@ -17,7 +17,7 @@ center_of_trade = 1
 trade_goods = naval_supplies
 extra_cost = 8
 
-culture = lowlander
+culture = highland_scottish
 religion = norse_pagan
 capital = "Aarhus"
 

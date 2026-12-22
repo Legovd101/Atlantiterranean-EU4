@@ -15,7 +15,7 @@ base_manpower = 6
 
 trade_goods = UNDEFINED
 
-culture = vinlander
+culture = norwegian
 religion = norse_pagan
 
 

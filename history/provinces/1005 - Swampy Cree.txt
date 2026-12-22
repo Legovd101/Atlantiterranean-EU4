@@ -13,7 +13,7 @@ base_manpower = 1
 trade_goods = unknown
 extra_cost = 10
 
-culture = vanderer
+culture = icelandic
 religion = totemism
 capital = "Swampy Cree"
 
