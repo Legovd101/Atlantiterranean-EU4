@@ -1,6 +1,6 @@
 # 4381 - Oversticht
-owner = ENG
-controller = ENG
+owner = BAV
+controller = BAV
 capital = "Zwolle"
 is_city = yes
 culture = dutch
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = ENG
+add_core = BAV

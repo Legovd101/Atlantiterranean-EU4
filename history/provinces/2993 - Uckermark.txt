@@ -1,7 +1,6 @@
 #50 - Uckermark + Stargard, etc
-owner = BRA
-controller = BRA
-add_core = BRA
+owner = WOL
+controller = WOL
 add_core = STE
 culture = pommeranian
 religion = germanic_pagan
@@ -15,3 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = WOL

@@ -1,7 +1,6 @@
 #133 - Linz
-owner = HAB
-controller = HAB
-add_core = HAB
+owner = BOH
+controller = BOH
 culture = austrian
 religion = hellenic_pagan
 base_tax = 4
@@ -19,3 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = BOH

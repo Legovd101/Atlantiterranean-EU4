@@ -1,7 +1,6 @@
 #1857 - Lauenburg
-owner = LAU
-controller = LAU
-add_core = LAU
+owner = BRA
+controller = BRA
 culture = lower_saxon
 religion = anglo_pagan
 capital = "Lauenburg"
@@ -14,3 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = BRA

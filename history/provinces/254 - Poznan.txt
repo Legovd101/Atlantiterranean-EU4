@@ -2,8 +2,8 @@
 owner = BRA
 controller = BRA
 capital = "Poznan"
-culture = sorbian
-religion = slavic_pagan
+culture = lower_saxon
+religion = treuweiz
 trade_goods = salt
 base_tax = 6
 base_production = 6

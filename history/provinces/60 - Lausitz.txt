@@ -1,8 +1,7 @@
 #60 - Lausitz
-owner = BOH
-controller = BOH
+owner = SOR
+controller = SOR
 add_core = SOR
-add_core = BOH
 capital = "Budyšín"
 culture = sorbian
 religion = slavic_pagan

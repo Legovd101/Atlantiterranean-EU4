@@ -1,6 +1,6 @@
 #4236 - Trencin
-owner = SLO
-controller = SLO
+owner = KRA
+controller = KRA
 culture = slovak
 religion = slavic_pagan
 capital = "Trencin"
@@ -9,7 +9,6 @@ base_tax = 2
 base_production = 3
 base_manpower = 1
 is_city = yes
-add_core = SLO
 discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
@@ -19,4 +18,5 @@ discovered_by = CRI
 discovered_by = GOL
 discovered_by = AST
 discovered_by = QAS
+add_core = KRA
 fort_15th = yes

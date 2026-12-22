@@ -1,9 +1,8 @@
 #1771 - Erz
-owner = BOH
-controller = BOH
-add_core = BOH
+owner = SOR
+controller = SOR
 capital = "Litomerice"
-culture = czech
+culture = sorbian
 religion = slavic_pagan
 trade_goods = glass
 base_tax = 4
@@ -19,3 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = SOR

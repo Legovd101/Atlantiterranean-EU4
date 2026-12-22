@@ -103,8 +103,7 @@ monarch_names = {
 leader_names = { 
 	Breitmayer Danhauser Gohl Gute Helber Henke Kircher Klein Knapp Kopp
 	Meck Roether Schupp Stütz Sülzle Veit Vietz Vogel Weber Wieland
-	Wurst Ortlieb
-	Merkel
+	Wurst Ortlieb Merkel
 	Humpis
 	Hummelberger
 	Börner

@@ -2,8 +2,8 @@
 #Coal
 owner = GLG
 controller = GLG
-culture = schlesian
-religion = slavic_pagan
+culture = sarmatian
+religion = scythian_pagan
 capital = "Liegnitz"
 trade_goods = glass
 base_tax = 4

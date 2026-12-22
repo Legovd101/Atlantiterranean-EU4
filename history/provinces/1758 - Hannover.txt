@@ -1,7 +1,7 @@
 #1758 - Hannover
 owner = HAN
 controller = HAN
-culture = lower_saxon
+culture = hannoverian
 religion = germanic_pagan
 capital = "Hannover"
 trade_goods = cloth
