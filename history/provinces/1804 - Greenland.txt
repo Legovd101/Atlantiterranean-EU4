@@ -13,9 +13,9 @@ base_tax = 5
 base_production = 8
 base_manpower = 6
 
-trade_goods = UNDEFINED
+trade_goods = unknown
 
-culture = norwegian
+culture = swedish
 religion = norse_pagan
 
 

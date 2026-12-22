@@ -15,7 +15,7 @@ base_manpower = 4
 
 trade_goods = unknown
 
-culture = norwegian
+culture = swedish
 religion = norse_pagan
 capital = "Taqamkuk"
 
