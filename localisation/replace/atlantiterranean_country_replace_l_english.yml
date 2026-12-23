@@ -119,3 +119,7 @@
  CLI_ADJ: "Agrestian"
  SER: "Srbija"
  SER_ADJ: "Serbian"
+
+# Country Renames
+ BAZYLIJA_RYMISKIE: "Bazylija Rymiskie"
+ BAZYLIJA_RYMISKIE_ADJ: "Roman"

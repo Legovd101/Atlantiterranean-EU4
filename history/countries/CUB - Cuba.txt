@@ -1,5 +1,5 @@
 government = republic
-technology_group = veridian_tech
+technology_group = hesperian_tech
 primary_culture = arawak
 religion = sol_invictus
 capital = 484

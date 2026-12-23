@@ -1,3 +1,4 @@
+# Pawitania
 limes_hesperiensis = {
 	fort_level = 1
 	fort_maintenance_modifier = -0.75
@@ -15,6 +16,7 @@ new_rome_of_the_west = {
 	global_prosperity_growth = 0.01
 }
 
+# Masighah
 decree_of_isef = {
 	reform_progress_growth = 0.5
 }
@@ -35,4 +37,50 @@ izemian_decrees = {
 	culture_conversion_cost = -0.15
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
+}
+
+# Leska
+byzantine_model_adopted = {
+	infantry_fire = 1
+	cavalry_power = 0.1
+}
+
+won_race_to_byzantium = {
+	prestige_decay = -0.5
+	land_morale_constant = 0.5
+	legitimacy = 2
+}
+
+lechian_pawn = {
+	global_unrest = -10
+	years_of_nationalism = -10
+	culture_conversion_cost = -0.25
+}
+
+crown_jewel = {
+	local_development_cost_modifier = -0.25
+	local_build_cost = -0.25
+	local_prosperity_growth = 0.5
+}
+
+venetian_connections = {
+	global_foreign_trade_power = 0.15
+	diplomatic_upkeep = 1
+	diplomatic_reputation = 1
+}
+
+roman_culture = {
+	num_accepted_cultures = 3
+	promote_culture_cost = -0.2
+}
+
+dishonest_and_dishonorable = {
+	diplomatic_reputation = -1
+	diplomatic_upkeep = -2
+	reduced_liberty_desire = -20
+}
+
+magnanimous_ruler = {
+	diplomatic_reputation = 1
+	diplomatic_upkeep = 1
 }

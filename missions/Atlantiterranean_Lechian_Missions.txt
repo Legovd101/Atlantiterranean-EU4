@@ -5,15 +5,280 @@ POL_1 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
+		OR = {
+			tag = POL
+			was_tag = POL
+		}
+	}
+
+	POL_byzantine_model = {
+		icon = byz_avenge_1071
+		position = 1
+		trigger = {
+			army_size = BYZ
+			cavalry_fraction = 0.3
+		}
+		effect = {
+			add_country_modifier = {
+				name = byzantine_model_adopted
+				duration = -1
+			}
+			give_claims = { area = hudavendigar_area }
+		}
+	}
+
+	POL_mojcja = {
+		required_missions = { POL_race_to_byzantium }
+		icon = push_on_to_bulgaria
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				area = thrace_area
+				area = bulgaria_area
+				area = silistria_area
+				area = serbia_area
+			}
+			NOT = {
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		trigger = {
+			thrace_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			bulgaria_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			silistria_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			serbia_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = { is_core = HUN }
+				remove_core = HUN
+				add_core = ROOT
+			}
+			distribute_development = {
+				amount = 10
+				type = manpower
+				limit = "
+					OR = {
+						area = thrace_area
+						area = bulgaria_area
+						area = silistria_area
+						area = serbia_area
+ 					}
+					owned_by = ROOT
+				"
+			}
+			give_claims = { area = apulia_area }
+			give_claims = { area = calabria_area }
+			give_claims = { area = naples_area }
+			give_claims = { area = sicily_area }
+			give_claims = { area = western_sicily_area }
+		}
+	}
+
+	POL_new_grecja = {
+		required_missions = { POL_old_grecja POL_mojcja }
+		icon = arb_sicily
+		position = 5
+		provinces_to_highlight = {
+			OR = {
+				area = apulia_area
+				area = calabria_area
+				area = naples_area
+				area = sicily_area
+				area = western_sicily_area
+ 			}
+			NOT = {
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		trigger = {
+			apulia_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			calabria_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			naples_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			sicily_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			western_sicily_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		effect = {
+			2982 = {
+				add_core = ROOT
+			}
+			add_accepted_culture_or_dip_power = {
+				culture = griko
+			}
+			distribute_development = {
+				amount = 10
+				type = production
+				limit = "
+					OR = {
+						area = apulia_area
+						area = calabria_area
+						area = naples_area
+						area = sicily_area
+						area = western_sicily_area
+ 					}
+					owned_by = ROOT
+				"
+			}
+		}
 	}
 }
 
 POL_2 = {
-	slot = 3
+	slot = 2
 	generic = no
 	ai = yes
 	has_country_shield = yes
 	potential = {
+		OR = {
+			tag = POL
+			was_tag = POL
+		}
+	}
+
+	POL_army_up_to_snuff = {
+		required_missions = { POL_byzantine_model }
+		icon = gory_to_the_black_army
+		position = 2
+		trigger = {
+			army_professionalism = 0.1
+		}
+		effect = {
+			create_general = {
+				tradition = 80
+			}
+			give_claims = { area = thrace_area }
+		}
+	}
+
+	POL_old_grecja = {
+		required_missions = { POL_race_to_byzantium }
+		icon = foothold_in_greece
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				area = macedonia_area
+				area = albania_area
+				area = northern_greece_area
+				area = morea_area
+ 			}
+			NOT = {
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		trigger = {
+			macedonia_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			albania_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			northern_greece_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+			morea_area = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+				}
+			}
+		}
+		effect = {
+			146 = {
+				add_core = ROOT
+			}
+			148 = {
+				add_core = ROOT
+			}
+			distribute_development = {
+				amount = 10
+				type = tax
+				limit = "
+					OR = {
+						area = macedonia_area
+						area = albania_area
+						area = northern_greece_area
+						area = morea_area
+ 					}
+					owned_by = ROOT
+				"
+			}
+		}
 	}
 }
 
@@ -23,6 +288,224 @@ POL_3 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
+		OR = {
+			tag = POL
+			was_tag = POL
+		}
+	}
+
+	POL_race_to_byzantium = {
+		required_missions = { POL_diplomatic_precedent POL_army_up_to_snuff }
+		icon = take_constantinople
+		position = 3
+		provinces_to_highlight = {
+			province_id = 151
+		}
+		trigger = {
+			151 = {
+				OR = {
+					AND = {
+						country_or_non_sovereign_subject_holds = ROOT
+						owned_by = BYZ
+					}
+					owned_by = ROOT
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = if_we_own_151_tt
+			tooltip = {
+				add_country_modifier = {
+					name = won_race_to_byzantium
+					duration = -1
+				}
+				thrace_area = {
+					add_core = ROOT
+				}
+			}
+			custom_tooltip = " "
+			custom_tooltip = if_subject_owns_151_tt
+			tooltip = {
+				BYZ = {
+					add_country_modifier = {
+						name = lechian_pawn
+						duration = -1
+					}
+				}
+			}
+			hidden_effect = {
+				if = {
+					limit = { 151 = { owned_by = ROOT } }
+					add_country_modifier = {
+						name = won_race_to_byzantium
+						duration = -1
+					}
+					thrace_area = {
+						add_core = ROOT
+					}
+				}
+				else_if = {
+					limit = { 151 = { owned_by = BYZ }}
+					BYZ = {
+						add_country_modifier = {
+							name = lechian_pawn
+							duration = -1
+						}
+					}
+				}
+			}
+			give_claims = { region = balkan_region }
+			give_claims = { region = anatolia_region }
+			custom_tooltip = " "
+			151 = {
+				add_permanent_province_modifier = {
+					name = crown_jewel
+					duration = -1
+				}
+			}
+			if = {
+				limit = { exists = NOV NOT = { NOV = { has_country_flag = NOV_lost_bet } } }
+				NOV = {
+					country_event = { # If not already fired in atlantiterranean_actions instead
+						id = AT_flavor_POL.2
+					}
+					set_country_flag = NOV_lost_bet
+				}
+			}
+		}
+	}
+
+	POL_matter_of_dependence = {
+		required_missions = { POL_race_to_byzantium }
+		icon = mission_control_venice
+		position = 4
+		trigger = {
+			VEN = {
+				OR = {
+					NOT = { any_owned_province = { region = balkan_region } }
+					has_opinion = {
+						who = ROOT
+						value = 150
+					}
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = if_completed_via_diplomacy_tt
+			tooltip = {
+				create_alliance = VEN                                  
+				add_country_modifier = {                               
+					name = venetian_connections                        
+                	duration = -1                                      
+                }                                                      
+				custom_tooltip = modifier_lasts_while_alliance_with_ven
+			}
+			custom_tooltip = if_completed_via_conquest_tt
+			tooltip = {
+				VEN = {                           
+					every_owned_province = {      
+                		add_permanent_claim = ROOT
+                	}                             
+				}                                 
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						VEN = {
+							any_owned_province = { region = balkan_region }
+							has_opinion = {
+								who = ROOT
+								value = 150
+							}
+						}
+					}
+					create_alliance = VEN
+					add_country_modifier = {
+						name = venetian_connections
+						duration = -1
+					}
+				}
+				else = {
+					VEN = {
+						every_owned_province = {
+							add_permanent_claim = ROOT
+						}
+					}
+				}
+			}
+		}
+	}
+
+	POL_prosperity_in_the_city = {
+		required_missions = { POL_matter_of_dependence }
+		icon = mission_hagia_sophia
+		position = 5
+		provinces_to_highlight = {
+			province_id = 151
+		}
+		trigger = {
+			151 = {
+				owned_by = ROOT
+				development = 30
+				has_tax_building_trigger = yes
+				has_production_building_trigger = yes
+				has_trade_building_trigger = yes
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						area = hudavendigar_area
+						area = thrace_area
+					}
+					owned_by = ROOT
+				}
+				change_culture = polish
+			}
+		}
+	}
+
+	POL_nowy_rymi = {
+		icon = a_real_roman_empire
+		position = 6
+		required_missions = { POL_prosperity_in_the_city POL_capital_of_syria POL_new_grecja }
+		provinces_to_highlight = {
+			province_id = 118
+		}
+		trigger = {
+			118 = { is_core = ROOT}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					area = lazio_area
+					owned_by = ROOT
+				}
+				change_culture = polish
+			}
+			change_tag = ROM
+			ROM = { override_country_name = BAZYLIJA_RYMISKIE }
+			add_country_modifier = {
+				name = roman_culture
+				duration = -1
+			}
+			custom_tooltip = will_gain_cores_on_roman_empire_tt
+			hidden_effect = {
+				every_province = {
+					limit = { is_in_roman_empire = yes }
+					add_core = ROOT
+				}
+			}
+			if = {
+				limit = { alliance_with = VEN }
+				VEN = {
+					country_event = {
+						id = AT_flavor_POL.3
+					}
+				}
+			}
+		}
 	}
 }
 
@@ -32,6 +515,62 @@ POL_4 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
+		OR = {
+			tag = POL
+			was_tag = POL
+		}
+	}
+
+	POL_diplomatic_precedent = {
+		required_missions = { POL_foederati_legacy }
+		icon = personal_diplomacy
+		position = 2
+		trigger = {
+			BYZ = { has_been_insulted_by_root = yes }
+		}
+		effect = {
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = BYZ
+				months = 300
+			}
+		}
+	}
+
+	POL_oldest_kingdom = {
+		required_missions = { POL_race_to_byzantium }
+		icon = anatolian_frontier
+		position = 4
+		provinces_to_highlight = {
+			region = anatolia_region
+			NOT = {
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+					AND = {
+						owned_by = NOV
+						ROOT = { alliance_with = NOV }
+					}
+				}
+			}
+		}
+		trigger = {
+			anatolia_region = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					country_or_non_sovereign_subject_holds = VEN
+					AND = {
+						owned_by = NOV
+						ROOT = { alliance_with = NOV }
+					}
+				}
+			}
+		}
+		effect = {
+			give_claims = { region = mashriq_region }
+			give_claims = { region = caucasia_region }
+		}
 	}
 }
 
@@ -41,5 +580,60 @@ POL_5 = {
 	ai = yes
 	has_country_shield = yes
 	potential = {
+		OR = {
+			tag = POL
+			was_tag = POL
+		}
+	}
+
+	POL_foederati_legacy = {
+		icon = mission_cossack_cavalry
+		position = 1
+		trigger = {
+			num_of_generals = 2
+		}
+		effect = {
+			add_army_tradition = 5
+		}
+	}
+
+	POL_iberia_not_that_one = {
+		required_missions = { POL_race_to_byzantium }
+		icon = mission_the_caucasus_rus
+		position = 4
+		provinces_to_highlight = {
+			region = caucasia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_subjects_with = {
+				value = 10 #out of 28
+				region = caucasia_region
+			}
+		}
+		effect = {
+			add_prestige = 10
+			give_claims = { region = crimea_region }
+		}
+	}
+
+	POL_capital_of_syria = {
+		required_missions = { POL_iberia_not_that_one POL_oldest_kingdom }
+		icon = mission_fall_of_constantinople
+		position = 5
+		provinces_to_highlight = {
+			region = mashriq_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_subjects_with = {
+				value = 15 # our of 31
+				region = mashriq_region
+			}
+		}
+		effect = {
+			add_prestige = 15
+			give_claims = { region = egypt_region }
+		}
 	}
 }

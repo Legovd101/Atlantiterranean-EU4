@@ -1,0 +1,251 @@
+namespace = AT_flavor_POL
+
+country_event = { # The Race to Byzantium 
+	id = AT_flavor_POL.1
+	title = AT_flavor_POL.1.title
+	desc = AT_flavor_POL.1.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		OR = {
+			tag = POL
+			tag = NOV
+		}
+	}
+
+	goto = capital
+		
+	option = {
+		name = AT_flavor_POL.1.a
+		custom_tooltip = race_to_byzantium_tt
+		
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+country_event = { # [151.Owner.GetName] Captures Byzantium! 
+	id = AT_flavor_POL.2
+	title = AT_flavor_POL.2.title
+	desc = AT_flavor_POL.2.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 151
+		
+	option = { # You won the bet, fair and square. I formally concede, and my crown is now yours.
+		name = AT_flavor_POL.2.a
+		
+		ai_chance = {
+			factor = 1
+		}
+
+		if = {
+			limit = { tag = POL }
+			if = {
+				limit = { ai = no}
+				switch_tag = NOV
+			}
+			NOV = {
+				country_event = {
+					id = AT_flavor_POL.5
+				}
+			}
+		}
+		if = {
+			limit = { tag = NOV }
+			if = {
+				limit = { ai = no}
+				switch_tag = POL
+			}
+			POL = {
+				country_event = {
+					id = AT_flavor_POL.5
+				}
+			}
+		}
+	}
+		
+	option = { # T-this was never a serious bet!
+		name = AT_flavor_POL.2.b
+		
+		ai_chance = {
+			factor = 0.1
+		}
+
+		custom_tooltip = no_deals_for_dealbreakers
+		add_country_modifier = {
+			name = dishonest_and_dishonorable
+			duration = 9125
+		}
+		if = {
+			limit = { tag = POL }
+			complete_mission = POL_race_to_byzantium
+			NOV = {
+				add_casus_belli = {
+					type = cb_annex
+					target = ROOT
+					months = 600
+				}
+				remove_historical_friend = NOV
+				add_historical_rival = NOV
+			}
+		}
+		if = {
+			limit = { tag = NOV }
+			complete_mission = NOV_race_to_byzantium
+			POL = {
+				add_casus_belli = {
+					type = cb_annex
+					target = ROOT
+					months = 600
+				}
+				remove_historical_friend = POL
+				add_historical_rival = POL
+			}
+		}
+	}
+}
+
+country_event = { # A Seat at the Roman Table? 
+	id = AT_flavor_POL.3
+	title = AT_flavor_POL.3.title
+	desc = AT_flavor_POL.3.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 118
+		
+	option = { # Why not? Better as equals than as subjects.
+		name = AT_flavor_POL.3.a
+		
+		ai_chance = {
+			factor = 1
+		}
+
+		FROM = { create_march = ROOT }
+		change_tag = ITA
+		italy_region = {
+			limit = {
+				NOT = { owned_by = FROM }
+			}
+			remove_core = FROM
+			add_core = ITA
+		}
+		ITA = { override_country_name = WAL }
+	}
+		
+	option = { # Are they mad!? No!
+		name = AT_flavor_POL.3.b
+		
+		ai_chance = {
+			factor = 0.1
+		}
+
+		FROM = {
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = ROOT
+				months = 300
+			}
+		}
+	}
+}
+
+country_event = { # The Race to Byzantium Won by... [151.Owner.GetName]?
+	id = AT_flavor_POL.4
+	title = AT_flavor_POL.4.title
+	desc = AT_flavor_POL.4.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		NOT = {
+			OR = {
+				has_country_flag = POL_lost_bet
+				has_country_flag = NOV_lost_bet
+			}
+		}
+	}
+	
+	goto = 151
+		
+	option = { # What!? How did [151.Owner.GetName] get there first!?
+		name = AT_flavor_POL.4.a
+		
+		ai_chance = {
+			factor = 1
+		}
+
+		add_prestige = -25
+	}
+}
+
+country_event = { # [151.Owner.GetName] Wins the Race to Byzantium!
+	id = AT_flavor_POL.5
+	title = AT_flavor_POL.5.title
+	desc = AT_flavor_POL.5.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		NOT = {
+			OR = {
+				has_country_flag = POL_lost_bet
+				has_country_flag = NOV_lost_bet
+			}
+		}
+	}
+	
+	goto = 151
+		
+	option = { # One king, two crowns.
+		name = AT_flavor_POL.5.a
+		
+		ai_chance = {
+			factor = 1
+		}
+
+		if = {
+			limit = { tag = POL }
+			inherit = NOV
+		}
+		if = {
+			limit = { tag = NOV }
+			inherit = POL
+		}
+	}
+		
+	option = { # You may keep your throne, let us just remain close allies.
+		name = AT_flavor_POL.5.5
+		
+		ai_chance = {
+			factor = 1
+		}
+
+		if = {
+			limit = { tag = POL }
+			create_alliance = NOV
+		}
+		if = {
+			limit = { tag = NOV }
+			create_alliance = POL
+		}
+		add_ruler_modifier = {
+			name = magnanimous_ruler
+			duration = -1
+		}
+	}
+}

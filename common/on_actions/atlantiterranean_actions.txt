@@ -1,0 +1,53 @@
+on_startup = {
+	events = {
+		AT_flavor_POL.1
+	}
+}
+
+on_alliance_broken = {
+	if = {
+		limit = {
+			FROM = { tag = VEN }
+			ROOT = { tag = POL }
+		}
+		remove_country_modifier = venetian_connections
+	}
+}
+
+on_province_owner_change = {
+	if = {
+		limit = { province_id = 151}
+		if = {
+			limit = { owned_by = POL }
+			NOV = {
+				country_event = {
+					id = AT_flavor_POL.2
+				}
+				set_country_flag = NOV_lost_bet
+			}
+		}
+		else_if = {
+			limit = { owned_by = NOV }
+			POL = {
+				country_event = {
+					id = AT_flavor_POL.2
+				}
+				set_country_flag = POL_lost_bet
+			}
+		}
+		else = {
+			POL = {
+				country_event = {
+					id = AT_flavor_POL.4
+				}
+				set_country_flag = POL_lost_bet
+			}
+			NOV = {
+				country_event = {
+					id = AT_flavor_POL.4
+				}
+				set_country_flag = NOV_lost_bet
+			}
+		}
+	}
+}
