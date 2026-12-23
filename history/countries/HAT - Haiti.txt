@@ -1,6 +1,6 @@
 government = monarchy
 add_government_reform = autocracy_reform
-technology_group = western
+technology_group = veridian_tech
 religion = sol_invictus
 primary_culture = arawak
 capital = 488# Port-Au-Prince

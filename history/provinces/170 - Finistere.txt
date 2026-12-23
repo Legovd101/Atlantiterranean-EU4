@@ -17,4 +17,5 @@ extra_cost = 8
 center_of_trade = 1
 add_core = CAN
 discovered_by = north_american
+discovered_by = hesperian_tech
 fort_15th = yes

@@ -13,3 +13,4 @@ controller = ICE
 culture = inuit
 add_core = ICE
 religion = totemism
+discovered_by = hesperian_tech

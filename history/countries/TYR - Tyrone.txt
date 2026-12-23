@@ -1,11 +1,10 @@
 government = monarchy
 add_government_reform = tanistry_reform
 government_rank = 1
-technology_group = western
+technology_group = hesperian_tech
 primary_culture = irish
 religion = gaelic_pagan
-capital = 372# Carrickfergus
-# Kings of Tír Eógain
+capital = 372# Kings of Tír Eógain
 1397.1.1 = { 
 	monarch = { 
 		name = "Niall"

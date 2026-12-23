@@ -20,3 +20,4 @@ owner = AZT
 controller = AZT
 add_core = AZT
 add_core = TEX
+discovered_by = hesperian_tech

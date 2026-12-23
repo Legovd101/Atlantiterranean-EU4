@@ -183,25 +183,22 @@ groups = {
 		}
 	}
 	north_american = {
-		start_level = 3
-		start_cost_modifier = 2.5
-		is_primitive = yes
+		start_level = 2
+		start_cost_modifier = 0.5
 	}
 	mesoamerican = {
 		start_level = 3
-		start_cost_modifier = 1.5
-		is_primitive = yes
+		start_cost_modifier = 0.35
 	}
 	south_american = {
 		start_level = 1
-		start_cost_modifier = 2.5
+		start_cost_modifier = 1.0
 		is_primitive = yes
 	}
 	andean = {
-		start_level = 1
-		start_cost_modifier = 1.5
+		start_level = 3
+		start_cost_modifier = 0.5
 		nation_designer_unit_type = south_american
-		is_primitive = yes
 	}	
 	aboriginal_tech = {
 		start_level = 1
@@ -248,6 +245,18 @@ groups = {
 			value = 75
 		}
 	}
+	blank_group = {
+		start_level = 3
+		start_cost_modifier = 0.25
+	}
+	hesperian_tech = {
+		start_level = 3
+		start_cost_modifier = 0.25
+	}
+	# veridian_tech = {
+	# 	start_level = 3
+	# 	start_cost_modifier = 0.25
+	# }
 }
 
 tables = {

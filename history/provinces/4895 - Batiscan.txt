@@ -14,3 +14,4 @@ is_city = no
 add_core = QUE
 owner = QUE
 controller = QUE
+discovered_by = hesperian_tech

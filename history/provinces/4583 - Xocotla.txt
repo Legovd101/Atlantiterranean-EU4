@@ -12,3 +12,4 @@ is_city = yes
 discovered_by = mesoamerican
 add_province_triggered_modifier = MAY_obsidian_source
 add_core = AZT
+discovered_by = hesperian_tech

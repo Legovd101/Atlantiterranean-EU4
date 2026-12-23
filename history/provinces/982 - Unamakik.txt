@@ -18,3 +18,4 @@ owner = NAV
 controller = NAV
 add_core = NAV
 discovered_by = western
+discovered_by = hesperian_tech

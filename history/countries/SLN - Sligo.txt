@@ -1,11 +1,10 @@
 government = monarchy
 add_government_reform = tanistry_reform
 government_rank = 1
-technology_group = western
+technology_group = hesperian_tech
 primary_culture = irish
 religion = gaelic_pagan
-capital = 4119# Sligo
-# Estimated birth and death dates.
+capital = 4119# Estimated birth and death dates.
 1444.1.1 = { 
 	monarch = { 
 		name = "Toirdhealbhach"

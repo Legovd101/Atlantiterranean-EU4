@@ -1,3 +1,4 @@
 discovered_by = CAB
 discovered_by = ARW
 discovered_by = western
+discovered_by = hesperian_tech

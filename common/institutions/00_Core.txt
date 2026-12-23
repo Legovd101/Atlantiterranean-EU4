@@ -42,6 +42,7 @@ feudalism = {
 						technology_group = muslim
 						technology_group = indian
 						technology_group = chinese
+						technology_group = hesperian_tech
 						#technology_group = high_american #Is listed below as High Americans get it regardless of if Nation Designer is used.
 					}
 				}
@@ -627,11 +628,11 @@ new_world_i = {
 	can_start = {
 		is_year = 1500
 		is_institution_enabled = renaissance
-		OR = {
-			continent = europe
-			continent = asia
-			continent = africa
-		}
+		# OR = {
+		# 	continent = europe
+		# 	continent = asia
+		# 	continent = africa
+		# }
 		has_port = yes
 		is_island = no
 		is_state = yes
@@ -642,7 +643,7 @@ new_world_i = {
 		}
 		is_in_capital_area = yes
 		owner = { 
-			has_any_exploration_idea = yes
+			# has_any_exploration_idea = yes
 			#at least one province colonised or colonising, or have a subject colony
 			OR = {
 				any_owned_province = {
@@ -851,10 +852,11 @@ printing_press = {
 			AND = {
 				is_year = 1560
 				OR = {
-					religion = protestant
-					religion = reformed
+					religion = sol_invictus
+					religion_group = christian
+					religion_group = gnostic
 					region = italy_region
-					region = france_region
+					region = iberia_region
 				}
 			}
 			AND = {

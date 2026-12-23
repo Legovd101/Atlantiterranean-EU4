@@ -21,3 +21,4 @@ extra_cost = 8
 center_of_trade = 1
 discovered_by = north_american
 add_core = ASU
+discovered_by = hesperian_tech

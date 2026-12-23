@@ -8,3 +8,4 @@ add_core = ICE
 owner = ICE
 religion = norse_pagan
 controller = ICE
+discovered_by = hesperian_tech

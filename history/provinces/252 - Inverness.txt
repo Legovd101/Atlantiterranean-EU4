@@ -1,0 +1,2 @@
+discovered_by = hesperian_tech
+is_city = no

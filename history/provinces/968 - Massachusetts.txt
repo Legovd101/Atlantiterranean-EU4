@@ -17,3 +17,4 @@ owner = PEQ
 controller = PEQ
 add_core = PEQ
 discovered_by = western
+discovered_by = hesperian_tech

@@ -3,7 +3,7 @@ government = monarchy
 government_rank = 1
 primary_culture = yuchi
 religion = totemism
-technology_group = north_american
+technology_group = hesperian_tech
 capital = 2552
 1444.11.11 = { 
 	monarch = { 
@@ -14,3 +14,4 @@ capital = 2552
 		regent = yes
 	}
 }
+add_government_reform = 

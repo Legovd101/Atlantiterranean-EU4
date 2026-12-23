@@ -14,3 +14,4 @@ is_city = no
 owner = TEX
 controller = TEX
 add_core = TEX
+discovered_by = hesperian_tech

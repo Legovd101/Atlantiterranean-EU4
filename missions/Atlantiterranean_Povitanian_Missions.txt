@@ -30,6 +30,8 @@ POW_1 = {
 			936 = { change_culture = cherokee }
 			933 = { change_culture = cherokee }
 			2541 = { change_culture = cherokee }
+			remove_government_reform = povitanian_beauraucracy_reform
+			add_government_reform = povitanian_beauraucracy_reform
 		}
 	}
 }
@@ -59,16 +61,83 @@ POW_2 = {
 				province_id = 2552
 				province_id = 2553
 			}
-			has_influencing_fort = no
+			NOT = {
+				OR = {
+					has_influencing_fort = yes	
+					any_neighbor_province = {
+						has_influencing_fort = yes
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+			}
 		}
 		trigger = {
-			2527 = { has_influencing_fort = yes }
-			935 = { has_influencing_fort = yes }
-			2548 = { has_influencing_fort = yes }
-			949 = { has_influencing_fort = yes }
-			2011 = { has_influencing_fort = yes }
-			2552 = { has_influencing_fort = yes }
-			2553 = { has_influencing_fort = yes }
+			custom_trigger_tooltip = {
+				tooltip = limes_hesperiensis_forts_tt
+				2527 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				935 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2548 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				949 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2011 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2552 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2553 = {
+					OR = {
+						has_influencing_fort = yes	
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+			}
 		}
 		effect = {
 			every_province = {

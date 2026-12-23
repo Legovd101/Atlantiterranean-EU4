@@ -1,0 +1,5 @@
+﻿l_english:
+ povitanian_beauraucracy_reform: "Povitanian Bureaucracy"
+ povitanian_beauraucracy_reform_desc: "Povitania is the most powerful of the remaining Roman successor states, but even that isn't saying much. Externally, other more powerful states such as those led by the Nunii in Ziapana, or the Panavii to the North. Internally, civil wars plague nearly every succession as every upstart governor and general wants to be the Roman Emperor, with the nobility in the highlands regions being largely independent from the central authority in Povitanium. Under the right Emperor, however, the realm could become more centralised and controlled."
+ povitanian_plutocracy_reform: "Povitanian Plutocracy"
+ povitanian_plutocracy_reform_desc: "Under the guidance of the [Root.Monarch.Dynasty.GetName] Dynasty, Povitania has moved past her previous shackles of overcomplicated governance and civil wars, and is now experiencing a golden age of wealth and prosperity. Their solution to the constant civil wars was to establish an elective succession in which the various governors would elect the next Emperor from among many possible candidates."

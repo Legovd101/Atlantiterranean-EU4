@@ -14,3 +14,4 @@ is_city = no
 add_core = MSC
 owner = MSC
 controller = MSC
+discovered_by = hesperian_tech

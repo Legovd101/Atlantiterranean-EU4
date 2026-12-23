@@ -1,6 +1,7 @@
 government = republic
 religion = sol_invictus
 primary_culture = brasenican
-technology_group = western
+technology_group = hesperian_tech
 capital = 994
 government_rank = 1
+add_government_reform = 

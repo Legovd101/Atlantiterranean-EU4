@@ -52,8 +52,7 @@ leader_names = {
 	Keme
 	Bakar
 	Fak
-	"Kuran Kan" Daagulen
-	Sare
+	"Kuran Kan" Daagulen Sare
 	Samba
 	Dyakher
 }

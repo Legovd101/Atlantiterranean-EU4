@@ -14,3 +14,4 @@ is_city = no
 owner = SAT
 controller = SAT
 add_core = SAT
+discovered_by = hesperian_tech

@@ -15,3 +15,4 @@ add_core = ERI
 owner = ERI
 controller = ERI
 hre = yes
+discovered_by = hesperian_tech

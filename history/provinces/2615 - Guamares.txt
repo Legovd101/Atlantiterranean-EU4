@@ -11,3 +11,4 @@ base_production = 2
 base_manpower = 1
 discovered_by = mesoamerican
 add_core = AZT
+discovered_by = hesperian_tech

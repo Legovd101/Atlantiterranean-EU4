@@ -15,3 +15,4 @@ owner = POW
 controller = POW
 add_core = POW
 discovered_by = western
+discovered_by = hesperian_tech

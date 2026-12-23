@@ -1,5 +1,5 @@
 government = republic
-technology_group = western
+technology_group = hesperian_tech
 primary_culture = shoshone
 religion = sol_invictus
 capital = 943
@@ -13,3 +13,4 @@ capital = 943
 	}
 }
 government_rank = 1
+add_government_reform = 

@@ -14,3 +14,4 @@ owner = JOL
 controller = JOL
 add_core = JOL
 discovered_by = western
+discovered_by = hesperian_tech

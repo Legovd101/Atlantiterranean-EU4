@@ -16,4 +16,5 @@ discovered_by = ottoman
 extra_cost = 24
 center_of_trade = 3
 add_core = GEN
+discovered_by = hesperian_tech
 fort_15th = yes

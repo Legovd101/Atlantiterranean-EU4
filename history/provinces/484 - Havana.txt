@@ -17,3 +17,4 @@ is_city = no
 owner = CUB
 controller = CUB
 add_core = CUB
+discovered_by = hesperian_tech

@@ -15,3 +15,4 @@ owner = NRM
 controller = NRM
 add_core = NRM
 discovered_by = western
+discovered_by = hesperian_tech

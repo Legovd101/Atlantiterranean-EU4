@@ -2,12 +2,10 @@ government = tribal
 add_government_reform = tribal_despotism
 primary_culture = putun
 religion = mesoamerican_religion
-technology_group = mesoamerican
-capital = 842	# Petén
-
-
-1399.1.1 = {
-	monarch = {
+technology_group = veridian_tech
+capital = 842# Petén
+1399.1.1 = { 
+	monarch = { 
 		name = "Ah"
 		dynasty = "Xiu"
 		adm = 3
@@ -15,9 +13,8 @@ capital = 842	# Petén
 		mil = 2
 	}
 }
-
-1420.1.1 = {
-	heir = {
+1420.1.1 = { 
+	heir = { 
 		name = "Tutul"
 		monarch_name = "Tutul"
 		dynasty = "Xiu"
@@ -29,9 +26,8 @@ capital = 842	# Petén
 		mil = 1
 	}
 }
-
-1464.1.1 = {
-	monarch = {
+1464.1.1 = { 
+	monarch = { 
 		name = "Tutul"
 		dynasty = "Xiu"
 		adm = 2
@@ -39,9 +35,8 @@ capital = 842	# Petén
 		mil = 1
 	}
 }
-
-1464.1.1 = {
-	heir = {
+1464.1.1 = { 
+	heir = { 
 		name = "Napot"
 		monarch_name = "Napot"
 		dynasty = "Xiu"
@@ -53,9 +48,8 @@ capital = 842	# Petén
 		mil = 2
 	}
 }
-
-1492.1.1 = {
-	monarch = {
+1492.1.1 = { 
+	monarch = { 
 		name = "Napot"
 		dynasty = "Xiu"
 		adm = 2
@@ -63,3 +57,4 @@ capital = 842	# Petén
 		mil = 2
 	}
 }
+government_rank = 1

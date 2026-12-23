@@ -15,3 +15,4 @@ owner = CAN
 controller = CAN
 add_core = CAN
 discovered_by = western
+discovered_by = hesperian_tech

@@ -16,3 +16,4 @@ discovered_by = eastern
 #fort_15th = yes
 add_core = GAL
 discovered_by = north_american
+discovered_by = hesperian_tech

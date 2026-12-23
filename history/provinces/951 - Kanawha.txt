@@ -18,3 +18,4 @@ add_core = HWK
 owner = HWK
 controller = HWK
 hre = yes
+discovered_by = hesperian_tech
