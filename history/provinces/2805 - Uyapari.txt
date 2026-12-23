@@ -14,3 +14,4 @@ native_size = 15
 native_ferocity = 2
 native_hostileness = 6
 add_core = JOL
+discovered_by = hesperian_tech

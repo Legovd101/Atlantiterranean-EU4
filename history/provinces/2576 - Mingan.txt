@@ -14,3 +14,4 @@ is_city = no
 owner = CAN
 controller = CAN
 add_core = CAN
+discovered_by = hesperian_tech

@@ -17,3 +17,4 @@ is_city = no
 owner = VNZ
 controller = VNZ
 add_core = VNZ
+discovered_by = hesperian_tech

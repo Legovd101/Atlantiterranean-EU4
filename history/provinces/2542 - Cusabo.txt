@@ -15,3 +15,4 @@ owner = FLO
 controller = FLO
 add_core = FLO
 discovered_by = western
+discovered_by = hesperian_tech

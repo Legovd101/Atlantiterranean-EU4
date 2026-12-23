@@ -1,6 +1,7 @@
 government = republic
-technology_group = western
+technology_group = veridian_tech
 primary_culture = arawak
 religion = sol_invictus
 capital = 484
 government_rank = 1
+add_government_reform = 

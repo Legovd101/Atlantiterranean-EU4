@@ -14,3 +14,4 @@ is_city = no
 add_core = ISL
 owner = ISL
 controller = ISL
+discovered_by = hesperian_tech

@@ -1,7 +1,8 @@
 government = republic
-technology_group = western
+technology_group = hesperian_tech
 primary_culture = avian
 religion = sol_invictus
 capital = 922# Mobile
 1720.1.1 = { capital = 921 } # Biloxi
 government_rank = 1
+add_government_reform = 

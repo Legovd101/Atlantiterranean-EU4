@@ -6,7 +6,7 @@ add_government_reform = native_oral_tradition_reform
 add_government_reform = native_settle_down_reform
 primary_culture = creek
 religion = totemism
-technology_group = north_american
+technology_group = hesperian_tech
 capital = 935
 1444.11.11 = { 
 	monarch = { 
@@ -17,3 +17,4 @@ capital = 935
 		regent = yes
 	}
 }
+add_government_reform = native_settle_down_reform

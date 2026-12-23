@@ -16,3 +16,4 @@ is_city = no
 owner = COL
 controller = COL
 add_core = COL
+discovered_by = hesperian_tech

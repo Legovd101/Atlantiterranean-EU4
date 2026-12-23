@@ -1,0 +1,49 @@
+povitanian_beauraucracy_reform = {
+	icon = "king"
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		# OR = {
+			has_reform = povitanian_beauraucracy_reform
+			# have_had_reform = povitanian_beauraucracy_reform
+		# }
+	}
+	modifiers = {
+		max_absolutism = -25
+		prestige = 0.5
+	}
+	conditional = {
+		allow = { has_dlc = "King of Kings" }
+		custom_attributes = {
+			civil_war_on_every_new_ruler = yes
+			enables_pronoias = yes 
+		}
+	}
+}
+
+povitanian_plutocracy_reform = {
+	icon = "king"
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = povitanian_plutocracy_reform
+			have_had_reform = povitanian_plutocracy_reform
+		}
+	}
+	modifiers = {
+		max_absolutism = -10
+		prestige = 1
+		legitimacy = 0.5
+		reduced_liberty_desire = 25
+	}
+	is_elective = yes
+	conditional = {
+		allow = { has_dlc = "King of Kings" }
+		custom_attributes = {
+			enables_pronoias = yes 
+		}
+	}
+}

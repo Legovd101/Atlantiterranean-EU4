@@ -15,3 +15,4 @@ add_core = AGG
 owner = AGG
 controller = AGG
 hre = yes
+discovered_by = hesperian_tech

@@ -15,3 +15,4 @@ add_core = MSG
 owner = MSG
 controller = MSG
 hre = yes
+discovered_by = hesperian_tech

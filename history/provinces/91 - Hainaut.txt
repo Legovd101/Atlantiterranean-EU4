@@ -18,3 +18,4 @@ latent_trade_goods = {
 	coal 
 }
 add_core = FKN
+discovered_by = hesperian_tech

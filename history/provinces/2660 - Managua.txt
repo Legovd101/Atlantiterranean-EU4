@@ -14,3 +14,4 @@ is_city = no
 owner = MIS
 controller = MIS
 add_core = MIS
+discovered_by = hesperian_tech

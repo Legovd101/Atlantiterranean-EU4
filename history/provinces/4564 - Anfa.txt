@@ -16,3 +16,4 @@ discovered_by = ottoman
 add_core = MOR
 discovered_by = north_american
 add_core = SLE
+discovered_by = hesperian_tech

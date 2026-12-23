@@ -17,3 +17,4 @@ is_city = no
 add_core = CAD
 owner = CAD
 controller = CAD
+discovered_by = hesperian_tech

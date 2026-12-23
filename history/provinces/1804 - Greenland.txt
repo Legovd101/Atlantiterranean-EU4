@@ -8,3 +8,4 @@ add_core = NOR
 owner = NOR
 controller = NOR
 religion = norse_pagan
+discovered_by = hesperian_tech

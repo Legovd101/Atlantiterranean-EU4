@@ -15,3 +15,4 @@ is_city = no
 owner = AZT
 controller = AZT
 add_core = AZT
+discovered_by = hesperian_tech

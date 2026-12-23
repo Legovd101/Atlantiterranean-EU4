@@ -14,3 +14,4 @@ is_city = no
 add_core = ICE
 owner = ICE
 controller = ICE
+discovered_by = hesperian_tech

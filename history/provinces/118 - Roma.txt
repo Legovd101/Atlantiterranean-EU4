@@ -19,4 +19,5 @@ add_province_triggered_modifier = non_catholic_rome
 extra_cost = 8
 center_of_trade = 1
 add_core = CLI
+discovered_by = hesperian_tech
 fort_15th = yes

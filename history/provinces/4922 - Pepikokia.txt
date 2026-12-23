@@ -15,3 +15,4 @@ add_core = POT
 owner = POT
 controller = POT
 hre = yes
+discovered_by = hesperian_tech

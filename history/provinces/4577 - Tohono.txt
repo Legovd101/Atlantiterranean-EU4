@@ -14,3 +14,4 @@ is_city = no
 add_core = PIM
 owner = PIM
 controller = PIM
+discovered_by = hesperian_tech

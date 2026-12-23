@@ -1,3 +1,4 @@
+namespace = AT_flavor_MOR
 
 country_event = {
 	id = AT_flavor_MOR.1
@@ -5,7 +6,10 @@ country_event = {
 	desc = AT_flavor_MOR.1.desc
 	picture = FARMING_eventPicture
 	
-	is_triggered_only = yes	
+	is_triggered_only = yes
+	trigger = {
+		tag = MOR
+	}
 	
 	option = {
 		name = AT_flavor_MOR.1.a
