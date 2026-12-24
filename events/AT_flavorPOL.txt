@@ -229,7 +229,7 @@ country_event = { # [151.Owner.GetName] Wins the Race to Byzantium!
 	}
 		
 	option = { # You may keep your throne, let us just remain close allies.
-		name = AT_flavor_POL.5.5
+		name = AT_flavor_POL.5.b
 		
 		ai_chance = {
 			factor = 1

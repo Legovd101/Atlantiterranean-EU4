@@ -63,3 +63,28 @@ is_in_roman_empire = {
 		area = jolof_area
 	}
 }
+
+NOV_eligible_province_for_culture_conversion = {
+	OR = {
+		region = anatolia_region
+		AND = {
+			owner = {
+				mission_completed = NOV_notable_achievements
+			}
+			region = caucasia_region
+		}
+		AND = {
+			owner = {
+				mission_completed = NOV_important_deeds
+			}
+			region = mashriq_region
+		}
+		AND = {
+			owner = {
+				mission_completed = NOV_fame_and_infamy
+			}
+			region = persia_region
+		}
+	}
+}
+

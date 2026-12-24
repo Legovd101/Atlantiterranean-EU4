@@ -89,7 +89,7 @@
  RMN_ADJ: "Romanian"
  ENG: "Ëngelland"
  ENG_ADJ: "Anglian"
- BYZ: "Buzántion"
+ BYZ: "Byzántion"
  BYZ_ADJ: "Byzantine"
  AFG: "Xarabat"
  AFG_ADJ: "Arachosian"
@@ -108,7 +108,7 @@
  POL: "Leska"
  POL_ADJ: "Lechian"
  NOV: "Jugogorod"
- NOV_ADJ: "Iugoridan"
+ NOV_ADJ: "Iugoridian"
  ARM: "Hayastan"
  ARM_ADJ: "Armenian"
  COL: "Wañési"
@@ -123,3 +123,5 @@
 # Country Renames
  BAZYLIJA_RYMISKIE: "Bazylija Rymiskie"
  BAZYLIJA_RYMISKIE_ADJ: "Roman"
+ JUGOSLAVIJA: "Jugoslávija"
+ JUGOSLAVIJA_ADJ: "Iugosclavenian"

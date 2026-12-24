@@ -84,3 +84,44 @@ magnanimous_ruler = {
 	diplomatic_reputation = 1
 	diplomatic_upkeep = 1
 }
+
+# Jugogorod
+swelled_peasant_population = {
+	global_manpower_modifier = 0.25
+	production_efficiency = 0.15
+}
+
+royal_archives = {
+	local_tax_modifier = 0.5
+	local_production_efficiency = 0.25
+	local_development_cost_modifier = -0.05
+	monthly_persian_influence = 0.05
+}
+
+collecting_great_works = {
+	prestige = 0.5
+	technology_cost = -0.15
+}
+
+iugoridian_pawn = {
+	core_decay_on_your_own = -0.5
+	years_of_nationalism = -10
+	culture_conversion_cost = -0.25
+}
+
+stolen_valour = {
+	local_development_cost_modifier = 0.1
+	culture_conversion_time = -0.25
+	culture_conversion_cost = -0.25
+}
+
+searching_byzantine_archives = {
+	country_admin_power = -1
+	country_diplomatic_power = -1
+	country_military_power = -1
+}
+
+developed_countryside = {
+	global_prosperity_growth = 0.1
+	development_cost = -0.15
+}

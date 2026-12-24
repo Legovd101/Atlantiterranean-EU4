@@ -103,3 +103,40 @@ NAV_iberian_war_victory_effect = {
 		}
 	}
 }
+
+NOV_convert_to_slavic_culture = { #It's here in case I want to add more cultures later.
+	if = {
+		limit = {
+			OR = {
+				area = karaman_area
+				area = cukurova_area
+				area = aydin_area
+				area = germiyan_area
+				area = aegean_archipelago_area
+			}
+		}
+		change_culture = polish
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = anatolia_region
+				area = thrace_area
+			}
+		}
+		change_culture = novgorodian
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = caucasia_region
+				region = mashriq_region
+				region = crimea_region
+				region = persia_region
+				region = khorasan_region
+			}
+		}
+		change_culture = apoikian
+	}
+}
+
