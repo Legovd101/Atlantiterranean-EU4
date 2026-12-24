@@ -1,5 +1,5 @@
 # Elevate Eyalet to Vassal status
-reign_in_eyalet = {
+reign_in_foederatus = {
 	category = influence
 
 	alert_index = 5
