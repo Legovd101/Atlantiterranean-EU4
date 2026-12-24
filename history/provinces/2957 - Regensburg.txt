@@ -1,7 +1,7 @@
 # - Regensburg
-owner = BOH
-controller = BOH
-culture = czech
+owner = SAX
+controller = SAX
+culture = saxon
 religion = germanic_pagan
 base_tax = 5
 base_production = 5

@@ -1,9 +1,10 @@
 owner = SAX
 controller = SAX
+add_core = SAX
+culture = uzbehk
+religion = germanic_pagan
 capital = "Wasserburg"
 is_city = yes
-culture = saxon
-religion = germanic_pagan
 base_tax = 2
 base_production = 2
 base_manpower = 2
