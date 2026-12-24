@@ -131,6 +131,7 @@ monarchy = {
 				gothic_monarchy_reform
 				#Atlantiterranean
 				povitanian_beauraucracy_reform
+				foederatus_government
 			}
 		}
 		hereditary_vs_nobility = {

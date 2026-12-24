@@ -88,3 +88,12 @@ NOV_eligible_province_for_culture_conversion = {
 	}
 }
 
+is_foederatus_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = is_eyalet_trigger_tt
+		OR = {
+			is_subject_of_type = foederatus
+			is_subject_of_type = provincia
+		}
+	}
+}

@@ -1,0 +1,16 @@
+﻿l_english:
+
+ foederatus: "Foederatus"
+ foederatus_long_desc: "An Foederatus (from the Armenian word for 'world') is one of the formerly numerous provinces of the ancient Armenian Kingdom."
+ foederatus_is_our: "$NAME|Y$ is an Foederatus under Hayastan"
+ foederatus_title: "Foederatus"
+ foederatus_title_plural: "Foederati"
+ is_foederatus: "Is Foederatus"
+
+
+ provincia: "Provincia"
+ provincia_long_desc: "A Provincia behaves like any other Foederatus, but is much closer tied to its overlord and is barely any different from directly controlled territory. Unlike normal Foederati, a Provincia cannot be called into any wars and can be annexed.."
+ provincia_is_our: "$NAME|Y$ is a Provincia under Hayastan"
+ provincia_title: "Provincia"
+ provincia_title_plural: "Provincia"
+ is_provincia: "Is Provincia"
