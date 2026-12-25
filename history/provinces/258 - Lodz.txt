@@ -1,9 +1,9 @@
 #258 - Lodz
-owner = MAZ
-controller = MAZ
+owner = B10
+controller = B10
 capital = "Sieradz"
-culture = schlesian
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 trade_goods = beer
 base_tax = 3
 base_production = 3
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = MAZ
+add_core = B10

@@ -1,9 +1,9 @@
 #2959 - Tarnow
-owner = MAZ
-controller = MAZ
+owner = VOL
+controller = VOL
 capital = "Tarnów"
-culture = schlesian
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 trade_goods = sulfur
 base_tax = 3
 base_production = 3
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = MAZ
+add_core = VOL

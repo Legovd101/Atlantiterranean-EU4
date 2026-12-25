@@ -161,7 +161,7 @@ north_pacific_coast_area = {
 coast_of_brazil_sea_area = { 
 	1534 
 }
-coast_of_guyana_area = {
+coast_of_guyana_area = { 
 	367 
 }
 celtic_sea_area = { 
@@ -177,7 +177,7 @@ argentine_sea_area = {
 	1535 1536 1537 1538 1588 1594 1595 1607 
 }
 gulf_of_st_lawrence_area = { 
-	369
+	369 
 }
 gulf_stream_area = { 
 	1499 1500 1501 1502 
@@ -252,13 +252,13 @@ flanders_area = {
 	90 1865 4769 
 }
 frisia_area = { 
-	99 100 1931 4381 4382 
+	100 4382 1931 4381 56 
 }
 brabant_area = { 
 	92 1744 2974 
 }
 north_brabant_area = { 
-	95 4770 1742 
+	95 4770 99 1742 2975 
 }
 aragon_area = { 
 	211 214 2990 4557 
@@ -356,8 +356,8 @@ central_italy_area = {
 munster_area = { 
 	4377 375 4118 1881 1096 
 }
-connacht_area = {
-	242
+connacht_area = { 
+	242 
 }
 leinster_area = { 
 	4120 373 4379 4119 376 
@@ -365,29 +365,29 @@ leinster_area = {
 ulster_area = { 
 	4380 4121 4374 4373 233 
 }
-kingdom_of_the_isles_area = {
-	4364
+kingdom_of_the_isles_area = { 
+	4364 
 }
-highlands_area = {
-	4110
+highlands_area = { 
+	4110 
 }
-lowlands_area = {
-	244
+lowlands_area = { 
+	244 
 }
-wales_area = {
-	245
+wales_area = { 
+	245 
 }
-scottish_marches_area = {
-	247
+scottish_marches_area = { 
+	247 
 }
-yorkshire_area = {
-	249
+yorkshire_area = { 
+	249 
 }
-west_midlands_area = {
-	250
+west_midlands_area = { 
+	250 
 }
 east_midlands_area = { 
-	251
+	251 
 }
 wessex_area = { 
 	234 239 4130 372 
@@ -399,7 +399,7 @@ east_anglia_area = {
 	1861 2575 2574 4376 
 }
 jutland_area = { 
-	15 1984 4142 4149 
+	1984 4142 4149 15 13 
 }
 denmark_area = { 
 	12 14 1981 1983 
@@ -465,22 +465,22 @@ east_prussia_area = {
 	40 41 767 2958 42 
 }
 west_prussia_area = { 
-	2997 43 1841 
+	1841 2997 43 2995 
 }
 wielkopolska_area = { 
-	254 4526 255 2963 
+	2963 254 2969 2966 4526 
 }
 malopolska_area = { 
-	262 4527 2960 
+	2960 262 259 4527 258 
 }
 red_ruthenia_area = { 
-	261 1940 2424 2961 4541 
+	261 2961 4541 
 }
 podolia_volhynia_area = { 
 	281 4540 1943 
 }
 volhynia_area = { 
-	279 2962 4539 4538 
+	279 2962 4539 
 }
 pripyat_area = { 
 	278 1941 4537 4545 
@@ -489,16 +489,15 @@ podlasie_area = {
 	269 277 1937 
 }
 mazovia_area = { 
-	256 257 1938 4525 
+	257 1938 256 4524 1859 
 }
 central_poland_area = { 
-	258 1939 4533 
+	4525 1939 4528 4523 
 }
 sandomierz_area = { 
-	260 2959 259 
+	260 2959 4538 1940 2424 
 }
 kuyavia_area = { 
-	4523 1859 4524 4528 
 }
 samogitia_area = { 
 	270 271 1936 4534 
@@ -618,70 +617,66 @@ saratov_area = {
 	303 2418 2419 
 }
 silesia_area = { 
-	263 264 2966 4238 4723 
+	264 255 4533 263 4723 
 }
 bohemia_area = { 
-	266 2968 2970 4725 4724 
+	266 4725 133 1770 
 }
 erzgebirge_area = { 
-	267 1771 2967 
 }
 lusatia_area = { 
-	60 1763 4778 
+	4778 60 2970 4238 4724 
 }
 moravia_area = { 
-	265 4237 4726 
 }
 south_saxony_area = { 
-	59 61 4744 62 
 }
 upper_bavaria_area = { 
-	65 2955 4707 4708 
+	65 2955 4708 2957 64 
 }
 lower_bavaria_area = { 
-	64 1757 2956 2957 
+	1757 2956 4709 267 2968 
 }
 east_bavaria_area = { 
-	76 4760 4709 
+	76 4760 4758 1768 4761 
 }
 lower_swabia_area = { 
 	70 4713 4712 
 }
 franconia_area = { 
-	4718 4715 71 79 
+	4715 71 79 4718 1876 4774 
 }
 upper_franconia_area = { 
-	66 67 4716 4717 
+	67 4707 4711 
 }
 upper_swabia_area = { 
-	68 1868 4711 1872 
+	1872 68 4710 1868 73 
 }
 northern_saxony_area = { 
-	52 58 2964 4741 4742 
+	4742 4741 62 
 }
 thuringia_area = { 
-	63 2965 4743 
+	2965 4744 2967 1771 61 
 }
 neumark_area = { 
-	49 2969 4747 
 }
 mittelmark_area = { 
-	50 51 1759 4748 2993 
+	1759 4748 58 59 1763 
 }
 vorpommern_area = { 
-	47 2994 4745 1858 
+	2994 4745 47 46 
 }
 hinter_pommern_area = { 
-	48 2995 4746 
+	48 4746 1858 49 4747 
 }
 tirol_area = { 
-	73 110 1768 4710 4758 
+	110 
 }
 austria_proper_area = { 
-	133 134 1770 4761 4762 
+	134 265 4237 4726 
 }
 inner_austria_area = { 
-	128 132 1863 4759 
+	128 1863 4759 132 4762 
 }
 carinthia_area = { 
 	129 130 1769 4738 4751 
@@ -693,43 +688,43 @@ romandie_area = {
 	165 1867 1871 4720 4721 
 }
 upper_rhineland_area = { 
-	72 74 4714 
+	72 74 4714 77 
 }
 alsace_area = { 
 	75 1880 4765 
 }
 palatinate_area = { 
-	77 1761 4767 
+	1761 4767 
 }
 north_rhine_area = { 
-	84 85 2975 83 
+	84 69 86 83 78 
 }
 lower_rhineland_area = { 
-	80 1760 1878 4768 
+	80 1760 1878 4768 85 
 }
 westphalia_area = { 
-	82 2972 4775 
+	82 2972 81 1762 4773 
 }
 north_westphalia_area = { 
-	56 86 2973 69 
+	2973 55 2971 4775 
 }
 hesse_area = { 
-	81 1762 1876 4774 78 
+	63 4716 66 4717 4743 
 }
 braunschweig_area = { 
-	57 1758 2971 4773 
+	57 1758 
 }
 weser_area = { 
-	54 55 1874 4771 
+	54 1874 4771 44 4141 
 }
 holstein_area = { 
-	13 1775 4141 
+	1775 45 1857 2996 
 }
 lower_saxony_area = { 
-	44 53 1857 4772 
+	4772 53 2964 52 
 }
 mecklenburg_area = { 
-	45 46 2996 4749 4786 
+	4786 4749 2993 50 51 
 }
 macedonia_area = { 
 	148 1853 3001 4702 4780 
@@ -2460,7 +2455,7 @@ st_john_valley_area = {
 	2570 2571 4896 
 }
 newfoundland_area = { 
-	252
+	252 
 }
 labrador_area = { 
 	997 4370 1860 243 

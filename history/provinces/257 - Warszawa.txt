@@ -1,15 +1,14 @@
 #257 - Mazovia
-owner = MAZ
-controller = MAZ
+owner = BT1
+controller = BT1
 capital = "Warszawa"
-culture = pruthenian
+culture = vistula_baltic
 religion = baltic_pagan
 trade_goods = cloth
 base_tax = 5
 base_production = 5
 base_manpower = 2
 is_city = yes
-add_core = MAZ
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL
@@ -21,3 +20,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
+add_core = BT1

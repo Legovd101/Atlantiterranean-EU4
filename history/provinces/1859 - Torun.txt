@@ -1,6 +1,6 @@
 #1859 - Torun
-owner = LIT
-controller = LIT
+owner = BT5
+controller = BT5
 capital = "Torun"
 is_city = yes
 culture = pruthenian
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
 center_of_trade = 1
-add_core = LIT
+add_core = BT5

@@ -1,9 +1,9 @@
 #259 - Sandomierz
-owner = MAZ
-controller = MAZ
+owner = B12
+controller = B12
 capital = "Sandomierz"
-culture = schlesian
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 trade_goods = cloth
 base_tax = 4
 base_production = 4
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = MAZ
+add_core = B12

@@ -1,9 +1,9 @@
 government = monarchy
 add_government_reform = feudalism_reform
-technology_group = western
+technology_group = eastern
 unit_type = western
-primary_culture = swedish
-religion = norse_pagan
+primary_culture = burelis
+religion = baltic_pagan
 add_accepted_culture = finnish
 capital = 1#Stockholm
 national_focus = MIL

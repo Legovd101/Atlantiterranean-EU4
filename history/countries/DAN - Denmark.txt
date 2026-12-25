@@ -1,7 +1,7 @@
 government = monarchy
 add_government_reform = kalmar_union
 primary_culture = highland_scottish
-religion = norse_pagan
+religion = briton_pagan
 technology_group = western
 historical_friend = NOR
 capital = 12#Sjaelland

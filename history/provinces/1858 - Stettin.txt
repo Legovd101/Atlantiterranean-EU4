@@ -2,7 +2,7 @@
 owner = WOL
 controller = WOL
 culture = khitan
-religion = tengri_pagan_reformed
+religion = mahayana
 trade_goods = lumber
 base_tax = 5
 base_production = 4

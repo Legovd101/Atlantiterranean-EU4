@@ -1,8 +1,8 @@
 #4236 - Trencin
 owner = KRA
 controller = KRA
-culture = slovak
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 capital = "Trencin"
 trade_goods = zinc
 base_tax = 2
