@@ -1,6 +1,6 @@
 #Country Name: Please see filename.
 graphical_culture = westerngfx
-color = { 123 90 90 }
+color = { 85 167 0 }
 revolutionary_colors = { 1 0 4 }
 preferred_religion = protestant
 historical_idea_groups = { 

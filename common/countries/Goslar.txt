@@ -1,6 +1,6 @@
 #Country Name: Please see filename.
 graphical_culture = westerngfx
-color = { 88 45 148 }
+color = { 116 136 128 }
 revolutionary_colors = { 0 8 1 }
 historical_idea_groups = { 
 	trade_ideas
