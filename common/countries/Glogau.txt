@@ -1,6 +1,6 @@
 #Country Name: Please see filename.
 graphical_culture = westerngfx
-color = { 5 171 147 }
+color = { 250 208 64 }
 revolutionary_colors = { 14 8 5 }
 historical_idea_groups = { 
 	trade_ideas
@@ -28,55 +28,69 @@ historical_units = {
 	napoleonic_square
 	napoleonic_lancers
 }
-monarch_names = { 
-	"Fryderyk #0" = 80
-	"Jan #0" = 40
-	"Henryk #8" = 40
-	"Ludwik #2" = 20
-	"Jan Krystian #0" = 20
-	"Jerzy #0" = 20
-	"Jerzy Rudolf #0" = 20
-	"Jerzy Wilhelm #0" = 20
-	"Joachim Fryderyk #0" = 20
-	"Krystian #0" = 20
-	"Ruprecht #1" = 20
-	"Jan Jerzy #0" = 15
-	"Jerzy Ernest #0" = 15
-	"August #0" = 10
-	"Ernest #0" = 10
-	"Krystian Ludwik #0" = 10
-	"Rudolf #0" = 10
-	"Wladislaw #1" = 5
-	"Albert #0" = 0
-	"Aleksander #0" = 0
-	"Andel #0" = 0
-	"Branko #0" = 0
-	"Bruno #0" = 0
-	"Cezar #0" = 0
-	"Dietrich #0" = 0
-	"Eugeniusz #0" = 0
-	"Filip #0" = 0
-	"Hermann #0" = 0
-	"Joachim #0" = 10
-	"Krzysztof #0" = 0
-	"Lech #0" = 0
-	"Libor #0" = 0
-	"Markus #0" = 0
-	"Maurycy #0" = 0
-	"Radomir #0" = 0
-	"Siegfried #0" = 0
-	"Tomás #0" = 0
-	"Václav #0" = 0
-	"Wilhelm #0" = 0
-	"Heinrike #0" = -1
-	"Ilona #0" = -1
-	"Andrea #0" = -1
+
+monarch_names = {
+	"Ashkhadar" = 40
+	"Arsen" = 40
+	"Khuddan" = 40
+	"Kachir" = 40
+	"Chelakhsartag" = 40
+	"Burikhan" = 20
+	"Durgulel" = 20
+	"Kandak" = 20
+	"Itaz" = 20
+	"Aravat" = 20
+	"Syrdon" = 20
+	"Totraz" = 20
+	"Taus" = 20
+	"Taymuraz" = 20
+	"Aslan" = 20
+	"Beler" = 20
+	"Adazda" = -1
+	"Altun" = -1
+	"Elene" = -1
+	"Tamari" = -1
+	"Lela" = -1
+	"Baia" = -1
+	"Rusudan" = -1
+	"Nino" = -1
+	"Tsiala" = -1
+	"Lamara" = -1
+	"Burudukan" = -1
+	"Yeran" = -1
 }
+
 leader_names = { 
-	Schwarz Hergesell Heintzel Hoppe Kahl Tilch Greve Abeln Liegnitz Jauernik
-	Wiehle Gronau Sterner 
+	Ambazuk
+	Ashkhadar
+	Sakhir
+	Chelakhsartag
+	Syrdon
+	Suarn
+	Bazuk 
+	Burikhan
+	Urdure
+	Kuddan
+	Kuluk
+	Levan
+	Pulad
+	Ashot
+	Itaz
+	Khuddan
+	Alatey
 }
-ship_names = { 
-	Teschen Falkenberg "Cosel-Beuthen" Oppeln Ratibor Breslau Sagan Oels Steinau "Liegnitz-Brieg"
-	Glogau Münsterberg "Neisse-Ottmachau" "Schweidnitz-Jauer" 
+
+ship_names = {
+	Adyghe
+	Cöbein
+	Beslenei
+	Zichia
+	Natukhay
+	Mamkhegh
+	Tuapse
+	Anapa
+	Nalchik
+	Ossetia
+	Kabardia
+	Petrezok
 }

@@ -1,9 +1,8 @@
 #134 - Wien
-owner = HAB
-controller = HAB
-add_core = HAB
-culture = austrian
-religion = gallic_pagan
+owner = SLO
+controller = SLO
+culture = slovak
+religion = slavic_pagan
 base_tax = 6
 base_production = 6
 trade_goods = champagne

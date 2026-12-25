@@ -1,7 +1,6 @@
 #45 - Lübeck
-owner = HSA
-controller = HSA
-add_core = HSA
+owner = BRA
+controller = BRA
 culture = lower_saxon
 religion = anglo_pagan
 base_tax = 7
@@ -16,4 +15,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 16
 center_of_trade = 2
+add_core = BRA
 fort_15th = yes

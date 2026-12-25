@@ -1,0 +1,13 @@
+# Baltic
+BT1 = "countries/Pekopils.txt" # Warszawa
+BT2 = "countries/Kalusa.txt" # Rawa
+BT3 = "countries/Wisana.txt" # Wizna
+BT4 = "countries/Setopils.txt" # Plock
+BT5 = "countries/Kalibija.txt" # Chelmno/Torun
+BT6 = "countries/Labalok.txt" # Dobrzyn
+BT7 = "countries/Janopils.txt" # Inowroclaw
+BT8 = "countries/Dukunija.txt" # Kujawy/Kuyavia
+BT9 = "countries/Pursaja.txt" # Leczyca
+B10 = "countries/Zarapils.txt" # Sieradz/Lodz
+B11 = "countries/Kirstina.txt" # Checiny
+B12 = "countries/Tesetimir.txt" # Sandomierz

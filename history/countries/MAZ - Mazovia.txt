@@ -2,10 +2,9 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 technology_group = eastern
-religion = slavic_pagan
-primary_culture = polish
-capital = 257# Warsaw
-# Mazovian Dukes# (in fact the dukes of Warsaw as Mazovia had more duchies)
+religion = baltic_pagan
+primary_culture = vistula_baltic
+capital = 269 # Podlasia
 1373.1.1 = { 
 	monarch = { 
 		name = "Janusz I"

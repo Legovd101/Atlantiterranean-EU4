@@ -1,18 +1,18 @@
 # 78 - Mainz
 capital = "Mainz"
-culture = hessian
-religion = germanic_pagan
+culture = uzbehk
+religion = tengri_pagan_reformed
 trade_goods = paper
-owner = HES
+owner = SHY
 base_tax = 4
 base_production = 4
 base_manpower = 2
 is_city = yes
-controller = HES
+controller = SHY
 discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
-add_core = HES
+add_core = SHY

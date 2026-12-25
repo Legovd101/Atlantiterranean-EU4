@@ -1,8 +1,8 @@
 #Brest-Litovsk
 owner = MAZ
 controller = MAZ
-culture = byelorussian
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 base_tax = 2
 base_production = 2
 trade_goods = horses

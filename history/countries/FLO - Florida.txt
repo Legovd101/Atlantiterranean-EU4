@@ -2,15 +2,6 @@ government = republic
 technology_group = hesperian_tech
 primary_culture = shoshone
 religion = sol_invictus
-capital = 943
-1810.3.10 = { 
-	monarch = { 
-		name = "Skipwith"
-		adm = 2
-		dip = 5
-		mil = 6
-		regent = no
-	}
-}
+capital = 2536
 government_rank = 1
 add_government_reform = 

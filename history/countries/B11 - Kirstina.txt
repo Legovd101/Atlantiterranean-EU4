@@ -1,0 +1,7 @@
+government = tribal
+add_government_reform = feudal_tribe
+government_rank = 1
+primary_culture = vistula_baltic
+religion = baltic_pagan
+technology_group = eastern
+capital = 4527 # Checiny

@@ -1,8 +1,8 @@
 #4526 - Gniezno
-owner = MAZ
-controller = MAZ
-culture = sorbian
-religion = slavic_pagan
+owner = BRA
+controller = BRA
+culture = lower_saxon
+religion = treuweiz
 capital = "Gniezno"
 trade_goods = cloth
 base_tax = 3
@@ -18,4 +18,4 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
-add_core = MAZ
+add_core = BRA

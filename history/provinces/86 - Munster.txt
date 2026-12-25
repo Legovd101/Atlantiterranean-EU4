@@ -1,7 +1,7 @@
 # 86 - Munster
-owner = HAN
-controller = HAN
-culture = hannoverian
+owner = BAV
+controller = BAV
+culture = bavarian
 religion = germanic_pagan
 trade_goods = cloth
 capital = "Münster"
@@ -13,5 +13,5 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = HAN
+add_core = BAV
 fort_15th = yes

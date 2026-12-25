@@ -1,8 +1,8 @@
 #54 - Stade
-owner = HAN
-controller = HAN
+owner = BRA
+controller = BRA
 culture = lower_saxon
-religion = germanic_pagan
+religion = treuweiz
 capital = "Stade"
 trade_goods = cheese
 base_tax = 2
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = HAN
+add_core = BRA

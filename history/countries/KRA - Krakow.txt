@@ -1,7 +1,7 @@
 government = monarchy
 add_government_reform = feudalism_reform
-primary_culture = polish
-religion = slavic_pagan
+primary_culture = vistula_baltic
+religion = baltic_pagan
 technology_group = eastern
 capital = 262# Krakow
 fixed_capital = 262# Cannot move capital away from this province & no power cost to move to it

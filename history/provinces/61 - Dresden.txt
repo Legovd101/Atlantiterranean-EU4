@@ -1,7 +1,7 @@
 #61 - Saxony
-owner = SAX
-controller = SAX
-culture = saxon
+owner = SOR
+controller = SOR
+culture = sorbian
 religion = germanic_pagan
 capital = "Meissen"
 trade_goods = lead
@@ -15,5 +15,5 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
-add_core = SAX
+add_core = SOR
 fort_15th = yes

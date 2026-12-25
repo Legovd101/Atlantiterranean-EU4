@@ -1,7 +1,7 @@
 #1759 - Potsdam
-owner = SAX
-controller = SAX
-culture = saxon
+owner = BRA
+controller = BRA
+culture = lower_saxon
 religion = germanic_pagan
 base_tax = 3
 base_production = 3
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = SAX
+add_core = BRA

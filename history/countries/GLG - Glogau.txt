@@ -2,9 +2,9 @@ government = monarchy
 add_government_reform = feudalism_reform
 government_rank = 1
 technology_group = western
-primary_culture = schlesian
-religion = slavic_pagan
-capital = 2966
+primary_culture = sarmatian
+religion = scythian_pagan
+capital = 2970
 # Dukes of Olawa/Lubin
 1399.7.12 = { 
 	monarch = { 
