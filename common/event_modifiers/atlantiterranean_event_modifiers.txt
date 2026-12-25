@@ -36,3 +36,9 @@ izemian_decrees = {
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
 }
+
+# Thurnge
+gallian_wall = {
+	fort_level = 1
+	fort_maintenance_modifier = -0.75
+}
