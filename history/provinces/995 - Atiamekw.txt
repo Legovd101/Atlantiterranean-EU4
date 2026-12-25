@@ -15,3 +15,4 @@ owner = QUE
 controller = QUE
 add_core = QUE
 discovered_by = hesperian_tech
+discovered_by = western

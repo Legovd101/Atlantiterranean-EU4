@@ -9,3 +9,4 @@ owner = ICE
 religion = norse_pagan
 controller = ICE
 discovered_by = hesperian_tech
+discovered_by = western

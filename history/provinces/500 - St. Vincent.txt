@@ -16,3 +16,4 @@ owner = NOR
 controller = NOR
 add_core = NOR
 discovered_by = hesperian_tech
+discovered_by = western

@@ -16,3 +16,4 @@ owner = ICE
 controller = ICE
 add_core = ICE
 discovered_by = hesperian_tech
+discovered_by = western
