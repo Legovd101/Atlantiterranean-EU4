@@ -4,11 +4,9 @@
 ### Modified 22.12.2026 17:42:11 ###
 # Gotland
 # 25 Gotland - 22.12.2026 17:42:11 
-add_core = GOT
-add_core = DAN
+owner = SWE
+controller = SWE
 add_core = SWE
-owner = GOT
-controller = GOT
 base_tax = 4
 base_production = 4
 base_manpower = 2
