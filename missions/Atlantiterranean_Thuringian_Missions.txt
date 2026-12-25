@@ -13,16 +13,19 @@ THU_1 = {
 
 	THU_italian_ambition = {
 		icon = mission_rule_italy
-		position = 3
-		required_missions = { THU_unite_region }
+		position = 4
+		required_missions = { THU_gallian_wall }
 		provinces_to_highlight = {
-			owned_by = CLI
+			region = italy_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		trigger = {
-			CLI = { is_subject_of = ROOT }
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = italy_region
+			}
 		}
 		effect = {
-			italy_region = { add_core = CLI }
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = HUN
@@ -33,30 +36,165 @@ THU_1 = {
 				target = SLO
 				months = 300
 			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YGorétsi§! is our subject:§!"
+			tooltip = {
+				italy_region = { add_core = CLI }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = italy_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { CLI = { is_subject_of = ROOT } }
+					italy_region = { add_core = CLI }
+				}
+				else = {
+					give_claims = { region = italy_region }
+				}
+			}
+		}
+	}
+
+	THU_riedonum_to_rome = {
+		icon = mission_grand_trunk_road_mug
+		position = 5
+		required_missions = { THU_italian_ambition }
+		provinces_to_highlight = {
+			OR = {
+				province_id = 4384
+				province_id = 177
+				province_id = 1879
+				province_id = 4388
+				province_id = 183
+				province_id = 185
+				province_id = 191
+				province_id = 1877
+				province_id = 203
+				province_id = 204
+				province_id = 2991
+				province_id = 102
+				province_id = 2992
+				province_id = 101
+				province_id = 2980
+				province_id = 115
+				province_id = 117
+				province_id = 118
+			}
+		}
+		trigger = {
+			4384 = { has_building = road_network }
+			177 = { has_building = road_network }
+			1879 = { has_building = road_network }
+			4388 = { has_building = road_network }
+			183 = { has_building = road_network }
+			185 = { has_building = road_network }
+			191 = { has_building = road_network }
+			1877 = { has_building = road_network }
+			203 = { has_building = road_network }
+			204 = { has_building = road_network }
+			2991 = { has_building = road_network }
+			102 = { has_building = road_network }
+			2992 = { has_building = road_network }
+			101 = { has_building = road_network }
+			2980 = { has_building = road_network }
+			115 = { has_building = road_network }
+			117 = { has_building = road_network }
+			118 = { has_building = road_network }
+		}
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						province_id = 4384
+						province_id = 177
+						province_id = 1879
+						province_id = 4388
+						province_id = 183
+						province_id = 185
+						province_id = 191
+						province_id = 1877
+						province_id = 203
+						province_id = 204
+						province_id = 2991
+						province_id = 102
+						province_id = 2992
+						province_id = 101
+						province_id = 2980
+						province_id = 115
+						province_id = 117
+						province_id = 118
+					}
+				}
+				add_province_modifier = {
+					name = INC_royal_roads
+					duration = -1
+				}
+			}
 		}
 	}
 
 	THU_haemian_hegemony = {
 		icon = mission_balkan_conquest
-		position = 4
-		required_missions = { THU_italian_ambition }
+		position = 6
+		required_missions = { THU_riedonum_to_rome }
 		provinces_to_highlight = {
-			OR = {
-				owned_by = SLO
-				owned_by = HUN
-			}
+			region = carpathia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		trigger = {
-			SLO = { is_subject_of = ROOT }
-			HUN = { is_subject_of = ROOT }
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 50
+				OR = {
+					region = carpathia_region
+					region = balkan_region
+				}
+			}
 		}
 		effect = {
-			carpathia_region = { add_core = SLO }
-			balkan_region = { add_core = HUN }
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = POL
 				months = 300
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YNitra§! is our subject:§!"
+			tooltip = {
+				carpathia_region = { add_core = SLO }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = carpathia_region }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TAdditionally, if §YMegyerország§! is our subject:§!"
+			tooltip = {
+				balkan_region = { add_core = HUN }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = balkan_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { SLO = { is_subject_of = ROOT } }
+					carpathia_region = { add_core = SLO }
+				}
+				else = {
+					give_claims = { region = carpathia_region }
+				}
+
+				if = {
+					limit = { HUN = { is_subject_of = ROOT } }
+					balkan_region = { add_core = HUN }
+				}
+				else = {
+					give_claims = { region = balkan_region }
+				}
 			}
 		}
 	}
@@ -106,6 +244,219 @@ THU_2 = {
 			}
 		}
 	}
+
+	THU_gallian_wall = {
+		icon = mission_expand_great_wall
+		position = 3
+		required_missions = { THU_unite_region }
+		provinces_to_highlight = {
+			OR = {
+				province_id = 173
+				province_id = 4695
+				province_id = 2753
+				province_id = 4696
+				province_id = 2991
+				province_id = 205
+				province_id = 4719
+				province_id = 4764
+				province_id = 193
+				province_id = 189
+				province_id = 188
+				province_id = 4766
+				province_id = 181
+				province_id = 1743
+				province_id = 88
+				province_id = 87
+			}
+			NOT = {
+				OR = {
+					has_influencing_fort = yes	
+					any_neighbor_province = {
+						has_influencing_fort = yes
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+			}
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = "Every province in §YGallia§! bordering another region must be covered by a fort's zone of control"
+				173 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				4695 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2753 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				4696 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				2991 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				205 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				4719 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				4764 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				193 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				189 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				188 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				4766 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				181 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				1743 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				88 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+				87 = {
+					OR = {
+						has_influencing_fort = yes
+						any_neighbor_province = {
+							has_influencing_fort = yes
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						province_id = 173
+						province_id = 4695
+						province_id = 2753
+						province_id = 4696
+						province_id = 2991
+						province_id = 205
+						province_id = 4719
+						province_id = 4764
+						province_id = 193
+						province_id = 189
+						province_id = 188
+						province_id = 4766
+						province_id = 181
+						province_id = 1743
+						province_id = 88
+						province_id = 87
+					}
+				}
+				add_province_modifier = {
+					name = gallian_wall
+					duration = -1
+				}
+				custom_tooltip = "By land, §YGallia§! shall be an impenetrable fortress!"
+			}
+		}
+	}
 }
 
 THU_3 = {
@@ -125,10 +476,12 @@ THU_3 = {
 		position = 1
 		trigger = {
 			army_size_percentage = 1.0
-			navy_size_percentage = 1.0
 		}
 		effect = {
 			france_region = { add_core = ROOT }
+			give_claims = { area = basque_country }
+			give_claims = { area = aragon_area }
+			give_claims = { area = catalonia_area }
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = ADU
@@ -139,8 +492,8 @@ THU_3 = {
 
 	THU_return_germania = {
 		icon = interfere_in_germany
-		position = 3
-		required_missions = { THU_unite_region }
+		position = 4
+		required_missions = { THU_gallian_wall }
 		provinces_to_highlight = {
 			OR = {
 				owned_by = ENG
@@ -148,8 +501,23 @@ THU_3 = {
 			}
 		}
 		trigger = {
-			ENG = { is_subject_of = ROOT }
-			SWA = { is_subject_of = ROOT }
+			ENG = {
+				is_subject_of = ROOT
+				num_of_owned_provinces_with = {
+					value = 30
+					OR = {
+						region = low_countries_region
+						region = north_german_region
+					}
+				}
+			}
+			SWA = {
+				is_subject_of = ROOT
+				num_of_owned_provinces_with = {
+					value = 30
+					region = south_german_region
+				}
+			}
 		}
 		effect = {
 			low_countries_region = { add_core = ENG }
@@ -157,7 +525,7 @@ THU_3 = {
 			south_german_region = { add_core = SWA }
 			add_casus_belli = {
 				type = cb_vassalize_mission
-				target = MAZ
+				target = KRA
 				months = 300
 			}
 			add_casus_belli = {
@@ -168,23 +536,108 @@ THU_3 = {
 		}
 	}
 
-	THU_question_slavic_sovereignty = {
-		icon = mission_partition_poland
-		position = 4
+	THU_parisium_to_passau = {
+		icon = mission_grand_trunk_road_mug
+		position = 5
 		required_missions = { THU_return_germania }
 		provinces_to_highlight = {
 			OR = {
-				owned_by = MAZ
-				owned_by = LIT
+				province_id = 183
+				province_id = 186
+				province_id = 4766
+				province_id = 188
+				province_id = 75
+				province_id = 74
+				province_id = 4713
+				province_id = 1872
+				province_id = 4711
+				province_id = 2955
+				province_id = 64
+				province_id = 4709
 			}
 		}
 		trigger = {
-			MAZ = { is_subject_of = ROOT }
-			LIT = { is_subject_of = ROOT }
+			183 = { has_building = road_network }
+			186 = { has_building = road_network }
+			4766 = { has_building = road_network }
+			188 = { has_building = road_network }
+			75 = { has_building = road_network }
+			74 = { has_building = road_network }
+			4713 = { has_building = road_network }
+			1872 = { has_building = road_network }
+			4711 = { has_building = road_network }
+			2955 = { has_building = road_network }
+			64 = { has_building = road_network }
+			4709 = { has_building = road_network }
 		}
 		effect = {
-			baltic_region = { add_core = LIT }
-			poland_region = { add_core = MAZ }
+			every_province = {
+				limit = {
+					OR = {
+						province_id = 183
+						province_id = 186
+						province_id = 4766
+						province_id = 188
+						province_id = 75
+						province_id = 74
+						province_id = 4713
+						province_id = 1872
+						province_id = 4711
+						province_id = 2955
+						province_id = 64
+						province_id = 4709
+					}
+				}
+				add_province_modifier = {
+					name = INC_royal_roads
+					duration = -1
+				}
+			}
+		}
+	}
+
+	THU_question_slavic_sovereignty = {
+		icon = mission_partition_poland
+		position = 6
+		required_missions = { THU_parisium_to_passau }
+		provinces_to_highlight = {
+			OR = {
+				area = west_prussia_area
+				area = east_prussia_area
+				area = samogitia_area
+				area = kuyavia_area
+				area = mazovia_area
+				area = wielkopolska_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			west_prussia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			east_prussia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			samogitia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kuyavia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			mazovia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			wielkopolska_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = MOS
@@ -194,6 +647,43 @@ THU_3 = {
 				type = cb_vassalize_mission
 				target = UKR
 				months = 300
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YKrakow§! is our subject:§!"
+			tooltip = {
+				poland_region = { add_core = KRA }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = poland_region }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TAdditionally, if §YLietuva§! is our subject:§!"
+			tooltip = {
+				baltic_region = { add_core = LIT }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = baltic_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { KRA = { is_subject_of = ROOT } }
+					poland_region = { add_core = KRA }
+				}
+				else = {
+					give_claims = { region = poland_region }
+				}
+
+				if = {
+					limit = { LIT = { is_subject_of = ROOT } }
+					baltic_region = { add_core = LIT }
+				}
+				else = {
+					give_claims = { region = baltic_region }
+				}
 			}
 		}
 	}
@@ -216,17 +706,38 @@ THU_4 = {
 		position = 2
 		required_missions = { THU_call_gaul }
 		provinces_to_highlight = {
-			owned_by = ADU
+			region = iberia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		trigger = {
-			ADU = { is_subject_of = ROOT }
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = iberia_region
+			}
 		}
 		effect = {
-			iberia_region = { add_core = ADU }
-			add_casus_belli = {
-				type = cb_vassalize_mission
-				target = QUE
-				months = 300
+			add_country_modifier = {
+				name = ITA_triumph_for_hispaniae
+				duration = 36500
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YCarpetanga§! is our subject:§!"
+			tooltip = {
+				iberia_region = { add_core = ADU }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = iberia_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { ADU = { is_subject_of = ROOT } }
+					iberia_region = { add_core = ADU }
+				}
+				else = {
+					give_claims = { region = iberia_region }
+				}
 			}
 		}
 	}
@@ -257,18 +768,100 @@ THU_5_2 = {
 		}
 	}
 
-	THU_cross_sea = {
-		icon = mission_rb_colonise_canada
+	THU_improve_seaworthiness = {
+		icon = crusader_fleet
 		position = 3
 		required_missions = { THU_ispaynie }
-		provinces_to_highlight = {
-			owned_by = QUE
-		}
 		trigger = {
-			QUE = { is_subject_of = ROOT }
+			navy_size_percentage = 1.0
+			light_ship_fraction = 0.25
+			galley_fraction = 0.25
 		}
 		effect = {
-			canada_region = { add_core = QUE }
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = QUE
+				months = 300
+			}
+		}
+	}
+
+	THU_cross_sea = {
+		icon = mission_rb_colonise_canada
+		position = 4
+		required_missions = { THU_improve_seaworthiness }
+		provinces_to_highlight = {
+			region = canada_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = canada_region
+			}
+		}
+		effect = {
+			custom_tooltip = "§TIf §YPraïsenca§! is our subject:§!"
+			tooltip = {
+				canada_region = { add_core = QUE }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = canada_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { QUE = { is_subject_of = ROOT } }
+					canada_region = { add_core = QUE }
+				}
+				else = {
+					give_claims = { region = canada_region }
+				}
+			}
+		}
+	}
+
+	THU_namnetum_to_manatianum = {
+		icon = mission_develop_nevas_port
+		position = 5
+		required_missions = { THU_cross_sea }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			has_dock_building_trigger = no
+			OR = {
+				region = canada_region
+				region = france_region
+			}
+			NOT = { development = 10 }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				region = canada_region
+				has_dock_building_trigger = yes
+				development = 10
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				region = france_region
+				has_dock_building_trigger = yes
+				development = 10
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					country_or_non_sovereign_subject_holds = ROOT
+					OR = {
+						region = canada_region
+						region = france_region
+					}
+					has_dock_building_trigger = yes
+					development = 10
+				}
+				add_or_upgrade_trade_building = yes
+			}
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = PEQ
@@ -279,20 +872,42 @@ THU_5_2 = {
 
 	THU_foothold_in_hesperia = {
 		icon = mission_ruler_of_north_america
-		position = 4
-		required_missions = { THU_cross_sea }
+		position = 6
+		required_missions = { THU_namnetum_to_manatianum }
 		provinces_to_highlight = {
-			owned_by = PEQ
+			region = northeast_america_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		trigger = {
-			PEQ = { is_subject_of = ROOT }
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = northeast_america_region
+			}
 		}
 		effect = {
-			northeast_america_region = { add_core = PEQ }
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = POW
 				months = 300
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YPequotia§! is our subject:§!"
+			tooltip = {
+				northeast_america_region = { add_core = PEQ }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = northeast_america_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { PEQ = { is_subject_of = ROOT } }
+					northeast_america_region = { add_core = PEQ }
+				}
+				else = {
+					give_claims = { region = northeast_america_region }
+				}
 			}
 		}
 	}

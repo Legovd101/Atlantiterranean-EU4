@@ -1,11 +1,10 @@
 #81 - Hessen
-owner = HES
-controller = HES
-add_core = HES
+owner = SHY
+controller = SHY
 capital = "Marburg"
 trade_goods = cheese
-culture = hessian
-religion = germanic_pagan
+culture = uzbehk
+religion = tengri_pagan_reformed
 base_tax = 4
 base_production = 3
 base_manpower = 3
@@ -14,3 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
+add_core = SHY

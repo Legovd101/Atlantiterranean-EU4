@@ -1,6 +1,6 @@
 #Paderborn
-owner = HAN
-controller = HAN
+owner = BAV
+controller = BAV
 culture = hannoverian
 religion = germanic_pagan
 trade_goods = wool
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = HAN
+add_core = BAV

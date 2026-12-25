@@ -4,7 +4,7 @@ government_rank = 1
 primary_culture = austrian
 religion = gallic_pagan
 technology_group = western
-capital = 134# Wien
+capital = 4760# Wien
 historical_friend = HUN
 historical_rival = TUR
 historical_rival = FRA
@@ -842,7 +842,7 @@ add_accepted_culture = slovene
 }
 1685.1.1 = { leader = { name = "Prinz Eugen" type = general fire = 5 shock = 5 manuever = 5 siege = 1 death_date = 1730.1.1 } }
 1685.1.1 = { leader = { name = "von Starhemberg" type = general fire = 3 shock = 4 manuever = 4 siege = 3 death_date = 1705.1.1 } }
-#1690.1.1 = { leader = {	name = "von Mercy"             	type = general	fire = 3	shock = 4	manuever = 3	siege = 0	death_date = 1734.1.1 } } # Removed /SWÖ
+#1690.1.1 = { leader = {	name = "von Mercy"             	type = general	fire = 3	shock = 4	manuever = 3	siege = 0	death_date = 1734.1.1 } } # Removed /SWï¿½
 1690.1.1 = { leader = { name = "Ludwig" type = general fire = 4 shock = 4 manuever = 4 siege = 0 death_date = 1710.1.1 } }
 1697.1.1 = { leader = { name = "von Traun" type = general fire = 3 shock = 4 manuever = 4 siege = 0 death_date = 1748.1.1 } }
 1699.1.1 = { 
@@ -971,7 +971,7 @@ add_accepted_culture = slovene
 1730.1.1 = { leader = { name = "Bathyany" type = general fire = 2 shock = 3 manuever = 3 siege = 0 death_date = 1750.1.1 } }
 1734.1.1 = { leader = { name = "von Daun" type = general fire = 5 shock = 4 manuever = 4 siege = 1 death_date = 1741.7.30 } }
 1735.1.1 = { leader = { name = "Sachsen" type = general fire = 4 shock = 5 manuever = 4 siege = 1 death_date = 1750.1.1 } }
-#1737.1.1 = { leader = {	name = "Charles de Lorraine"   	type = general	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1780.7.4 } } # Removed /SWÖ
+#1737.1.1 = { leader = {	name = "Charles de Lorraine"   	type = general	fire = 2	shock = 2	manuever = 3	siege = 0	death_date = 1780.7.4 } } # Removed /SWï¿½
 1738.1.1 = { leader = { name = "Browne" type = general fire = 3 shock = 3 manuever = 3 siege = 1 death_date = 1757.1.1 } }
 1740.10.22 = { 
 	monarch = { 
@@ -986,7 +986,7 @@ add_accepted_culture = slovene
 	queen = { 
 		country_of_origin = LOR
 		name = "Francis"
-		dynasty = "de Vaudémont"
+		dynasty = "de Vaudï¿½mont"
 		birth_date = 1708.12.8
 		death_date = 1765.8.12
 		female = no

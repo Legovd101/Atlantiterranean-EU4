@@ -1,8 +1,8 @@
 # 4748 - Brandenburg
-owner = SAX
-controller = SAX
-culture = saxon
-religion = germanic_pagan
+owner = BRA
+controller = BRA
+culture = lower_saxon
+religion = treuweiz
 base_tax = 4
 base_production = 3
 trade_goods = iron
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = SAX
+add_core = BRA

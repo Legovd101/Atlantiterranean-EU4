@@ -1,8 +1,8 @@
 #262 - Sadecki
 owner = KRA
 controller = KRA
-culture = schlesian
-religion = slavic_pagan
+culture = vistula_baltic
+religion = baltic_pagan
 capital = "Nowy Sacz"
 base_tax = 6
 base_production = 6

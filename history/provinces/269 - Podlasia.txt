@@ -1,7 +1,7 @@
 #269 - Podlasia
 owner = MAZ
 controller = MAZ
-culture = pruthenian
+culture = vistula_baltic
 religion = baltic_pagan
 trade_goods = cheese
 base_tax = 5

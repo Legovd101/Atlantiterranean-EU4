@@ -1,7 +1,7 @@
 #58 - Anhalt
-owner = SAX
-controller = SAX
-culture = saxon
+owner = BRA
+controller = BRA
+culture = lower_saxon
 religion = germanic_pagan
 capital = "Dessau"
 trade_goods = beer
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = SAX
+add_core = BRA

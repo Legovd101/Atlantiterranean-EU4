@@ -1,6 +1,6 @@
 #4541 - Drohobycz
-owner = UKR
-controller = UKR
+owner = VOL
+controller = VOL
 culture = ruthenian
 religion = slavic_pagan
 base_tax = 2
@@ -19,4 +19,3 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = ottoman
 discovered_by = muslim
-add_core = UKR

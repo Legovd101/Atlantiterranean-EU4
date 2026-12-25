@@ -1,1 +1,2 @@
 discovered_by = hesperian_tech
+discovered_by = western

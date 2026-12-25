@@ -1,7 +1,6 @@
 #1775 - Holstein
-owner = SHL
-controller = SHL
-add_core = SHL
+owner = BRA
+controller = BRA
 culture = lower_saxon
 religion = anglo_pagan
 base_tax = 4
@@ -16,3 +15,4 @@ discovered_by = muslim
 discovered_by = ottoman
 extra_cost = 8
 center_of_trade = 1
+add_core = BRA

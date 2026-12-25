@@ -3,8 +3,8 @@
 owner = BRA
 controller = BRA
 add_core = BRA
-culture = sorbian
-religion = slavic_pagan
+culture = lower_saxon
+religion = treuweiz
 base_tax = 4
 base_production = 4
 trade_goods = cloth

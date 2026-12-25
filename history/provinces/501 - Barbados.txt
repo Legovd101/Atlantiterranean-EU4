@@ -11,3 +11,4 @@ native_ferocity = 1
 native_hostileness = 5
 is_city = no
 discovered_by = hesperian_tech
+discovered_by = western

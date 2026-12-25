@@ -1,7 +1,7 @@
 #64 - Straubing
-owner = BAV
-controller = BAV
-culture = bavarian
+owner = BOH
+controller = BOH
+culture = czech
 religion = germanic_pagan
 base_tax = 3
 base_production = 3
@@ -14,4 +14,4 @@ discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
 #Last of the Landshuter Wittelsbachs dies, Bavaria reunited
-add_core = BAV
+add_core = BOH

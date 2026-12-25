@@ -1,8 +1,8 @@
 #4786 - Prignitz
-owner = SAX
-controller = SAX
-culture = saxon
-religion = germanic_pagan
+owner = BRA
+controller = BRA
+culture = lower_saxon
+religion = treuweiz
 base_tax = 2
 base_production = 2
 trade_goods = livestock
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = SAX
+add_core = BRA

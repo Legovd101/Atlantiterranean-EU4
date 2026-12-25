@@ -1,8 +1,8 @@
 # 71 - Ansbach
-owner = HES
-controller = HES
-culture = franconian
-religion = germanic_pagan
+owner = SHY
+controller = SHY
+culture = uzbehk
+religion = tengri_pagan_reformed
 trade_goods = salt
 capital = "Ansbach"
 is_city = yes
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = HES
+add_core = SHY

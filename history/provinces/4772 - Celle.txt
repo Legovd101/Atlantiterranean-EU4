@@ -1,8 +1,8 @@
 #4772 - Celle
-owner = HAN
-controller = HAN
+owner = BRA
+controller = BRA
 culture = lower_saxon
-religion = germanic_pagan
+religion = treuweiz
 capital = "Celle"
 trade_goods = livestock
 base_tax = 2
@@ -13,4 +13,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = muslim
 discovered_by = ottoman
-add_core = HAN
+add_core = BRA

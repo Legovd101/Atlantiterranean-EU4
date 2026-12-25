@@ -1,15 +1,14 @@
 #256 - Plock
-owner = MAZ
-controller = MAZ
+owner = BT4
+controller = BT4
 capital = "Plock"
 is_city = yes
-culture = pruthenian
+culture = vistula_baltic
 religion = baltic_pagan
 trade_goods = apiculture
 base_tax = 2
 base_production = 2
 base_manpower = 2
-add_core = MAZ
 discovered_by = KAZ
 discovered_by = CRI
 discovered_by = GOL
@@ -19,4 +18,5 @@ discovered_by = western
 discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
+add_core = BT4
 fort_15th = yes

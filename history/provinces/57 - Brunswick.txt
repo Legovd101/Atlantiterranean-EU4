@@ -1,7 +1,7 @@
 #57 - Brunswick
 owner = HAN
 controller = HAN
-culture = lower_saxon
+culture = hannoverian
 religion = germanic_pagan
 capital = "Braunschweig"
 trade_goods = silver

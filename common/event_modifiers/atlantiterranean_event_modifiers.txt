@@ -125,3 +125,9 @@ developed_countryside = {
 	global_prosperity_growth = 0.1
 	development_cost = -0.15
 }
+
+# Thurnge
+gallian_wall = {
+	fort_level = 1
+	fort_maintenance_modifier = -0.75
+}
