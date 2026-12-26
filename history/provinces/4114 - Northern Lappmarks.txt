@@ -1,6 +1,6 @@
 #Lapland, the far north wastelands.
 capital = "Jokkmokk"
-culture = sapmi
+culture = eastern_inuit
 add_core = SMI
 religion = totemism
 base_tax = 1

@@ -8,7 +8,7 @@ reign_in_foederatus = {
 	require_acceptance = yes
 
 	is_visible = {
-		ROOT = { tag = BYZ }
+		ROOT = { OR = { tag = BYZ was_tag = BYZ} }
 		FROM = {
 			is_subject_of = ROOT
 			is_subject_of_type = foederatus

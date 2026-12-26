@@ -7,8 +7,8 @@
 add_core = INN
 owner = INN
 controller = INN
-culture = norwegian# They were actually Jämts - the unique blend of Swedish, Norwegian and local tendencies
-religion = totemism
+culture = eastern_inuit# They were actually Jämts - the unique blend of Swedish, Norwegian and local tendencies
+religion = finnish_pagan
 base_tax = 1
 base_production = 1
 base_manpower = 1

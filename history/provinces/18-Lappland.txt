@@ -5,8 +5,8 @@
 # Lappland
 # 18 Lappland - 22.12.2026 14:50:43 
 add_core = SMI
-culture = sapmi
-religion = totemism
+culture = eastern_inuit
+religion = finnish_pagan
 base_tax = 1
 base_production = 1
 trade_goods = unknown

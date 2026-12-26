@@ -8,7 +8,7 @@ fabricate_byzantine_invasion_cb = {
 	require_acceptance = no
 
 	is_visible = {
-		ROOT = { tag = BYZ }
+		ROOT = { OR = { tag = BYZ was_tag = BYZ} }
 	}
 	is_allowed = {
 		if = {

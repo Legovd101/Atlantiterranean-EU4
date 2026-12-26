@@ -1,7 +1,7 @@
 #Bergenshus, 
 owner = INN
 controller = INN
-culture = norwegian
+culture = eastern_inuit
 religion = totemism
 base_tax = 3
 base_production = 3

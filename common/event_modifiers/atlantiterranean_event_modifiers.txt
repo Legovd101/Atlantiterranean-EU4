@@ -131,3 +131,18 @@ gallian_wall = {
 	fort_level = 1
 	fort_maintenance_modifier = -0.75
 }
+
+# Byzántion/Makedón
+triumph_for_magna_graecia = {
+	naval_morale_constant = 0.5
+	leader_naval_fire = 1
+}
+
+triumph_for_asia_minor = {
+	land_morale_constant = 0.5
+	leader_land_fire = 1
+}
+
+ruler_in_coma = {
+	can_not_declare_war = yes
+}

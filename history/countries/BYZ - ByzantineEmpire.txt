@@ -1,15 +1,26 @@
 government = monarchy
 add_government_reform = byzantine_autocracy_reform
-government_rank = 3
+government_rank = 2
 primary_culture = greek
 religion = orthodox
 technology_group = eastern
-historical_rival = TUR
+historical_rival = HUN
 capital = 151 # Constantinople
 fixed_capital = 151 # Cannot move capital away from this province & no power cost to move to it
-
+add_estate_loyalty = {
+	estate = estate_nobles
+	loyalty = -20
+}
+add_estate_loyalty = {
+	estate = estate_burghers
+	loyalty = -20
+}
+add_estate_loyalty = {
+	estate = estate_church
+	loyalty = -20
+}
 1391.2.16 = {
-	mashriq_region = {
+	persia_superregion = {
 		discover_country = BYZ
 	}
 }

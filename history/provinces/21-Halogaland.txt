@@ -1,7 +1,7 @@
 #Hålogaland, incl. Steig, Vågan, Trondenes, Andenes, Alstahaug
 owner = INN
 controller = INN
-culture = norwegian
+culture = eastern_inuit
 religion = totemism
 base_tax = 2
 base_production = 2

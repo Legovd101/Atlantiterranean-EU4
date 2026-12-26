@@ -476,6 +476,8 @@ THU_3 = {
 		position = 1
 		trigger = {
 			army_size_percentage = 1.0
+			stability = 2
+			manpower_percentage = 0.8
 		}
 		effect = {
 			france_region = { add_core = ROOT }
@@ -485,7 +487,7 @@ THU_3 = {
 			add_casus_belli = {
 				type = cb_vassalize_mission
 				target = ADU
-				months = 300
+				months = 1200
 			}
 		}
 	}
@@ -552,6 +554,7 @@ THU_3 = {
 				province_id = 1872
 				province_id = 4711
 				province_id = 2955
+				province_id = 2957
 				province_id = 64
 				province_id = 4709
 			}
@@ -567,6 +570,7 @@ THU_3 = {
 			1872 = { has_building = road_network }
 			4711 = { has_building = road_network }
 			2955 = { has_building = road_network }
+			2957 = { has_building = road_network }
 			64 = { has_building = road_network }
 			4709 = { has_building = road_network }
 		}
@@ -584,6 +588,7 @@ THU_3 = {
 						province_id = 1872
 						province_id = 4711
 						province_id = 2955
+						province_id = 2957
 						province_id = 64
 						province_id = 4709
 					}

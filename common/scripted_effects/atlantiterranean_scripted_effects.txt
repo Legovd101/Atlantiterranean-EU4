@@ -169,3 +169,67 @@ foederatus_name_effect = {
 foederatus_dynamic_name_change_effect = {
 	# if = { limit = { tag = HUN } foederatus_name_effect = { tag = EY0 } }
 }
+
+
+BYZ_convert_to_hellenic_culture = { #It's here in case I want to add more cultures later.
+	if = {
+		limit = {
+			OR = {
+				area = aydin_area
+				area = dulkadir_area
+				area = karaman_area
+				area = cukurova_area
+				area = aydin_area
+				area = germiyan_area
+				area = aegean_archipelago_area
+			}
+		}
+		change_culture = cappadocian_greek
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = anatolia_region
+				region = crimea_region
+			}
+		}
+		change_culture = pontic_greek
+	}
+	else_if = {
+		limit = {
+			continent = africa
+		}
+		change_culture = egyptian_greek
+	}
+	else_if = {
+		limit = {
+			OR = {
+				superregion = persia_superregion
+				superregion = near_east_superregion
+			}
+		}
+		change_culture = eastern_greek
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = iberia_region
+				region = france_region
+				region = british_isles_region
+				region = low_countries_region
+				region = north_german_region
+				region = south_german_region
+			}
+		}
+		change_culture = egyptian_greek
+	}
+	else_if = {
+		limit = {
+			region = italy_region
+		}
+		change_culture = griko
+	}
+	else = {
+		change_culture = greek
+	}
+}

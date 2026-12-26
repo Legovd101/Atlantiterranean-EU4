@@ -181,6 +181,11 @@
  LIT_ADJ: "Lethuvanian"
  SWE: "Lodusija"
  SWE_ADJ: "Lodusian"
+ MKD: "Makedón"
+ MKD_ADJ: "Macedonian"
+ GRE: "Graíkia"
+ GRE_ADJ: "Magna Graecian"
+
 
 # Country Renames
  BAZYLIJA_RYMISKIE: "Bazylija Rymiskie"
