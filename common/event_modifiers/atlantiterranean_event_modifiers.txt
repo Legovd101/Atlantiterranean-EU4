@@ -24,20 +24,32 @@ decree_of_isef = {
 decree_of_ihaha = {
 	num_accepted_cultures = 1
 	culture_conversion_cost = -0.15
+	reform_progress_growth = 0.5
 }
 
 decree_of_wunka = {
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
+	reform_progress_growth = 0.5
 }
 
 izemian_decrees = {
-	reform_progress_growth = 0.5
+	reform_progress_growth = 1.5
 	num_accepted_cultures = 1
 	culture_conversion_cost = -0.15
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
 }
+
+unification_of_iberia = {
+	global_autonomy = -0.05
+	stability_cost_modifier = 0.05
+}
+
+unification_of_africa = {
+	global_unrest = -8
+}
+
 
 # Leska
 byzantine_model_adopted = {

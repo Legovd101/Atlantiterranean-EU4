@@ -26,6 +26,9 @@ country_event = {
 		custom_tooltip = maghrebo_tuareg_tt
 		hidden_effect = {
 			every_owned_province = {
+				limit = {
+					culture = tuareg
+				}
 				change_culture = maghrebo_tuareg
 			}
 			change_primary_culture = maghrebo_tuareg
@@ -40,6 +43,9 @@ country_event = {
 		custom_tooltip = romano_tuareg_tt
 		hidden_effect = {
 			every_owned_province = {
+				limit = {
+					culture = tuareg
+				}
 				change_culture = romano_tuareg
 			}
 			change_primary_culture = romano_tuareg

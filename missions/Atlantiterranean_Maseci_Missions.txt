@@ -19,21 +19,27 @@ MOR_1 = {
 			NOT = { num_of_times_improved = 1 }
 		}
 		trigger = {
-			all_owned_province = {
-				if = {
-					limit = { culture = tuareg }
-					num_of_times_improved = 1
+			custom_trigger_tooltip = {
+				tooltip = "Every owned §YTuareg§! province must have been developed at least once"
+				all_owned_province = {
+					if = {
+						limit = { culture = MOR }
+						num_of_times_improved = 1
+					}
 				}
 			}
+			religious_unity = 0.9
 			num_of_owned_provinces_with = {
-				value = 3
+				value = 5
 				has_tax_building_trigger = yes
 			}
+			government_reform_progress = 50
 		}
 		effect = {
+			change_government_reform_progress = -50
 			add_country_modifier = {
 				name = decree_of_ihaha
-				duration = 1
+				duration = -1
 			}
 			add_accepted_culture_or_dip_power = {
 				culture = moroccan
@@ -48,11 +54,27 @@ MOR_1 = {
 		trigger = {
 			estate_loyalty = {
 				estate = estate_nobles
-				loyalty = 70
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_burghers
+				loyalty = 60
+			}
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 60
 			}
 			estate_influence = {
 				estate = estate_nobles
-				influence = 50
+				influence = 40
+			}
+			estate_influence = {
+				estate = estate_church
+				influence = 40
+			}
+			estate_influence = {
+				estate = estate_burghers
+				influence = 40
 			}
 		}
 		effect = {
@@ -60,7 +82,7 @@ MOR_1 = {
 				amount = 10
 				type = manpower
 				limit = "
-					culture = tuareg
+					culture = MOR
 				"
 			}
 		}
@@ -83,13 +105,17 @@ MOR_2 = {
 		icon = mission_book_of_royal_degrees
 		position = 1
 		trigger = {
-			government_reform_progress = 100
+			has_mil_advisor = yes
+			has_dip_advisor = yes
+			has_adm_advisor = yes
+			is_in_deficit = no
+			government_reform_progress = 50
 		}
 		effect = {
-			change_government_reform_progress = -100
+			change_government_reform_progress = -50
 			add_country_modifier = {
 				name = decree_of_isef
-				duration = 1
+				duration = -1
 			}
 		}
 	}
@@ -100,6 +126,9 @@ MOR_2 = {
 		position = 2
 		trigger = {
 			reform_level = 2
+			stability = 1
+			owns = 1751
+			is_core = 1751
 		}
 		effect = {
 			change_government = monarchy
@@ -114,6 +143,12 @@ MOR_2 = {
 					duration = -1
 				}
 			}
+			1751 = {
+				add_institution_embracement = {
+					which = renaissance
+					value = 50
+				}
+			}
 		}
 	}
 
@@ -125,7 +160,7 @@ MOR_2 = {
 		}
 		effect = {
 			every_owned_province = {
-				limit = { culture = tuareg }
+				limit = { OR = { culture = tuareg culture = maghrebo_tuareg culture = romano_tuareg } }
 				add_base_manpower = 1
 				add_base_production = 1
 				add_base_tax = 1
@@ -151,14 +186,17 @@ MOR_3 = {
 		position = 1
 		trigger = {
 			num_of_owned_provinces_with = {
-				value = 3
+				value = 5
 				has_trade_building_trigger = yes
+				development = 15
 			}
+			government_reform_progress = 50
 		}
 		effect = {
+			change_government_reform_progress = -50
 			add_country_modifier = {
 				name = decree_of_wunka
-				duration = 1
+				duration = -1
 			}
 			add_years_of_income = 3
 		}
@@ -170,6 +208,7 @@ MOR_3 = {
 		required_missions = { MOR_decree_of_wunka }
 		trigger = {
 			dip_tech = 5
+			has_institution = renaissance
 		}
 		effect = {
 			country_event = {
@@ -207,6 +246,10 @@ MOR_4 = {
 		}
 		effect = {
 			give_claims = { region = sahel_region }
+			add_country_modifier = {
+				name = unification_of_africa
+				duration = -1
+			}
 		}
 	}
 
@@ -302,7 +345,7 @@ MOR_5 = {
 			1751 = {
 				add_or_upgrade_tax_building = yes
 				upgrade_tax_building = yes
-				change_culture = tuareg
+				change_culture = MOR
 			}
 			set_capital = 1751
 			give_claims = { region = iberia_region }
@@ -325,6 +368,10 @@ MOR_5 = {
 		}
 		effect = {
 			give_claims = { region = france_region }
+			add_country_modifier = {
+				name = unification_of_iberia
+				duration = -1
+			}
 		}
 	}
 
