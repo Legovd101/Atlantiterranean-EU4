@@ -1,0 +1,107 @@
+# RULES
+# -um/im/ym -> -om
+# -baal -> -bel
+# -qart -> -karto
+# -iq -> -ika
+# ya -> he
+# wa -> ha
+# q -> k
+# u -> o
+# sh -> z
+# Format: ID = { "Province" "Capital" } # Origin
+
+## IBERIA
+
+# Callize/Galicia
+206 = { "Hemkarto" "Hemkarto" } # Yamqart
+4554 = { "Loga" "Loga" } # Lugu
+4555 = { "Kaliza" "Kaliza" } # Galashiya
+4558 = { "Arem" "Arem" } # Araim
+231 = { "Nomel" "Nomel" } # Namal
+
+# Israyil Heraklesh/Beieras
+232 = { "Barakom" "Barakom" } # Baraqmasha
+228 = { "Lozetana" "Lozetana" } # Loushitanyya
+4556 = { "Tordola" "Tordola" } # Turdollora
+1851 = { "Iserel" "Iserel" } # Israil
+
+# Lucitania/León
+216 = { "Helemantiko" "Helemantiko" } # Helmantike
+4553 = { "Hakaza" "Hakaza" } # Waqasha
+4788 = { "Hadel" "Hadel" } # Wadal
+
+# Astarte/Asturias
+4552 = { "Palazo" "Palazo" } # Palashim
+1745 = { "Atzardakarto" "Atzardakarto" } # Astarteqart
+208 = { "Loma" "Loma" } # Liyyum
+207 = { "Astor" "Astor" } # Asatur
+1746 = { "Tormodika" "Tormodika" } # Turmodiq
+
+# South Aquitaine/Basque Country
+2989 = { "Beren" "Beren" } # Beranya
+210 = { "Oskoina" "Oskoina" } # Wascumya
+209 = { "Hartolom" "Hartolom" } # Wartulim
+
+# Vettony/South Castile
+4551 = { "Abel" "Abel" } # Abbal
+4789 = { "Zakab" "Zakab" } # Shaqab
+215 = { "Olayo" "Olayo" } # Wallayudd
+217 = { "Mader" "Mader" } # Madar
+2755 = { "Sora" "Sora" } # Surrya
+
+# Ulis Abbo/Alentejo
+227 = { "Lizobom" "Lizobom" } # Ulish Abbum
+4787 = { "Rebato" "Rebato" } # Rabat
+4150 = { "Ebrita" "Ebrita" } # Ivrit
+
+# Baya/Beja
+229 = { "Konoma" "Konoma" } # Qunuyum
+230 = { "Bai" "Bai" } # Bayya
+218 = { "Tordolesa" "Tordolesa" } # Turudilya
+4548 = { "Honobel" "Honobel" } # Unubaal
+
+# Tiletta/Toledo
+1747 = { "Karez" "Karez" } # Qarash
+219 = { "Telet" "Telet" } # Tiletta
+2754 = { "Oretanom" "Oretanom" } # Uretanya
+2751 = { "Edetom" "Edetom" } # Adatan
+
+# Hisbaal/Lower Andalusia
+1749 = { "Kader" "Kader" } # Qarash
+224 = { "Hezbel" "Hezbel" } # Hisbaal
+225 = { "Kartobon" "Kartobon" } # Qartubon
+1748 = { "Hana" "Hana" } # Hayyan
+
+# Malakah/Lower Andalusia
+4546 = { "Maleka" "Maleka" } # Malakah
+223 = { "Seza" "Seza" } # Sexi
+226 = { "Tordotanom" "Tordotanom" } # Turdetaniya
+
+# Faraqa Hadasht/Cartagena
+1750 = { "Iber" "Iber" } # Ivria
+222 = { "Bera" "Bera" } # Baria
+221 = { "Hemlekarto" "Hemlekarto" } # Himilqart
+4547 = { "Abazi" "Abazi" } # A Bashim
+
+# Intibilya/Valencia
+4549 = { "Dena" "Dena" } # Diana
+220 = { "Tibelom" "Tibelom" } # Intibilya
+4550 = { "Hebira" "Hebira" } # Ivriya
+
+# Ebro/Aragon
+211 = { "Elergetom" "Elergetom" } # Illyrget
+214 = { "Lirekom" "Lirekom" } # Illyreqam
+2990 = { "Terel" "Terel" } # Tarayul
+4557 = { "Hazetom" "Hazetom" } # Yashetam
+
+# Baraq/Catalonia
+2987 = { "Azetana" "Azetana" } # Ashetam
+2988 = { "Eboro" "Eboro" } # Ybro
+213 = { "Bakarto" "Bakarto" } # Baraqart
+197 = { "Maborikom" "Maborikom" } # Imporiyum
+212 = { "Himada" "Himada" } # Imdiyet
+
+# Gymnesia/Baleares
+4560 = { "Ebiz" "Ebiz" } # Ivissa
+333 = { "Balara" "Balara" } # Ybro
+4559 = { "Mahorikom" "Mahorikom" } # Mayu

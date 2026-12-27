@@ -103,9 +103,94 @@
 
 ## IBERIA
 
-# North Morocco
-# 334 = { "Tingi" "Tingi" } # Tangiers
-# 335 = { "Flabya" "Flabya" } # Melilla
-# 1751 = { "Septu" "Septu" } # Sebta
-# 4563 = { "Salla" "Salla" } # Sale
-# 4561 = { "Teteu" "Teteu" } # Tamouda
+# Aragon
+211 = { "Yaka" "Yaka" } # Iacca
+214 = { "Kesáragus" "Kesáragus" } # Zaragoza
+2990 = { "Turaso" "Turaso" } # Turiasso
+4557 = { "Lerída" "Lerída" } # Ilerda
+
+# Catalonia
+197 = { "Arúskin" "Arúskin" } # Roussillon
+212 = { "Gerúnda" "Gerúnda" } # Girona
+213 = { "Barken" "Barken" } # Barcelona
+2987 = { "Aísu" "Aísu" } # Aeso Villa
+2988 = { "Rákon" "Rákon" } # Tarragona
+
+# Valencia
+220 = { "Ballantya" "Ballantya" } # València
+1750 = { "Alukéntu" "Alukéntu" } # Alicante
+4549 = { "Sétabi" "Sétabi" } # Xativa
+4550 = { "Saguntu" "Saguntu" } # Saguntum
+
+# Lower Andalucia
+224 = { "Sebálli" "Sebálli" } # Hispalis
+225 = { "Kordú" "Kordú" } # Córdoba
+1748 = { "Stíga" "Stíga" } # Astigi/Ecija
+1749 = { "Kades" "Kades" } # Cadiz
+4548 = { "Nuba" "Nuba" } # Huelva
+
+# Upper Andalucia
+222 = { "Urki" "Urki" } # Urci/Almería
+223 = { "Liberya" "Liberya" } # Illiberis
+226 = { "Mones Kalp" "Mones Kalp" } # Mons Calpe/Gibraltar
+4546 = { "Maláka" "Maláka" } # Malaga
+
+# South Castille
+217 = { "Matorídu" "Matorídu" } # Magetoritum/Madrid
+2755 = { "Orya" "Orya" } # Soria
+4551 = { "Bíla" "Bíla" } # Avila
+4789 = { "Askobrík" "Askobrík" } # Segovia
+
+# Toledo
+219 = { "Dulítu" "Dulítu" } # Toledo
+221 = { "Kartagúnu" "Kartagúnu" } # Carthago Nova/Cartagena
+2751 = { "Balárya" "Balárya" } # Valeria
+2754 = { "Akúnsabúra" "Akúnsabúra" } # Consabura/Consuegra
+4547 = { "Libisa" "Libisa" } # Libisoba
+
+# North Castille
+1745 = { "Yulobrík" "Yulobrík" } # Iuliobriga
+4552 = { "Pallantya" "Pallantya" } # Palencia
+1746 = { "Kurúnya" "Kurúnya" } # Burgos
+215 = { "Biribéska" "Biribéska" } # Virovesca/Briviesca
+
+# Leon
+208 = { "Léyo" "Léyo" } # León
+216 = { "Salamántika" "Salamántika" } # Salamanca
+4553 = { "Keledúr" "Keledúr" } # Ocelo Duri/Zamora
+207 = { "Géya" "Géya" } # Gigia/Gijón
+
+# Galicia
+206 = { "Brikántu" "Brikántu" } # Brigantium/A Coruña
+4554 = { "Lúkus" "Lúkus" } # Lugo
+4555 = { "Bikáspa" "Bikáspa" } # Vigo
+4558 = { "Akéflya" "Akéflya" } # Aquae Flaviae
+
+# Vasconia
+209 = { "Flabiríka" "Flabiríka" } # Flaviobriga
+210 = { "Pompélo" "Pompélo" } # Pompaelo/Pamplona
+2989 = { "Kellagúre" "Kellagúre" } # Calagurris/Calahorra
+
+# Extremadura
+4788 = { "Kápra" "Kápra" } # Capera/Cáparra
+218 = { "Amérita" "Amérita" } # Emerita Augusta/Mérida
+1747 = { "Norbakés" "Norbakés" } # Caceres
+
+# Beiras
+231 = { "Portuskále" "Portuskále" } # Porto
+232 = { "Brikánta" "Brikánta" } # Bragança
+228 = { "Kubríka" "Kubríka" } # Conimbriga/Coimbra
+1851 = { "Askálla" "Askálla" } # Scallabis
+4556 = { "Tallabrík" "Tallabrík" } # Talabriga
+
+# Alentejo
+227 = { "Ulísbu" "Ulísbu" } # Lisboa
+229 = { "Pakyúla" "Pakyúla" } # Beja
+230 = { "Súnoba" "Súnoba" } # Ossonoba
+4150 = { "Ibúra" "Ibúra" } # Évora
+4787 = { "Salakya" "Salakya" } # Salacia
+
+# Baleares
+333 = { "Lemayora" "Palma" } # Mallorca/"The Larger", Palma
+4559 = { "Leminúra" "Mékon" } # Minorca/"The Smaller", Maó
+4560 = { "Pitúsé" "Bíza" } # Pityuses, Ibiza
