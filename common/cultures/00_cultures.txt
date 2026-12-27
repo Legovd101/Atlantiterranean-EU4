@@ -9802,6 +9802,22 @@ hesperic = {
 			Kafotaia Amtaku Baia Madinia
 		}
 	}
+
+	cathemian = {
+		primary = CTH
+		dynasty_names = {
+			Pawitanius Roteccus Appamattus Pamunkius Mattaponius Chiskiacus Kecotanus Iotanundus Rapayanus Moratacundus 
+			Ianoacus Paspechus Quiocus Warraskoya Nansemonda
+		}
+		male_names = {
+			Debdawonus Okiawampus Kiptoecus Opetiancanus Nectowancus Totopotomus Nemattanus 
+			Parachuntus Pochinus Opitiapanus Catatus Asiaquidus Taucus Tomocomus
+		}
+		female_names = {
+			Cocoesca Poachonta Amonuta Nandua
+		}
+	}
+
 }
 
 veridian = {
@@ -9886,6 +9902,21 @@ veridian = {
 			Callimachi Ghica Cantacuzino Cantemiresti Racovita Caradja Sturdza 
 			Conachi Soutzos Golescu Vacarescu Mavrocordatos Craiovesti Hâjdau
 			Kogalniceanu Movilesti
+		}
+	}
+	
+	veridian_culture = {
+		primary = VNZ
+		dynasty_names = {
+			Agazucuz Zoatsa Zipacun Kankamuz Iraca Onzaga Vatsuri Vaman Vaskar Vapalko Tunduma Zipata Bubanza Zaboya 
+			Tenza Tibirita Dutsama Paipa Kerinza Tibana Tiarala Toca
+		}
+		male_names = {
+			Meicuchuca Saguamanchica Nemequene Tisquesusa Sagpipa Michua Quemuenchatocha Aquiminzaque Ah Can 
+			Cuxininegua Uzathama Tibacuy Guecha Mico-Chuco Aquimin Tomagata Tutazúa Cuba
+		}
+		female_names = {
+			Chia China Axomamma Cavillaca Kantuta Nina Ana Maiara
 		}
 	}
 }

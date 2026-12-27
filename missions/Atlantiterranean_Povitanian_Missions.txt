@@ -11,43 +11,6 @@ POW_1 = {
 		}
 	}
 
-	POW_cultural_center = {
-		icon = a_real_roman_empire
-		position = 2
-		required_missions = { POW_develop_gidovium POW_limes_hesperiensis }
-		provinces_to_highlight = {
-			is_capital_of = ROOT
-		}
-		trigger = {
-			capital_scope = {
-				has_tax_building_trigger = yes
-				has_production_building_trigger = yes
-			}
-		}
-		effect = {
-			custom_tooltip = POW_cultural_conversion_tt
-			set_country_flag = POW_cultural_conversions
-			936 = { change_culture = cherokee }
-			933 = { change_culture = cherokee }
-			2541 = { change_culture = cherokee }
-			remove_government_reform = povitanian_beauraucracy_reform
-			add_government_reform = povitanian_beauraucracy_reform
-		}
-	}
-}
-
-POW_2 = {
-	slot = 2
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = {
-		OR = {
-			tag = POW
-			was_tag = POW
-		}
-	}
-
 	POW_limes_hesperiensis = {
 		icon = mission_expand_great_wall
 		position = 1
@@ -222,8 +185,8 @@ POW_2 = {
 	}
 }
 
-POW_3 = {
-	slot = 3
+POW_2 = {
+	slot = 2
 	generic = no
 	ai = yes
 	has_country_shield = yes
@@ -251,57 +214,33 @@ POW_3 = {
 		}
 	}
 
-	POW_iberian_invasion = {
-		icon = hispaniae
-		position = 4
-		required_missions = { POW_national_navy }
+	POW_cultural_center = {
+		icon = a_real_roman_empire
+		position = 2
+		required_missions = { POW_develop_gidovium POW_limes_hesperiensis }
 		provinces_to_highlight = {
-			region = iberia_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			is_capital_of = ROOT
 		}
 		trigger = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = iberia_region
-				value = 40 #out of 62
+			capital_scope = {
+				has_tax_building_trigger = yes
+				has_production_building_trigger = yes
 			}
 		}
 		effect = {
-			custom_tooltip = POW_cultural_conversion_spreads_to_iberia_tt
-			add_accepted_culture_or_dip_power = { culture = castillian }
-			add_casus_belli = {
-				type = cb_annex
-				target = MOR
-			}
-		}
-	}
-
-	POW_avenge_claudiopolis = {
-		icon = mission_moroccan_ports
-		position = 5
-		provinces_to_highlight = {
-			owned_by = MOR
-		}
-		required_missions = { POW_iberian_invasion }
-		trigger = {
-			NOT = { exists = MOR }
-		}
-		effect = {
-			custom_tooltip = POW_will_gain_cores_tt
-			hidden_effect = {
-				every_province = {
-					limit = {
-						is_core = MOR
-					}
-					remove_core = MOR
-					add_core = ROOT
-				}
-			}
+			custom_tooltip = POW_cultural_conversion_tt
+			set_country_flag = POW_cultural_conversions
+			936 = { change_culture = cherokee }
+			933 = { change_culture = cherokee }
+			2541 = { change_culture = cherokee }
+			remove_government_reform = povitanian_beauraucracy_reform
+			add_government_reform = povitanian_plutocracy_reform
 		}
 	}
 }
 
-POW_4 = {
-	slot = 4
+POW_3 = {
+	slot = 3
 	generic = no
 	ai = yes
 	has_country_shield = yes
@@ -351,10 +290,31 @@ POW_4 = {
 			give_claims = { region = france_region }
 		}
 	}
+
+	POW_regain_gallia = {
+		icon = italia_transalpina
+		position = 5
+		required_missions = { POW_recover_brasenica POW_iberian_invasion }
+		provinces_to_highlight = {
+			region = france_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region
+				value = 40 #out of 66
+			}
+		}
+		effect = {
+			custom_tooltip = POW_cultural_conversion_spreads_to_gallia_tt
+			add_accepted_culture_or_dip_power = { culture = gallian }
+			give_claims = { region = italy_region }
+		}
+	}
 }
 
-POW_5 = {
-	slot = 5
+POW_4 = {
+	slot = 4
 	generic = no
 	ai = yes
 	has_country_shield = yes
@@ -399,6 +359,7 @@ POW_5 = {
 		effect = {
 			give_claims = { region = mississippi_region }
 			give_claims = { region = rio_grande_region }
+			give_claims = { region = mexico_region }
 		}
 	}
 
@@ -419,24 +380,199 @@ POW_5 = {
 		}
 	}
 
-	POW_regain_gallia = {
-		icon = italia_transalpina
-		position = 5
-		required_missions = { POW_recover_brasenica POW_national_navy }
+	POW_iberian_invasion = {
+		icon = hispaniae
+		position = 4
+		required_missions = { POW_national_navy }
 		provinces_to_highlight = {
-			region = france_region
+			region = iberia_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = france_region
-				value = 40 #out of 66
+				region = iberia_region
+				value = 40 #out of 62
 			}
 		}
 		effect = {
-			custom_tooltip = POW_cultural_conversion_spreads_to_gallia_tt
-			add_accepted_culture_or_dip_power = { culture = gallian }
-			give_claims = { region = italy_region }
+			custom_tooltip = POW_cultural_conversion_spreads_to_iberia_tt
+			add_accepted_culture_or_dip_power = { culture = castillian }
+			add_casus_belli = {
+				type = cb_annex
+				target = MOR
+				months = 240
+			}
+		}
+	}
+
+	POW_avenge_claudiopolis = {
+		icon = mission_moroccan_ports
+		position = 5
+		provinces_to_highlight = {
+			owned_by = MOR
+		}
+		required_missions = { POW_iberian_invasion }
+		trigger = {
+			NOT = { exists = MOR }
+		}
+		effect = {
+			custom_tooltip = POW_will_gain_cores_tt
+			hidden_effect = {
+				every_province = {
+					limit = {
+						is_core = MOR
+					}
+					remove_core = MOR
+					add_core = ROOT
+				}
+			}
+		}
+	}
+}
+
+POW_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = POW
+			was_tag = POW
+		}
+	}
+
+	POW_reclaim_coast = {
+		icon = mission_northumberland_coast
+		position = 3
+		required_missions = { POW_neuter_nunii }
+		provinces_to_highlight = {
+			OR = {
+				region = mississippi_region
+				region = rio_grande_region
+				region = mexico_region
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 70
+				OR = {
+					region = mississippi_region
+					region = rio_grande_region
+					region = mexico_region
+				} #out of 136
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				OR = {
+					region = mississippi_region
+					region = rio_grande_region
+					region = mexico_region
+				} #out of 136
+				development = 15
+				has_dock_building_trigger = yes
+				has_shipyard_building_trigger = yes
+			}
+		}
+		effect = {
+			custom_tooltip = "§YRomance§! culture will begin to spread through §YCentral Hesperia§!"
+			give_claims = { region = central_america_region }
+			give_claims = { region = carribeans_region }
+		}
+	}
+
+	POW_taenona = {
+		icon = mission_colonize_the_caribbean
+		position = 4
+		required_missions = { POW_reclaim_coast POW_national_navy }
+		provinces_to_highlight = {
+			OR = {
+				region = carribeans_region
+				region = central_america_region
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			carribeans_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			central_america_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				OR = {
+					region = carribeans_region
+					region = central_america_region
+				}
+				development = 15
+				has_dock_building_trigger = yes
+				has_shipyard_building_trigger = yes
+			}
+		}
+		effect = {
+			custom_tooltip = "§YRomance§! culture will begin to spread through §YMoscitia Magna§! and §YTaenona§!"
+			give_claims = { region = colombia_region }
+			give_claims = { region = guinea_region }
+		}
+	}
+
+	POW_last_punic_war = {
+		icon = mission_jungle
+		position = 5
+		required_missions = { POW_taenona }
+		provinces_to_highlight = {
+			OR = {
+				region = colombia_region
+				region = guinea_region
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			colombia_region = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					is_empty = yes
+				}
+			}
+			guinea_region = {
+				type = all
+				OR = {
+					country_or_non_sovereign_subject_holds = ROOT
+					is_empty = yes
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				OR = {
+					region = colombia_region
+					region = guinea_region
+				}
+				development = 15
+				has_dock_building_trigger = yes
+				has_shipyard_building_trigger = yes
+			}
+		}
+		effect = {
+			colombia_region = {
+				add_core = VEN
+				cede_province = VEN
+			}
+			guinea_region = {
+				add_core = VEN
+				cede_province = VEN
+			}
+			create_subject = {
+				subject_type = provincia
+				who = VEN
+			}
+			custom_tooltip = "§YRomance§! culture will begin to spread through §YVeridia§!"
+			give_claims = { region = upper_peru_region }
+			give_claims = { region = peru_region }
 		}
 	}
 }

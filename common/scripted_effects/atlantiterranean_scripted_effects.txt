@@ -7,6 +7,13 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 				area = american_georgia_area
 				area = upper_american_georgia_area
 				area = alabama_area
+				area = great_valley_area
+				area = west_florida_area
+				area = mississippi_area
+				area = choctaw_area
+				area = kentucky_area
+				area = western_kentucky_area
+				area = appalachia_area
 			}
 		}
 		change_culture = cherokee
@@ -24,11 +31,12 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 	else_if = {
 		limit = {
 			OR = {
+				region = rio_grande_region
+				region = great_plains_region
 				area = lower_louisiana_area
-				area = texas_area
-				area = texas_plains_area
-				area = coastal_prarie_area
-				area = rio_grande_area
+				area = mississippi_plain_area
+				area = ozarks_area
+				area = upper_louisiana_area
 			}
 		}
 		change_culture = avian
@@ -41,9 +49,60 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 	}
 	else_if = {
 		limit = {
+			OR = {
+				region = mexico_region
+				area = chiapas_area
+				area = campeche_area
+				area = yucatan_area
+				area = east_yucatan_area
+				area = guatemala_lowlands_area
+				area = guatemala_area
+				area = honduras_area
+			}
+		}
+		change_culture = novacan
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = central_america_region
+				area = panama_area
+				area = popayan_area
+				area = coquivacoa_area
+				area = cordillera_occidental_area
+			}
+		}
+		change_culture = pompeian
+	}
+	else_if = {
+		limit = {
+			OR = {
+				area = venezuela_area
+				area = eastern_llanos
+				area = guyana_area
+				area = suriname_area
+				region = guinea_region
+			}
+		}
+		change_culture = bifurcanian
+	}
+	else_if = {
+		limit = {
+			region = colombia_region
+		}
+		change_culture = veridian_culture
+	}
+	else_if = {
+		limit = {
 			region = canada_region
 		}
 		change_culture = brasenican
+	}
+	else_if = {
+		limit = {
+			region = great_lakes_region
+		}
+		change_culture = cathemian
 	}
 	else_if = {
 		limit = {
