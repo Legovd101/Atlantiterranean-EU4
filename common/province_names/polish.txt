@@ -230,7 +230,7 @@
 4310 = "Tabricsza" 
 4311 = "Anatoly"
 4312 = "Dorylaskie"
-4312 = "Gangrawa"
+4313 = "Gangrawa"
 4314 = "Justinija"
 4315 = "Ewodoksija"
 4700 = "Leczawa"
