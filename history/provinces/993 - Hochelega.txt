@@ -2,7 +2,7 @@
 owner = QUE
 controller = QUE
 is_city = yes
-culture = laurentian
+culture = brasenican
 religion = totemism
 capital = "Hochelega"
 trade_goods = fur

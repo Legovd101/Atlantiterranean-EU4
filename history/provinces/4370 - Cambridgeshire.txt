@@ -2,8 +2,8 @@
 #Includes Cambridgeshire+Huntingdonshire+Bedfordshire
 owner = WLS
 controller = WLS
-culture = brasenican
-religion = sol_invictus
+culture = welsh
+religion = briton_pagan
 base_tax = 3
 base_production = 3
 trade_goods = cloth

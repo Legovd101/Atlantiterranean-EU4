@@ -1,5 +1,5 @@
 #997 - Labrador
-culture = brasenican
+culture = welsh
 religion = sol_invictus
 capital = "Labrador"
 trade_goods = unknown

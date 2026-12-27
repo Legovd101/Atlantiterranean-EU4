@@ -1,7 +1,7 @@
 #4366 - Montgomery + Radnor
 owner = QUE
 controller = QUE
-culture = welsh
+culture = innu
 religion = sol_invictus
 base_tax = 3
 base_production = 7

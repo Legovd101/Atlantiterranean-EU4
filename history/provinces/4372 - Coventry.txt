@@ -3,7 +3,7 @@
 #Coal
 owner = WLS
 controller = WLS
-culture = brasenican
+culture = welsh
 religion = sol_invictus
 base_tax = 8
 base_production = 6
