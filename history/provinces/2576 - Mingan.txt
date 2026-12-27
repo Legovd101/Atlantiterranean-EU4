@@ -1,6 +1,6 @@
 # No previous file for Mingan
-culture = brasenican
-religion = sol_invictus
+culture = welsh
+religion = briton_pagan
 capital = "Mingan"
 trade_goods = unknown
 base_tax = 5
