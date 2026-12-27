@@ -1,0 +1,12 @@
+bookmark = {
+	name = "LECH_GREK_RUS"
+	desc = "LECH_GREK_RUS_DESC"
+	date = 1444.11.11
+	
+	center = 151
+	default = yes
+	
+	country = BYZ
+	country = POL
+	country = NOV
+}
