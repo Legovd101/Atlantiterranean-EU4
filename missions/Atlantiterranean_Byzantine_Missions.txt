@@ -487,8 +487,8 @@ BYZ_4_1 = {
 				who = NOV
 			}
 			hidden_effect = {
-				POL = { foederatus_effect = yes }
-				NOV = { foederatus_effect = yes }
+				POL = { foederatus_effect = { tag = POL } }
+				NOV = { foederatus_effect = { tag = NOV } }
 			}
 		}
 	}

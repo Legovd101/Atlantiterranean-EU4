@@ -215,7 +215,14 @@ foederatus_effect = {
 			change_primary_culture = ROOT
 		}
 	}
-	change_country_color = { color = { 73 67 102 } }
+	if = {
+		limit = { is_subject_of = BYZ }
+		change_country_color = { color = { 149 84 120 } }
+	}
+	else_if = {
+		limit = { is_subject_of = MKD }
+		change_country_color = { color = { 83 87 139 } }
+	}
 	set_country_flag = is_$tag$_flag
 }
 

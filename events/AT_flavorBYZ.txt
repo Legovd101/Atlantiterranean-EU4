@@ -79,6 +79,12 @@ country_event = {
 		name = AT_flavor_BYZ.4.a
 		set_country_flag = alexander_larp
 		remove_country_modifier = ruler_in_coma
+		every_subject_country = {
+			limit = { is_foederatus_trigger = yes }
+			change_country_color = {
+				color = { 83 87 139 }
+			}
+		}
 		change_tag = MKD
 		set_capital = 148
 		define_ruler = {
