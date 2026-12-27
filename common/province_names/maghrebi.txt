@@ -13,7 +13,7 @@
 # North Morocco
 334 = { "Tingi" "Tingi" } # Tangiers
 335 = { "Flabya" "Flabya" } # Melilla
-1751 = { "Septu" "Septu" } # Sebta
+1751 = { "Kladyopolis" "Kladyopolis" } # Sebta
 4563 = { "Salla" "Salla" } # Sale
 4561 = { "Teteu" "Teteu" } # Tamouda
 
