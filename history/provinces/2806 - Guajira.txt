@@ -2,7 +2,7 @@
 latent_trade_goods = { 
 	coal 
 }
-culture = carthaginian
+culture = veridian_culture
 discovered_by = south_american
 religion = canaanite
 capital = "Guajira"

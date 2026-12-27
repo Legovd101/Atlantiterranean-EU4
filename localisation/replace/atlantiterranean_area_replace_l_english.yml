@@ -131,7 +131,7 @@
  east_yucatan_area: "Vamiliana"
  east_yucatan_area_name: "Vamiliana"
  east_yucatan_area_adj: "Vamilian"
- guatemala_lowlands_area: "Belitsia" # Mayan "bel Itza" for "the way to Itza"
+ guatemala_lowlands_area: "Belitsia" # Mayan 'bel Itza' for 'the way to Itza'
  guatemala_lowlands_area_name: "Belitsia"
  guatemala_lowlands_area_adj: "Belitsian"
  guatemala_area: "Quallimia" # Cuatli tree
@@ -146,7 +146,7 @@
  costa_rica_area: "Beribia" # Bribri people
  costa_rica_area_name: "Beribia"
  costa_rica_area_adj: "Beribian"
- panama_area: "Vagnecia" # Guna "wagneg" for "city"
+ panama_area: "Vagnecia" # Guna 'wagneg' for 'city' 
  panama_area_name: "Vagnecia"
  panama_area_adj: "Vagnecian"
  popayan_area: "Caucasiana" # Caucas

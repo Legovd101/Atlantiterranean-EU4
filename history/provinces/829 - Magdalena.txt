@@ -1,5 +1,5 @@
 #829 - Magdalena
-culture = muisca
+culture = veridian_culture
 owner = VNZ
 controller = VNZ
 is_city = yes
