@@ -17,3 +17,4 @@ discovered_by = north_american
 extra_cost = 16
 center_of_trade = 2
 hre = yes
+discovered_by = hesperian_tech

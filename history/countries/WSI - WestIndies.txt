@@ -1,12 +1,11 @@
 government = republic
-technology_group = western
-primary_culture = moroccan #the lack of Jamaican culture is presumably an oversight by the developers
+technology_group = hesperian_tech
+primary_culture = moroccan#the lack of Jamaican culture is presumably an oversight by the developers
 religion = sol_invictus
 capital = 487
 government_rank = 1
-
-1444.1.1 = {
-	monarch = {
+1444.1.1 = { 
+	monarch = { 
 		name = "Zemu"
 		adm = 1
 		dip = 5
@@ -14,3 +13,4 @@ government_rank = 1
 		culture = moroccan
 	}
 }
+add_government_reform = 

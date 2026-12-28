@@ -16,3 +16,4 @@ discovered_by = mesoamerican
 discovered_by = mesoamerican
 discovered_by = north_american
 add_core = AZT
+discovered_by = hesperian_tech

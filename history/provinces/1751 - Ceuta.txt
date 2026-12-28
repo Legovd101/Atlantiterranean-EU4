@@ -16,4 +16,5 @@ discovered_by = ottoman
 discovered_by = eastern
 #1415.8.21 = { controller = POR add_core = POR }
 add_core = SLE
+discovered_by = hesperian_tech
 fort_15th = yes

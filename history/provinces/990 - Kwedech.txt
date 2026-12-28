@@ -1,5 +1,5 @@
 #990 - Kwedech
-culture = laurentian
+culture = brasenican
 religion = totemism
 capital = "Maisouna"
 trade_goods = unknown
@@ -14,3 +14,5 @@ is_city = no
 owner = QUE
 controller = QUE
 add_core = QUE
+discovered_by = hesperian_tech
+discovered_by = western

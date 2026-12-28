@@ -13,3 +13,4 @@ discovered_by = MAY
 discovered_by = ZAP
 discovered_by = AZT
 add_core = AZT
+discovered_by = hesperian_tech

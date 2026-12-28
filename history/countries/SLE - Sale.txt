@@ -19,6 +19,6 @@ set_estate_privilege = estate_burghers_exkousseiai_for_latins
 		adm = 2
 		dip = 5
 		mil = 6
-		culture = greek
+		culture = eastern_greek
 	}
 }

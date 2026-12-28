@@ -14,3 +14,4 @@ is_city = no
 owner = FLO
 controller = FLO
 add_core = FLO
+discovered_by = hesperian_tech

@@ -1,4 +1,4 @@
-# Baltic
+# 1.0 Baltic
 BT1 = "countries/Pekopils.txt" # Warszawa
 BT2 = "countries/Kalusa.txt" # Rawa
 BT3 = "countries/Wisana.txt" # Wizna
@@ -11,6 +11,9 @@ BT9 = "countries/Pursaja.txt" # Leczyca
 B10 = "countries/Zarapils.txt" # Sieradz/Lodz
 B11 = "countries/Kirstina.txt" # Checiny
 B12 = "countries/Tesetimir.txt" # Sandomierz
+
+# 1.1 Lech, Grek, Rus
+MKD = "countries/Makedon.txt"
 
 # Eastern Europe
 PNS = "countries/Pinsk.txt"

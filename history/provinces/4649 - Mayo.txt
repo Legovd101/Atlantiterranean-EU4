@@ -14,3 +14,4 @@ is_city = no
 add_core = YAQ
 owner = YAQ
 controller = YAQ
+discovered_by = hesperian_tech

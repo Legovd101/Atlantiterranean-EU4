@@ -5,6 +5,18 @@
 # Lappland
 # 18 Lappland - 22.12.2026 14:50:43 
 add_core = SMI
+culture = eastern_inuit
+religion = finnish_pagan
+base_tax = 1
+base_production = 1
+trade_goods = unknown
+base_manpower = 1
+native_hostileness = 1
+native_size = 3
+native_ferocity = 2
+discovered_by = eastern
+discovered_by = western
+is_city = no
 add_core = INN
 owner = INN
 controller = INN

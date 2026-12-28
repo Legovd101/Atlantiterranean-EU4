@@ -4,6 +4,7 @@
  POW_cultural_conversion_tt: "§YRomance§! cultures will begin to spread through the rest of §YPovitania§!"
  POW_limes_hesperiensis_title: "Limes Hesperiensis"
  POW_limes_hesperiensis_desc: ""
+ limes_hesperiensis_forts_tt: "All §Yhighlighted provinces§! must be within the zone of control of a friendly fort (you or your non-sovereign subjects own the province)"
  POW_restore_border_forts_title: "Restore the Border Forts"
  POW_restore_border_forts_desc: ""
  POW_cathemian_conquest_title: "Cathemian Conquest"
@@ -32,6 +33,12 @@
  POW_regain_gallia_title: "Regain Gallia"
  POW_regain_gallia_desc: ""
  POW_cultural_conversion_spreads_to_gallia_tt: "§YRomance§! culture will begin to spread through §YGallia§!"
+ POW_reclaim_coast_title: "Reclaim the Coast"
+ POW_reclaim_coast_desc: ""
+ POW_taenona_title: "Taenona"
+ POW_taenona_desc: ""
+ POW_last_punic_war_title: "The Last Punic War"
+ POW_last_punic_war_desc: ""
 
  new_rome_of_the_west: "A New Rome of the West"
  desc_new_rome_of_the_west: ""
@@ -41,5 +48,5 @@
  desc_limes_hesperiensis: ""
 
  AT_flavor_POW.1.title: "Effects of Resettlement into Barbarian Lands"
- AT_flavor_POW.1.desc: ""
+ AT_flavor_POW.1.desc: "REPLACE_ME"
  AT_flavor_POW.1.a: "Glorious Civilisation"

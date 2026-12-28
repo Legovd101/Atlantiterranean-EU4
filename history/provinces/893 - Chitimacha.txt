@@ -20,3 +20,4 @@ is_city = no
 owner = LOU
 controller = LOU
 add_core = LOU
+discovered_by = hesperian_tech

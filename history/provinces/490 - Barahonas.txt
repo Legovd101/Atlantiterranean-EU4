@@ -18,3 +18,4 @@ owner = HAT
 controller = HAT
 add_core = HAT
 discovered_by = western
+discovered_by = hesperian_tech

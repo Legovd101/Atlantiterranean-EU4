@@ -14,3 +14,6 @@ is_city = no
 add_core = WLS
 owner = WLS
 controller = WLS
+discovered_by = hesperian_tech
+discovered_by = western
+discovered_by = muslim

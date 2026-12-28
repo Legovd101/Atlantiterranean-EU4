@@ -13,3 +13,5 @@ add_core = ICE
 owner = ICE
 religion = gaelic_pagan
 controller = ICE
+discovered_by = hesperian_tech
+discovered_by = western

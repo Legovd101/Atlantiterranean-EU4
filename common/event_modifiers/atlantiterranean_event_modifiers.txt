@@ -1,7 +1,8 @@
+# Pawitania
 limes_hesperiensis = {
 	fort_level = 1
-	fort_maintenance_modifier = -0.75
-	garrison_size = 0.25
+	local_fort_maintenance_modifier = -0.75
+	local_garrison_size = 0.25
 }
 
 taming_the_untameable = {
@@ -15,6 +16,7 @@ new_rome_of_the_west = {
 	global_prosperity_growth = 0.01
 }
 
+# Masighah
 decree_of_isef = {
 	reform_progress_growth = 0.5
 }
@@ -22,17 +24,137 @@ decree_of_isef = {
 decree_of_ihaha = {
 	num_accepted_cultures = 1
 	culture_conversion_cost = -0.15
+	reform_progress_growth = 0.5
 }
 
 decree_of_wunka = {
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
+	reform_progress_growth = 0.5
 }
 
 izemian_decrees = {
-	reform_progress_growth = 0.5
+	reform_progress_growth = 1.5
 	num_accepted_cultures = 1
 	culture_conversion_cost = -0.15
 	global_manpower_modifier = 0.25
 	land_forcelimit_modifier = 0.1
+}
+
+unification_of_iberia = {
+	global_autonomy = -0.05
+	stability_cost_modifier = 0.05
+}
+
+unification_of_africa = {
+	global_unrest = -8
+}
+
+
+# Leska
+byzantine_model_adopted = {
+	infantry_fire = 1
+	cavalry_power = 0.1
+}
+
+won_race_to_byzantium = {
+	prestige_decay = -0.5
+	land_morale_constant = 0.5
+	legitimacy = 2
+}
+
+lechian_pawn = {
+	global_unrest = -10
+	years_of_nationalism = -10
+	culture_conversion_cost = -0.25
+}
+
+crown_jewel = {
+	local_development_cost_modifier = -0.25
+	local_build_cost = -0.25
+	local_prosperity_growth = 0.5
+}
+
+venetian_connections = {
+	global_foreign_trade_power = 0.15
+	diplomatic_upkeep = 1
+	diplomatic_reputation = 1
+}
+
+roman_culture = {
+	num_accepted_cultures = 3
+	promote_culture_cost = -0.2
+}
+
+dishonest_and_dishonorable = {
+	diplomatic_reputation = -1
+	diplomatic_upkeep = -2
+	reduced_liberty_desire = -20
+}
+
+magnanimous_ruler = {
+	diplomatic_reputation = 1
+	diplomatic_upkeep = 1
+}
+
+# Jugogorod
+swelled_peasant_population = {
+	global_manpower_modifier = 0.25
+	production_efficiency = 0.15
+}
+
+royal_archives = {
+	local_tax_modifier = 0.5
+	local_production_efficiency = 0.25
+	local_development_cost_modifier = -0.05
+	monthly_persian_influence = 0.05
+}
+
+collecting_great_works = {
+	prestige = 0.5
+	technology_cost = -0.15
+}
+
+iugoridian_pawn = {
+	core_decay_on_your_own = -0.5
+	years_of_nationalism = -10
+	culture_conversion_cost = -0.25
+}
+
+stolen_valour = {
+	local_development_cost_modifier = 0.1
+	culture_conversion_time = -0.25
+	culture_conversion_cost = -0.25
+}
+
+searching_byzantine_archives = {
+	country_admin_power = -1
+	country_diplomatic_power = -1
+	country_military_power = -1
+}
+
+developed_countryside = {
+	global_prosperity_growth = 0.1
+	development_cost = -0.15
+}
+
+# Thurnge
+gallian_wall = {
+	fort_level = 1
+	fort_maintenance_modifier = -0.75
+}
+
+# Byzántion/Makedón
+triumph_for_magna_graecia = {
+	naval_morale_constant = 0.5
+	leader_naval_fire = 1
+}
+
+triumph_for_asia_minor = {
+	land_morale_constant = 0.5
+	leader_land_fire = 1
+}
+
+ruler_in_coma = {
+	can_not_declare_war = yes
 }

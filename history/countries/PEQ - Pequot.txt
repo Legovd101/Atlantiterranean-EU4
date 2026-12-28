@@ -3,5 +3,5 @@ add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = sinusene
 religion = totemism
-technology_group = north_american
+technology_group = hesperian_tech
 capital = 2010# Connecticut

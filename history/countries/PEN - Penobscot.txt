@@ -4,5 +4,5 @@ add_government_reform = feudalism_reform
 government_rank = 1
 primary_culture = delaware
 religion = totemism
-technology_group = north_american
+technology_group = hesperian_tech
 capital = 965

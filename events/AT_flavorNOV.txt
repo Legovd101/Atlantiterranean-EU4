@@ -1,0 +1,78 @@
+namespace = AT_flavor_NOV
+
+country_event = { # The Search for a History that Never was
+	id = AT_flavor_NOV.1
+	title = AT_flavor_NOV.1.title
+	desc = AT_flavor_NOV.1.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	goto = capital
+		
+	option = {
+		name = AT_flavor_NOV.1.a		
+		remove_country_modifier = searching_byzantine_archives
+		custom_tooltip = have_ppl_done_nothing_of_note_tt
+		set_country_flag = finding_identity
+		mashriq_region = { discover_country = ROOT }
+		persia_region = { discover_country = ROOT }
+		khorasan_region = { discover_country = ROOT }
+		swap_non_generic_missions = yes
+
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+
+province_event = { # The Effects of the Pojkije on [From.GetName] 
+	id = AT_flavor_NOV.2
+	title = AT_flavor_NOV.2.title
+	desc = AT_flavor_NOV.2.desc
+	picture = FARMING_eventPicture
+	
+	goto = ROOT
+
+	trigger = {
+		owner = {
+			culture_group = anatolian
+			has_country_flag = NOV_culture_conversion_flag
+		}
+		NOT = { culture_group = anatolian }
+		NOV_eligible_province_for_culture_conversion = yes
+	}
+	
+	mean_time_to_happen = {
+		years = 40
+		modifier = {
+			factor = 2
+			NOT = { region = anatolia_region }
+		}
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = { culture_group = anatolian }
+		}
+		modifier = {
+			factor = 0.75
+			any_neighbor_province = { has_fort_building_trigger = yes }
+			garrison = 2000
+		}
+		modifier = {
+			factor = 0.75
+			has_fort_building_trigger = yes
+			garrison = 2000
+		}
+	}
+	
+	option = { # The old Greek model still works wonders!
+		name = AT_flavor_NOV.2.a
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+		NOV_convert_to_slavic_culture = yes
+	}
+}

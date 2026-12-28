@@ -14,3 +14,5 @@ native_hostileness = 2
 discovered_by = north_american
 is_city = no
 add_core = QUE
+discovered_by = hesperian_tech
+discovered_by = western

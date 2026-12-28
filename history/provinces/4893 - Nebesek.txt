@@ -1,5 +1,5 @@
 # No previous file for Nebesek
-culture = laurentian
+culture = brasenican
 religion = totemism
 capital = "Nebesek"
 trade_goods = unknown
@@ -15,3 +15,4 @@ owner = QUE
 controller = QUE
 add_core = QUE
 discovered_by = western
+discovered_by = hesperian_tech

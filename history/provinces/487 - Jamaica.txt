@@ -17,3 +17,4 @@ is_city = no
 owner = TOR
 controller = TOR
 add_core = TOR
+discovered_by = hesperian_tech

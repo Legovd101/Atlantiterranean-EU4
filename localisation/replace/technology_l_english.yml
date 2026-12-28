@@ -1,0 +1,13 @@
+﻿l_english:
+ north_american: "Native Hesperian"
+ north_american_desc: "With the Native Hesperian technology group, technology levels are 50% more expensive (150%)."
+ south_american: "Native Veridian"
+ south_american_desc: "With the Native Veridian technology group, technology levels are 100% more expensive (200%)."
+ mesoamerican: "Novacan"
+ mesoamerican_desc: "With the Novacan technology group, technology levels are 35% more expensive (135%)."
+ andean: "Andean"
+ andean_desc: "With the Andean technology group, technology levels are 50% more expensive (150%)."
+ hesperian_tech: "Hesperian"
+ hesperian_tech_desc: "With the Hesperian technology group, technology levels are 25% more expensive (125%)."
+ veridian_tech: "Veridian"
+ veridian_tech_desc: "With the veridian technology group, technology levels are 25% more expensive (125%)."

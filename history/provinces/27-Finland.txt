@@ -7,6 +7,9 @@
 add_core = FIN
 owner = FIN
 controller = FIN
+add_core = FIN
+culture = swedish
+religion = finnish_pagan
 base_tax = 3
 base_production = 3
 base_manpower = 2

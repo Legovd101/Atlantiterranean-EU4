@@ -1,5 +1,5 @@
 #828 - Cartagena
-culture = guajiro
+culture = veridian_culture
 discovered_by = south_american
 discovered_by = MCA
 religion = animism
@@ -17,3 +17,4 @@ is_city = no
 owner = VNZ
 controller = VNZ
 add_core = VNZ
+discovered_by = hesperian_tech

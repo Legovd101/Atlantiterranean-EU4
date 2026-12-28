@@ -20,3 +20,4 @@ owner = PEN
 controller = PEN
 add_core = PEN
 discovered_by = western
+discovered_by = hesperian_tech

@@ -7,6 +7,13 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 				area = american_georgia_area
 				area = upper_american_georgia_area
 				area = alabama_area
+				area = great_valley_area
+				area = west_florida_area
+				area = mississippi_area
+				area = choctaw_area
+				area = kentucky_area
+				area = western_kentucky_area
+				area = appalachia_area
 			}
 		}
 		change_culture = cherokee
@@ -24,11 +31,12 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 	else_if = {
 		limit = {
 			OR = {
+				region = rio_grande_region
+				region = great_plains_region
 				area = lower_louisiana_area
-				area = texas_area
-				area = texas_plains_area
-				area = coastal_prarie_area
-				area = rio_grande_area
+				area = mississippi_plain_area
+				area = ozarks_area
+				area = upper_louisiana_area
 			}
 		}
 		change_culture = avian
@@ -41,9 +49,60 @@ POW_convert_to_roman_culture = { #It's here in case I want to add anatolian-them
 	}
 	else_if = {
 		limit = {
+			OR = {
+				region = mexico_region
+				area = chiapas_area
+				area = campeche_area
+				area = yucatan_area
+				area = east_yucatan_area
+				area = guatemala_lowlands_area
+				area = guatemala_area
+				area = honduras_area
+			}
+		}
+		change_culture = novacan
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = central_america_region
+				area = panama_area
+				area = popayan_area
+				area = coquivacoa_area
+				area = cordillera_occidental_area
+			}
+		}
+		change_culture = pompeian
+	}
+	else_if = {
+		limit = {
+			OR = {
+				area = venezuela_area
+				area = eastern_llanos
+				area = guyana_area
+				area = suriname_area
+				region = guinea_region
+			}
+		}
+		change_culture = bifurcanian
+	}
+	else_if = {
+		limit = {
+			region = colombia_region
+		}
+		change_culture = veridian_culture
+	}
+	else_if = {
+		limit = {
 			region = canada_region
 		}
 		change_culture = brasenican
+	}
+	else_if = {
+		limit = {
+			region = great_lakes_region
+		}
+		change_culture = cathemian
 	}
 	else_if = {
 		limit = {
@@ -101,5 +160,168 @@ NAV_iberian_war_victory_effect = {
 		every_owned_province = {
 			cede_province = NAV
 		}
+	}
+}
+
+NOV_convert_to_slavic_culture = { #It's here in case I want to add more cultures later.
+	if = {
+		limit = {
+			OR = {
+				area = karaman_area
+				area = cukurova_area
+				area = aydin_area
+				area = germiyan_area
+				area = aegean_archipelago_area
+			}
+		}
+		change_culture = polish
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = anatolia_region
+				area = thrace_area
+			}
+		}
+		change_culture = novgorodian
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = caucasia_region
+				region = mashriq_region
+				region = crimea_region
+				region = persia_region
+				region = khorasan_region
+			}
+		}
+		change_culture = apoikian
+	}
+}
+
+foederatus_effect = {
+	override_country_name = $tag$
+	set_country_flag = has_foederatus_country_name
+	set_country_flag = has_foederatus_color
+	set_country_flag = has_overriden_name_flag
+	set_country_flag = has_overriden_color_flag
+	hidden_effect = {
+		if = {
+			limit = { religion = noreligion }
+			change_religion = ROOT
+		}
+		if = {
+			limit = { primary_culture = noculture }
+			change_primary_culture = ROOT
+		}
+	}
+	if = {
+		limit = { is_subject_of = BYZ }
+		change_country_color = { color = { 149 84 120 } }
+	}
+	else_if = {
+		limit = { is_subject_of = MKD }
+		change_country_color = { color = { 83 87 139 } }
+	}
+	set_country_flag = is_$tag$_flag
+}
+
+foederatus_name_effect = {
+	set_country_flag = has_foederatus_country_name
+	set_country_flag = has_overriden_name_flag
+	override_country_name = $tag$_GREEK
+}
+
+foederatus_dynamic_name_change_effect = {
+	# if = { limit = { tag = HUN } foederatus_name_effect = { tag = EY0 } }
+}
+
+
+BYZ_convert_to_hellenic_culture = { #It's here in case I want to add more cultures later.
+	if = {
+		limit = {
+			OR = {
+				area = aydin_area
+				area = dulkadir_area
+				area = karaman_area
+				area = cukurova_area
+				area = aydin_area
+				area = germiyan_area
+				area = aegean_archipelago_area
+			}
+		}
+		change_culture = cappadocian_greek
+	}
+	if = {
+		limit = {
+			OR = {
+				area = albania_area
+				area = rascia_area
+				area = bosnia_area
+				area = slavonia_area
+				area = east_adriatic_coast_area
+				area = croatia_area
+				area = carinthia_area
+			}
+		}
+		change_culture = albanian
+	}
+	else_if = {
+		limit = {
+			region = anatolia_region
+		}
+		change_culture = pontic_greek
+	}
+	else_if = {
+		limit = {
+			region = crimea_region
+		}
+		change_culture = goths
+	}
+	else_if = {
+		limit = {
+			continent = africa
+		}
+		change_culture = egyptian_greek
+	}
+	else_if = {
+		limit = {
+			region = caucasia_region
+		}
+		change_culture = georgian_new
+	}
+	else_if = {
+		limit = {
+			superregion = near_east_superregion
+		}
+		change_culture = eastern_greek
+	}
+	else_if = {
+		limit = {
+			superregion = persia_superregion
+		}
+		change_culture = perso_greek
+	}
+	else_if = {
+		limit = {
+			region = italy_region
+		}
+		change_culture = griko
+	}
+	else_if = {
+		limit = {
+			OR = {
+				region = iberia_region
+				region = france_region
+				region = british_isles_region
+				region = low_countries_region
+				region = north_german_region
+				region = south_german_region
+			}
+		}
+		change_culture = hispano_greek
+	}
+	else = {
+		change_culture = greek
 	}
 }

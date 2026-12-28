@@ -1,6 +1,6 @@
 government = tribal
 add_government_reform = feudal_tribe
-primary_culture = moroccan
+primary_culture = tuareg
 religion = west_african_pagan
 technology_group = muslim
 capital = 343 # Fez

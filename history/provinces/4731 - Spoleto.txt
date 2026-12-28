@@ -15,3 +15,4 @@ discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
 add_core = CLI
+discovered_by = hesperian_tech

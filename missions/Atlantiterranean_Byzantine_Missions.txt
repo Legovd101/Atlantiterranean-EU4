@@ -1,0 +1,714 @@
+
+BYZ_1_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+
+	BYZ_comb_for_carabisians = {
+		icon = byz_greek_fire
+		position = 4
+		trigger = {
+			navy_size_percentage = 1.0
+			num_of_admirals = 2
+			1304 = { transports_in_province = BYZ }
+			1307 = { transports_in_province = BYZ }
+			1311 = { transports_in_province = BYZ }
+		}
+		effect = {
+			give_claims = { region = italy_region }
+		}
+	}
+}
+
+BYZ_1_2 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+		has_country_flag = alexander_larp
+	}
+
+	BYZ_old_apoikiai = {
+		required_missions = { BYZ_megale_hellas }
+		icon = mission_reclaim_andalucia
+		position = 6
+		provinces_to_highlight = {
+			culture = hispano_greek
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				culture = hispano_greek
+			}
+		}
+		effect = {
+			give_claims = { region = iberia_region }
+		}
+	}
+
+	BYZ_alexander_would_never = {
+		required_missions = { BYZ_into_italia }
+		icon = africa_proconsulare
+		position = 8
+		provinces_to_highlight = {
+			region = maghreb_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			maghreb_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = nav_reclaimed_coast
+				duration = -1
+			}
+			341 = { add_or_upgrade_dock_building = yes }
+			1882 = { add_or_upgrade_dock_building = yes }
+			2954 = { add_or_upgrade_dock_building = yes }
+			354 = { add_or_upgrade_dock_building = yes }
+			337 = { add_or_upgrade_dock_building = yes }
+		}
+	}
+}
+
+BYZ_2_1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+
+	BYZ_megale_hellas = {
+		required_missions = { BYZ_comb_for_carabisians }
+		icon = king_of_naples
+		position = 5
+		provinces_to_highlight = {
+			culture = griko
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				culture = griko
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = triumph_for_magna_graecia
+				duration = -1
+			}
+		}
+	}
+}
+
+BYZ_2_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+		has_country_flag = alexander_larp
+	}
+
+	BYZ_non_pyrrhic_victory = {
+		required_missions = { BYZ_megale_hellas }
+		icon = mission_rule_italy
+		position = 6
+		provinces_to_highlight = {
+			province_id = 118
+		}
+		trigger = {
+			118 = {
+				is_core = ROOT
+				religion = orthodox
+			}
+		}
+		effect = {
+			118 = {
+				add_culture_construction = {
+					cost = 0.0
+					speed = 1.0
+				}
+			}
+			give_claims = { region = italy_region }
+		}
+	}
+
+	BYZ_into_italia = {
+		required_missions = { BYZ_panhellenic_protection BYZ_non_pyrrhic_victory }
+		icon = mission_conquer_north_italy
+		position = 7
+		provinces_to_highlight = {
+			region = italy_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			italy_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			give_claims = { region = maghreb_region }
+		}
+	}
+}
+
+BYZ_3_1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+
+	BYZ_city_under_threat = {
+		icon = mission_city_of_the_world's_desire
+		position = 1
+		provinces_to_highlight = {
+			province_id = 151
+		}
+		trigger = {
+			151 = { grown_by_development = 5 }
+		}
+		effect = {
+			add_country_modifier = {
+				name = hsa_defensive_tactics_modifier
+				duration = 18250
+			}
+		}
+	}
+
+	BYZ_calm_populace = {
+		required_missions = { BYZ_city_under_threat }
+		icon = mission_raid_hosts
+		position = 2
+		trigger = {
+			151 = {
+				infantry_in_province = 5
+				cavalry_in_province = 5
+			}
+			estate_loyalty = {
+				estate = estate_nobles
+				loyalty = 40
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = BYZ_reversal_of_downfall
+				duration = 36500
+			}
+		}
+	}
+
+	BYZ_empire_strikes_back = {
+		required_missions = { BYZ_calm_populace }
+		icon = retake_thessaly
+		position = 3
+		provinces_to_highlight = {
+			is_core = ROOT
+			owned_by = HUN
+		}
+		trigger = {
+			NOT = {
+				any_province = {
+					is_core = ROOT
+					owned_by = HUN
+				}
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						culture = albanian
+						culture = greek
+					}
+					NOT = { owned_by = ROOT }
+				}
+				add_core = ROOT
+			}
+		}
+	}
+
+	BYZ_ruler_of_greeks = {
+		required_missions = { BYZ_empire_strikes_back BYZ_unseat_heretics }
+		icon = cross_the_pindus
+		position = 4
+		provinces_to_highlight = {
+			OR = {
+				culture = albanian
+				culture = greek
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				OR = {
+					culture = albanian
+					culture = greek
+				}
+			}
+		}
+		effect = {
+			give_claims = { region = balkan_region }
+		}
+	}
+
+	BYZ_ruler_of_haemia = {
+		required_missions = { BYZ_ruler_of_greeks }
+		icon = mission_balkan_conquest
+		position = 5
+		provinces_to_highlight = {
+			region = balkan_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = balkan_region
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = BYZ_centralize_all_wealth
+				duration = -1
+			}
+		}
+	}
+
+	BYZ_panhellenic_protection = {
+		required_missions = { BYZ_ruler_of_haemia BYZ_megale_hellas BYZ_mikra_asia }
+		icon = mission_book_of_royal_degrees
+		position = 6
+		provinces_to_highlight = {
+			OR = {
+				culture = albanian
+				culture = greek
+				culture = griko
+				culture = cappadocian_greek
+				culture = pontic_greek
+			}
+			NOT = { grown_by_development = 1 }
+		country_or_non_sovereign_subject_holds = ROOT
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = "Every province of the §YHellenic§! culture group owned by us or our non-sovereign subjects must have been developed at least once"
+				all_province = {
+					if = {
+						limit = {
+							OR = {
+								culture = albanian
+								culture = greek
+								culture = griko
+								culture = cappadocian_greek
+								culture = pontic_greek
+							}
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+						grown_by_development = 1
+					}
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = "Must have completed the '§YTriumph for Haemia§!' decision"
+				has_country_flag = alexander_larp
+			}
+		}
+		effect = {
+			add_ruler_modifier = {
+				name = conquerors_presence
+				duration = -1
+			}
+			add_country_modifier = {
+				name = geo_wrath_christendom
+				duration = 73000
+			}
+			swap_non_generic_missions = yes
+		}
+	}
+}
+
+BYZ_3_2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+		has_country_flag = alexander_larp
+	}
+
+	BYZ_industry_of_war = {
+		required_missions = { BYZ_panhellenic_protection }
+		icon = mission_industrial_forging
+		position = 7
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 2
+				trade_goods = cannon
+			}
+		}
+		effect = {
+			distribute_development = {
+				amount = 6
+				type = manpower
+				limit = "
+					AND = {
+						has_manufactory_trigger = yes
+						grown_by_development = 10
+					}
+				"
+			}
+			add_country_modifier = {
+				name = nor_copper_for_cannons
+				duration = -1
+			}
+		}
+	}
+
+	BYZ_industry_of_peace = {
+		required_missions = { BYZ_industry_of_war }
+		icon = industrialized_rhineland
+		position = 8
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 10
+				has_manufactory_trigger = yes
+				grown_by_development = 10
+			}
+		}
+		effect = {
+				distribute_development = {
+				amount = 6
+				type = manpower
+				limit = "
+					has_manufactory_trigger = yes
+					grown_by_development = 10
+				"
+			}
+			add_country_modifier = {
+				name = industria_sedera
+				duration = -1
+			}
+		}
+	}
+
+	BYZ_alexander_cheered = {
+		required_missions = { BYZ_alexander_could_never BYZ_alexander_would_never BYZ_industry_of_peace }
+		icon = mission_explore_the_world
+		position = 9
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 750
+			}
+		}
+		effect = {
+			custom_tooltip = "We will gain §Ypermanent claims§! on §Ythe entire world!§!"
+			hidden_effect = {
+				every_province = {
+					add_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+}
+
+BYZ_4_1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+
+	BYZ_faith_under_duress = {
+		icon = mission_autocephalous_archbishopric
+		position = 1
+		provinces_to_highlight = {
+			is_capital = yes
+			owner = { religion = orthodox }
+		}
+		trigger = {
+			any_country = {
+				religion = orthodox
+				alliance_with = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = BYZ_supporting_allies
+				duration = -1
+			}
+		}
+	}
+
+	BYZ_unseat_heretics = {
+		required_missions = { BYZ_assuage_clergy }
+		icon = defenestrate_the_heretics
+		position = 3
+		trigger = {
+			POL = { religion = orthodox }
+			NOV = { religion = orthodox }
+		}
+		effect = {
+			create_subject = {
+				subject_type = provincia
+				who = POL
+			}
+			create_subject = {
+				subject_type = provincia
+				who = NOV
+			}
+			hidden_effect = {
+				POL = { foederatus_effect = { tag = POL } }
+				NOV = { foederatus_effect = { tag = NOV } }
+			}
+		}
+	}
+
+	BYZ_mikra_asia = {
+		required_missions = { BYZ_enable_akritai }
+		icon = anatolian_frontier
+		position = 5
+		provinces_to_highlight = {
+			region = anatolia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			anatolia_region = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = triumph_for_asia_minor
+				duration = -1
+			}
+		}
+	}
+}
+
+BYZ_4_2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+		has_country_flag = alexander_larp
+	}
+
+	BYZ_road_to_charax = {
+		required_missions = { BYZ_mikra_asia }
+		icon = mission_levantine_restoration
+		position = 6
+		provinces_to_highlight = {
+			culture = eastern_greek
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				culture = eastern_greek
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = conquest_of_the_levant
+				duration = -1
+			}
+			near_east_superregion = { add_permanent_claim = ROOT }
+			persia_superregion = { add_permanent_claim = ROOT }
+		}
+	}
+
+	BYZ_aigyptos = {
+		required_missions = { BYZ_panhellenic_protection BYZ_road_to_charax }
+		icon = mission_egyptian_mamluk_soldier
+		position = 7
+		provinces_to_highlight = {
+			culture = egyptian_greek
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				culture = egyptian_greek
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = conquest_of_the_levant
+				duration = -1
+			}
+		}
+	}
+}
+
+BYZ_5_1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+}
+
+BYZ_5_2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+	}
+
+	BYZ_assuage_clergy = {
+		required_missions = { BYZ_faith_under_duress }
+		icon = emperor_and_autocrat
+		position = 2
+		trigger = {
+			estate_loyalty = {
+				estate = estate_church
+				loyalty = 40
+			}
+		}
+		effect = {
+			add_casus_belli = {
+				type = cb_religious_conformance
+				target = NOV
+				months = 300
+			}
+			add_casus_belli = {
+				type = cb_religious_conformance
+				target = POL
+				months = 300
+			}
+		}
+	}
+
+	BYZ_enable_akritai = {
+		icon = mission_peasantry
+		position = 4
+		trigger = {
+			army_size_percentage = 1.0
+			num_of_generals = 2
+			2296 = { infantry_in_province = BYZ }
+			317 = { infantry_in_province = BYZ }
+			316 = { infantry_in_province = BYZ }
+		}
+		effect = {
+			give_claims = { region = anatolia_region }
+		}
+	}
+}
+
+BYZ_5_3 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = BYZ
+			was_tag = BYZ
+		}
+		has_country_flag = alexander_larp
+	}
+
+	BYZ_circle_pontic = {
+		required_missions = { BYZ_mikra_asia }
+		icon = mission_pontic_reconquest
+		position = 6
+		provinces_to_highlight = {
+			culture = pontic_greek
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				culture = pontic_greek
+			}
+		}
+		effect = {
+			give_claims = { region = caucasia_region }
+			give_claims = { region = crimea_region }
+		}
+	}
+
+	BYZ_alexander_could_never = {
+		required_missions = { BYZ_aigyptos }
+		icon = mission_conquer_persia
+		position = 8
+		provinces_to_highlight = {
+			superregion = persia_superregion
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			persia_superregion = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = road_maintenance_modifier
+				duration = -1
+			}
+			330 = { add_building = road_network }
+			331 = { add_building = road_network }
+			2306 = { add_building = road_network }
+			4295 = { add_building = road_network }
+			411 = { add_building = road_network }
+			2310 = { add_building = road_network }
+			410 = { add_building = road_network }
+			2312 = { add_building = road_network }
+			4288 = { add_building = road_network }
+			408 = { add_building = road_network }
+		}
+	}
+}

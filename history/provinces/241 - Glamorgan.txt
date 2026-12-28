@@ -4,7 +4,7 @@ latent_trade_goods = {
 }
 owner = QUE
 controller = QUE
-culture = welsh
+culture = innu
 religion = sol_invictus
 base_tax = 2
 base_production = 3
@@ -19,3 +19,4 @@ discovered_by = ottoman
 discovered_by = eastern
 add_core = QUE
 discovered_by = north_american
+discovered_by = hesperian_tech

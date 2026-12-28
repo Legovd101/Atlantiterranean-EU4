@@ -1,0 +1,172 @@
+namespace = AT_flavor_BYZ
+
+country_event = {
+	id = AT_flavor_BYZ.1 # Triumph for Asia Minor Goes Wrong!
+	title = AT_flavor_BYZ.1.title
+	desc = AT_flavor_BYZ.1.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 151
+	
+	option = { # Aaaargh!
+		name = AT_flavor_BYZ.1.a
+		country_event = {
+			id = AT_flavor_BYZ.2
+			days = 121
+		}
+		add_country_modifier = {
+			name = ruler_in_coma
+			duration = -1
+		}
+	}
+}
+
+country_event = {
+	id = AT_flavor_BYZ.2 # A Out of Chaos, Order
+	title = AT_flavor_BYZ.2.title
+	desc = AT_flavor_BYZ.2.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 151
+	
+	option = { # His hands fly like doves, making good use of his hatchet.
+		name = AT_flavor_BYZ.2.a
+		country_event = {
+			id = AT_flavor_BYZ.3
+			days = 122
+		}
+	}
+}
+
+country_event = {
+	id = AT_flavor_BYZ.3 # The Neverending Dream?
+	title = AT_flavor_BYZ.3.title
+	desc = AT_flavor_BYZ.3.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 151
+	
+	option = { # To... The... Strongest......
+		name = AT_flavor_BYZ.3.a
+		country_event = {
+			id = AT_flavor_BYZ.4
+			days = 122
+		}
+	}
+}
+
+country_event = {
+	id = AT_flavor_BYZ.4 # The Dream Finally Ends
+	title = AT_flavor_BYZ.4.title
+	desc = AT_flavor_BYZ.4.desc
+	picture = FARMING_eventPicture
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	goto = 151
+	
+	option = { # I am better than alright. I am Alexandros, oft-called "the Great!"
+		name = AT_flavor_BYZ.4.a
+		set_country_flag = alexander_larp
+		remove_country_modifier = ruler_in_coma
+		remove_government_reform = byzantine_autocracy_reform
+		add_government_reform = makedon_reborn_reform
+		every_subject_country = {
+			limit = { is_foederatus_trigger = yes }
+			change_country_color = {
+				color = { 83 87 139 }
+			}
+		}
+		change_tag = MKD
+		set_capital = 148
+		define_ruler = {
+			name = "Alexandros"
+			dynasty = "Argeadai"
+			adm = 3
+			dip = 2
+			mil = 6
+		}
+		kill_heir = {
+			allow_new_heir = yes
+		}
+		custom_tooltip = "We will gain a core on every §YHellenic§!-culture province"
+		hidden_effect = {
+			every_province = {
+				limit = { culture_group = byzantine }
+				add_core = ROOT
+			}
+		}
+	}
+}
+
+province_event = {
+	id = AT_flavor_BYZ.5 # The Establishment of Colonies in [Root.GetName]
+	title = AT_flavor_BYZ.5.title
+	desc = AT_flavor_BYZ.5.desc
+	picture = FARMING_eventPicture
+	
+	trigger = {
+		OR = {
+			owner = {
+				culture_group = byzantine
+				has_country_flag = alexander_larp
+			}
+			owner = {
+				overlord = {
+					culture_group = byzantine
+					has_country_flag = alexander_larp
+				}
+			}
+		}
+		NOT = { culture_group = byzantine }
+	}
+	
+	goto = ROOT
+	
+	mean_time_to_happen = {
+		months = 240
+		modifier = {
+			factor = 3
+			NOT = {
+				OR = {
+					region = balkan_region
+					region = anatolia_region
+				}
+			}
+		}
+		modifier = {
+			factor = 0.5
+			any_neighbor_province = {
+				culture_group = byzantine
+			}
+		}
+	}
+	
+	option = {
+		name = AT_flavor_BYZ.5.a # Glorious Civilisation
+		
+		ai_chance = {
+			factor = 1
+		}
+		
+		BYZ_convert_to_hellenic_culture = yes
+		if = {
+			limit = { is_capital = yes }
+			owner = {
+				change_primary_culture = capital
+				set_ruler_culture = capital
+				set_heir_culture = capital
+			}
+		}
+	}
+}

@@ -1,14 +1,14 @@
 government = monarchy
-add_government_reform = feudalism_reform
+add_government_reform = povitanian_beauraucracy_reform
 government_rank = 3
 primary_culture = powhatan
 religion = totemism
-technology_group = north_american
+technology_group = hesperian_tech
 capital = 952# Powhatan
 1444.11.11 = { 
 	monarch = { 
 		name = "Siquoiyus"
-		dynasty = "Pawitanius"
+		dynasty = "Pawitaniyus"
 		adm = 1
 		dip = 2
 		mil = 6

@@ -1,5 +1,5 @@
 #997 - Labrador
-culture = brasenican
+culture = welsh
 religion = sol_invictus
 capital = "Labrador"
 trade_goods = unknown
@@ -14,3 +14,6 @@ is_city = no
 owner = WLS
 controller = WLS
 add_core = WLS
+discovered_by = hesperian_tech
+discovered_by = western
+discovered_by = muslim
