@@ -11,3 +11,13 @@ BT9 = "countries/Pursaja.txt" # Leczyca
 B10 = "countries/Zarapils.txt" # Sieradz/Lodz
 B11 = "countries/Kirstina.txt" # Checiny
 B12 = "countries/Tesetimir.txt" # Sandomierz
+
+# Eastern Europe
+PNS = "countries/Pinsk.txt"
+KEM = "countries/Kremenets.txt"
+VTB = "countries/Vitebsk.txt"
+TRU = "countries/Trubchevsk.txt"
+KRS = "countries/Kursk.txt"
+YUR = "countries/Yuriev.txt"
+KSM = "countries/Kasimov.txt"
+MOG = "countries/Mogilev.txt"

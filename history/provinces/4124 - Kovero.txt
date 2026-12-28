@@ -5,9 +5,8 @@
 # Karelia
 # 4124 Karelia - 22.12.2026 17:05:23 
 add_core = KRL
-add_core = MOS
-owner = MOS
-controller = MOS
+owner = KRL
+controller = KRL
 base_tax = 1
 base_production = 1
 base_manpower = 1
