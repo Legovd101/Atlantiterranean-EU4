@@ -59,7 +59,7 @@ fabricate_byzantine_invasion_cb = {
 		if = {
 			limit = {
 				has_casus_belli = {
-					type = cb_byzantine_subjugation_war
+					type = cb_hellenic_subjugation_war
 					target = FROM
 				}
 			}
@@ -67,7 +67,7 @@ fabricate_byzantine_invasion_cb = {
 				tooltip = HAS_OTTOMAN_INVASION_CB_ALREADY_TT
 				NOT = {
 					has_casus_belli = {
-						type = cb_byzantine_subjugation_war
+						type = cb_hellenic_subjugation_war
 						target = FROM
 					}
 				}
@@ -110,7 +110,7 @@ fabricate_byzantine_invasion_cb = {
 		}
 		add_casus_belli = {
 			target = FROM
-			type = cb_byzantine_subjugation_war
+			type = cb_hellenic_subjugation_war
 			months = 60
 		}
 		FROM = {

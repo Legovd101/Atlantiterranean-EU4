@@ -93,3 +93,29 @@ foederatus_government = {
 		}
 	}
 }
+
+
+makedon_reborn_reform = {
+	icon = "byzantine_rule"
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			has_reform = makedon_reborn_reform
+			have_had_reform = makedon_reborn_reform
+		}
+	}
+	modifiers = {
+		max_absolutism = 25
+		prestige = 1.5
+		land_morale_constant = 0.5
+	}
+	conditional = {
+		allow = { has_dlc = "King of Kings" }
+		custom_attributes = {
+			claim_states = yes
+			can_enforce_primary_culture = yes
+		}
+	}
+}

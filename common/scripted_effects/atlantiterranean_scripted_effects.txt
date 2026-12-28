@@ -252,14 +252,31 @@ BYZ_convert_to_hellenic_culture = { #It's here in case I want to add more cultur
 		}
 		change_culture = cappadocian_greek
 	}
-	else_if = {
+	if = {
 		limit = {
 			OR = {
-				region = anatolia_region
-				region = crimea_region
+				area = albania_area
+				area = rascia_area
+				area = bosnia_area
+				area = slavonia_area
+				area = east_adriatic_coast_area
+				area = croatia_area
+				area = carinthia_area
 			}
 		}
+		change_culture = albanian
+	}
+	else_if = {
+		limit = {
+			region = anatolia_region
+		}
 		change_culture = pontic_greek
+	}
+	else_if = {
+		limit = {
+			region = crimea_region
+		}
+		change_culture = goths
 	}
 	else_if = {
 		limit = {
@@ -269,12 +286,27 @@ BYZ_convert_to_hellenic_culture = { #It's here in case I want to add more cultur
 	}
 	else_if = {
 		limit = {
-			OR = {
-				superregion = persia_superregion
-				superregion = near_east_superregion
-			}
+			region = caucasia_region
+		}
+		change_culture = georgian_new
+	}
+	else_if = {
+		limit = {
+			superregion = near_east_superregion
 		}
 		change_culture = eastern_greek
+	}
+	else_if = {
+		limit = {
+			superregion = persia_superregion
+		}
+		change_culture = perso_greek
+	}
+	else_if = {
+		limit = {
+			region = italy_region
+		}
+		change_culture = griko
 	}
 	else_if = {
 		limit = {
@@ -287,13 +319,7 @@ BYZ_convert_to_hellenic_culture = { #It's here in case I want to add more cultur
 				region = south_german_region
 			}
 		}
-		change_culture = egyptian_greek
-	}
-	else_if = {
-		limit = {
-			region = italy_region
-		}
-		change_culture = griko
+		change_culture = hispano_greek
 	}
 	else = {
 		change_culture = greek

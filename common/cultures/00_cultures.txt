@@ -2740,6 +2740,9 @@ byzantine = {
 		primary = TRE
 	}
 	griko = {
+		primary = GRE
+	}
+	perso_greek = {
 	}
 	goths = {
 		primary = FEO

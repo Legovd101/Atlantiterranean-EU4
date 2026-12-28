@@ -79,6 +79,8 @@ country_event = {
 		name = AT_flavor_BYZ.4.a
 		set_country_flag = alexander_larp
 		remove_country_modifier = ruler_in_coma
+		remove_government_reform = byzantine_autocracy_reform
+		add_government_reform = makedon_reborn_reform
 		every_subject_country = {
 			limit = { is_foederatus_trigger = yes }
 			change_country_color = {
@@ -114,9 +116,17 @@ province_event = {
 	picture = FARMING_eventPicture
 	
 	trigger = {
-		owner = {
-			culture_group = byzantine
-			has_country_flag = alexander_larp
+		OR = {
+			owner = {
+				culture_group = byzantine
+				has_country_flag = alexander_larp
+			}
+			owner = {
+				overlord = {
+					culture_group = byzantine
+					has_country_flag = alexander_larp
+				}
+			}
 		}
 		NOT = { culture_group = byzantine }
 	}
@@ -150,5 +160,13 @@ province_event = {
 		}
 		
 		BYZ_convert_to_hellenic_culture = yes
+		if = {
+			limit = { is_capital = yes }
+			owner = {
+				change_primary_culture = capital
+				set_ruler_culture = capital
+				set_heir_culture = capital
+			}
+		}
 	}
 }

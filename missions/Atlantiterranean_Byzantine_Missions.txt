@@ -430,8 +430,17 @@ BYZ_3_2 = {
 		icon = mission_explore_the_world
 		position = 9
 		trigger = {
+			num_of_owned_provinces_with = {
+				value = 750
+			}
 		}
 		effect = {
+			custom_tooltip = "We will gain §Ypermanent claims§! on §Ythe entire world!§!"
+			hidden_effect = {
+				every_province = {
+					add_permanent_claim = ROOT
+				}
+			}
 		}
 	}
 }

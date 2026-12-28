@@ -1,8 +1,8 @@
 ﻿l_english:
  fabricate_byzantine_invasion_cb: "Justify Invasion"
  fabricate_byzantine_invasion_cb_title: "Justify Invasion"
- fabricate_byzantine_invasion_cb_desc: "Justify Invasion will reduce the size of our §Y[From.GetAdjective]§! Spy Network by §R[Root.GetSpyCostHardCoded]§! and will give us the '§YByzantine Campaign of Conquest§!' casus belli against §Y[From.GetName]§!, allowing us to subjugate §Y[From.GetName]§! and turning them into an §YFoederatus§! of our [Root.GovernmentName].\n\nThis casus belli will last for §Y5 years§!.\n\n§YFoederatuss can be turned into Provincias which can be annexed for 6 £dip£ per development.§!"
- fabricate_byzantine_invasion_cb_tooltip: "Justify an invasion against the target country and gain the 'Byzantine Campaign of Conquest' casus belli against them."
+ fabricate_byzantine_invasion_cb_desc: "Justify Invasion will reduce the size of our §Y[From.GetAdjective]§! Spy Network by §R[Root.GetSpyCostHardCoded]§! and will give us the 'Hellenic Campaign of Conquest§!' casus belli against §Y[From.GetName]§!, allowing us to subjugate §Y[From.GetName]§! and turning them into an §YFoederatus§! of our [Root.GovernmentName].\n\nThis casus belli will last for §Y5 years§!.\n\n§YFoederatuss can be turned into Provincias which can be annexed for 6 £dip£ per development.§!"
+ fabricate_byzantine_invasion_cb_tooltip: "Justify an invasion against the target country and gain the 'Hellenic Campaign of Conquest' casus belli against them."
  reign_in_foederatus: "Rein in Foederatus"
  reign_in_foederatus_title: "Rein in Foederatus"
  reign_in_foederatus_desc: "Rein in §Y[From.GetName]§!'s and turn them into a §YProvincia§!. This will allow us to integrate §Y[From.GetName]§!, but we will not be able to call §Y[From.GetName]§! into any wars.\n\n§YProvincias can be annexed for 6 £dip£ per development.§!"
