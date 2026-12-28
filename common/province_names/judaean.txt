@@ -1,0 +1,25 @@
+## ANATOLIA
+
+# Cukurova
+321 = { "Cifris" "Lucuseya" }
+327 = { "Khiliceya" "Adana" }
+2302 = { "Salukeya" "Salukeya" }
+
+## MASHRIQ
+
+# Aleppo
+377 = { "Khaleb" "Khaleb" }
+1849 = { "Fanya" "Fanya" }
+2313 = { "Anthakheya" "Anthakheya" }
+4298 = { "Tharum" "Tharum" }
+
+# Syria
+378 = { "Tribuli" "Tribuli" }
+382 = { "Damesca" "Damesca" }
+1855 = { "Saydun" "Saydun" }
+4297 = { "Umetha" "Umetha" }
+
+# Palestine
+364 = { "Khaza" "Khaza" }
+379 = { "Ayla" "Ayla" }
+1854 = { "Yofeya" "Yofeya" }

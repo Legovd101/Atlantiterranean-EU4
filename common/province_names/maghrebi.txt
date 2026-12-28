@@ -63,8 +63,8 @@
 2463 = { "Kastru Afrikanu" "Kastru Afrikanu" } # Kasdir
 
 # Kabylia
-339 = { "Kabílya" "Kabílya" } # Kabylia
-340 = { "Kustantinu" "Kustantinu" } # Constantine
+339 = { "Ferémya" "Ferémya" } # Kabylia
+340 = { "Kérta" "Kérta" } # Constantine
 1882 = { "Afrudesu" "Afrudesu" } # Annaba
 
 # Barbary Coast

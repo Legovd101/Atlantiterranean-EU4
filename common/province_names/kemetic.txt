@@ -1,0 +1,73 @@
+# All names here will be either historical names, or reconstructed Ancient Egyptian/Coptic toponyms
+# Format: ID = { "Province" "Capital" } # Origin
+
+## EGYPT
+
+# Cyrenaica
+356 = { "Khes-per" "Khes-per" } # Hesperis
+357 = { "Kurena" "Kurena" } # Cyrene
+2325 = { "Amun" "Amun" } # Ammonia
+2326 = { "Perta" "Perta" } # Petra Megale
+
+# Delta
+358 = { "Raqudit" "Raqudit" } # Alexandria
+362 = { "Rašdi" "Rašdi" } # Rosetta/Bolbitine
+363 = { "Tamiati" "Tamiati" } # Damietta
+
+# Tsakheti
+1233 = { "Tanmes" "Tanmes" } # Tamiya
+2318 = { "Pekusa" "Pekusa" } # Faqus
+4323 = { "Tiyakhu" "Tiyakhu" } # Farafra
+
+# Gulf Of Arabia
+365 = { "Biau" "Biau" } # Sinai
+2315 = { "Peklousma" "Peklousma" } # Clysma
+2320 = { "Iabty" "Iabty" } # "Eastern"
+2321 = { "Šas Kheret" "Šas Kheret" } # Berenice
+
+# Heptanomis
+359 = { "Epiom" "Epiom" } # Fayyum
+2317 = { "Šmun" "Šmun" } # Hermopolis
+4318 = { "Petpeh" "Petpeh" } # Atfih
+
+# Swenett
+360 = { "Waset" "Waset" } # Thebes
+1231 = { "Swenett" "Swenett" } # Aswan
+2319 = { "Ipu" "Ipu" } # Manfalut
+4319 = { "Snit" "Snit" } # Esna
+4320 = { "Abedju" "Abedju" } # Abydos
+
+# Bahari
+361 = { "Men-Nefer" "Men-Nefer" } # Memphis
+2316 = { "Tanitad" "Tanitad" } # Tanta
+4316 = { "Per-Bastet" "Per-Bastet" } # Bubastis
+4317 = { "Temai en Kheru" "Temai en Kheru" } # Damanhur
+
+# Lower Nubia
+1234 = { "Prim" "Prim" } # Primis
+2322 = { "Buhen" "Buhen" } # Buhen
+2323 = { "Iken" "Iken" } # Iken, from https://commons.wikimedia.org/wiki/File:Ancient_Egypt_map-hiero_(ms).svg
+
+## MASHRIQ/MESOPOTAMIA
+
+# Palestine/Philistia
+364 = { "Khazzati" "Khazzati" } # Gaza
+379 = { "Erušalem" "Erušalem" } # Jerusalem
+1854 = { "Yapu" "Yapu" } # Jaffa
+
+# Damascus/Darmesheq
+378 = { "Derbly" "Derbly" } # Tarabulus
+382 = { "Ta-Meshku" "Ta-Meshku" } # Damascus
+1855 = { "Ziduna" "Ziduna" } # Sidon
+4297 = { "Khamet" "Khamet" } # Hamath-Zobah
+
+# Aleppo/Beroia
+377 = { "Kherebu" "Kherebu" } # Tarabulus
+1849 = { "Khama" "Khama" } # Hama
+2313 = { "Endjukh" "Endjukh" } # Antioch
+4298 = { "Tjeruma" "Tjeruma" } # Antiochia Ad Taurum
+
+## HORN OF AFRICA
+
+# Red Sea Coast
+2324 = { "Per-Anpu" "Per-Anpu" } # "House of Anubis"

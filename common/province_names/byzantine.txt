@@ -7,6 +7,8 @@
 4750 = { "Kroaí" "Kroaí" }
 
 # Macedonia
+148 = { "Makedonía" "Thessaloníki" }
+1853 = { "Kastoriá" "Kastoriá" }
 3001 = { "Skoupoi" "Skoupoi" }
 4702 = { "Sérres" "Sérres" }
 4780 = { "Lýchnidos" "Lýchnidos" }
@@ -16,127 +18,710 @@
 151 = { "Byzántion" "Byzántion" }
 1764 = { "Mesambría" "Mesambría" }
 4705 = { "Komotiní" "Komotiní" }
+4779 = { "Thrakiké Chersónesos" "Kallípolis" }
 
 # Bulgaria
+150 = { "Magiáreia" "Magiáreion" }
 1765 = { "Sardikí" "Sardikí" }
-2746 = { "Vidyne" "Vidyne" }
-2750 = { "Philippopolis" "Philippopolis" }
-4703 = { "Pautalia" "Pautalia" }
+2746 = { "Bonónia" "Bonónia" }
+2750 = { "Philippópolis" "Philippópolis" }
+4703 = { "Pautalía" "Pautalía" }
 
 # Silistria
-159 = { "Dorostolon" "Dorostolon" }
-4706 = { "Aegyssus" "Aegyssus" }
+159 = { "Doróstolon" "Doróstolon" }
+4704 = { "Basilópolis" "Basilópolis" }
+4706 = { "Aigissós" "Aigissós" }
 
 # Rascia
-1766 = { "Dardania" "Dardania" }
-1827 = { "Ras" "Ras" }
+138 = { "Diókleia" "Diókleia" }
+1766 = { "Dardánia" "Katópolis" }
+1827 = { "Prokópeion" "Prokópeion" }
+4754 = { "Askríbion" "Askríbion" }
+
+# Morea
+145 = { "Moriás" "Gerónthres" }
+146 = { "Attikí" "Athína" }
+163 = { "Kríti" "Irákleion" }
+1773 = { "Achaía" "Pátra" }
+4701 = { "Kórinthos" "Kórinthos" }
+
+# Northern Greece
+142 = { "Kérkyra" "Kórkyra" }
+144 = { "Ípeiros" "Ioánnina" }
+147 = { "Thessalía" "Tríkala" }
+4698 = { "Kephallinías" "Argostóli" }
+4699 = { "Árta" "Árta" }
 
 ## ANATOLIA
 
 # Aegean Archipelago
-2348 = { "Chios" "Chios" }
+164 = { "Náxos" "Náxos" }
+320 = { "Ródos" "Ródos" }
+2348 = { "Chíos" "Chíos" }
+3003 = { "Eúboia" "Chalkís" }
+4700 = { "Lésbos" "Mytilíni" }
 
 # Hudavendigar
-316 = { "Optimatoi" "Nikomedeia" }
-317 = { "Opsikion" "Prussa" }
-2296 = { "Abydos" "Pigai" }
+316 = { "Optimátoi" "Nikomídeia" }
+317 = { "Opsíkion" "Prousa" }
+2296 = { "Abydos" "Pigaí" }
 
 # Aydin
-318 = { "Smyrna" "Smyrna" }
-319 = { "Mylasa" "Mougla" }
-2297 = { "Thrakesion" "Magnesia" }
-2298 = { "Attalia" "Attalia" }
-4309 = { "Tralles" "Tralles" }
+318 = { "Smýrni" "Smýrni" }
+319 = { "Mýlasa" "Moúgla" }
+2297 = { "Thrakísion" "Magnisía" }
+2298 = { "Attáleia" "Attáleia" }
+4309 = { "Trálleis" "Trálleis" }
 
 # Germiyan
-322 = { "Kotyaion" "Kotyaion" }
-1848 = { "Baris" "Baris" }
-4308 = { "Laodicea" "Laodicea" }
-4311 = { "Anatolikon" "Polydorion" }
+322 = { "Kotýaion" "Kotýaion" }
+1848 = { "Báris" "Báris" }
+4308 = { "Laodíkeia" "Laodíkeia" }
+4311 = { "Anatolikón" "Polydórion" }
 
 # Karaman
-323 = { "Ikonion" "Iconion" }
-324 = { "Laranda" "Laranda" }
-2301 = { "Charsianon" "Ceasarea" }
-4307 = { "Colonia" "Colonia" }
+323 = { "Ikónion" "Ikónion" }
+324 = { "Láranda" "Láranda" }
+2301 = { "Charsianón" "Kaisáreia" }
+4307 = { "Kolóneia" "Kolóneia" }
 
 # Kastamonu
-325 = { "Paphlagonia" "Timonio" }
-328 = { "Sinope" "Sinop" }
-2299 = { "Boukellarion" "Klaudiopol" }
-2304 = { "Chaldia" "Amissos" }
+325 = { "Paphlagonía" "Timónion" }
+328 = { "Sinópi" "Sinópi" }
+2299 = { "Boukellárion" "Klaudioúpolis tis Bithynía" }
+2304 = { "Chaldía" "Amisós" }
 
 # Ankara
-326 = { "Galatia" "Ancyra" }
-4312 = { "Dorylaeum" "Dorylaeum" }
-4313 = { "Gangra" "Gangra" }
+326 = { "Galatía" "Ánkyra" }
+4312 = { "Dorýlaion" "Dorýlaion" }
+4313 = { "Gángra" "Gángra" }
 
 # Rum
-329 = { "Sebasteia" "Sebastopolis" }
-1846 = { "Armeniakon" "Amasea" }
-2300 = { "Cappadocia" "Tavium" }
-4314 = { "Justinianopolis" "Justinianopolis" }
-4315 = { "Evdoksia" "Evdoksia" }
+329 = { "Sebásteia" "Sebásteia" }
+1846 = { "Armeniakón" "Amáseia" }
+2300 = { "Kappadokía" "Táouion" }
+4314 = { "Ioustinianoúpolis" "Ioustinianoúpolis" }
+4315 = { "Dókeia" "Dókeia" }
 
 # Erzurum
-330 = { "Trebizond" "Trapezous" }
-331 = { "Theodosiopolis" "Theodosiopolis" }
-2305 = { "Acilisene" "Acilisene" }
+330 = { "Trapezous" "Trapezous" }
+331 = { "Theodosioúpolis" "Theodosioúpolis" }
+2305 = { "Akilisiní" "Akilisiní" }
 
 # Dulkadir
-4310 = { "Tephrike" "Tephrike" }
+332 = { "Germaníkeia" "Germaníkeia" }
+2303 = { "Melitiní" "Melitiní" }
+2308 = { "Édessa" "Édessa" }
+4310 = { "Tephrikí" "Tephrikí" }
 
 # Cukurova
-327 = { "Cilicia" "Atana" }
-2302 = { "Seleucia" "Kermarage" }
+321 = { "Kýpros" "Leukosía" }
+327 = { "Kilikía" "Ádana" }
+2302 = { "Seleúkeia" "Seleúkeia" }
 
 # North Kurdistan
-418 = { "Amida" "Amida" }
+418 = { "Ámida" "Ámida" }
+2306 = { "Moús" "Moús" }
+2307 = { "Vasprakía" "Vasprakía" }
+4295 = { "Kiphas" "Kiphas" }
+4296 = { "Bátlis" "Bátlis" }
 
 ## CRIMEA
 
 # Crimea
-285 = { "Theodosia" "Theodosia" }
-2447 = { "Tamatarha" "Tamatarha" }
+284 = { "Taurikí" "Eupatoría" }
+285 = { "Theodosía" "Theodosía" }
+2410 = { "Theodóro" "Dóros" }
+2447 = { "Hermónassa" "Hermónassa" }
 
 ## EGYPT
 
 # Delta
-358 = { "Aleksandreia" "Aleksandreia" }
-363 = { "Tamiathis" "Tamiathis" }
+358 = { "Alexándreia" "Alexándreia" }
+362 = { "Bolbitíni" "Bolbitíni" }
+363 = { "Tamíathis" "Tamíathis" }
 
 # Said
-360 = { "Kaine" "Kaine" }
-1231 = { "Syene" "Syene" }
-2319 = { "Lytkopolis" "Lytkopolis" }
+360 = { "Kainí" "Kainí" }
+1231 = { "Syíni" "Syíni" }
+2319 = { "Lykópolis" "Lykópolis" }
+4319 = { "Latópolis" "Latópolis" }
+4320 = { "Thínis" "Thínis" }
 
 # Al Wahat
-1233 = { "Megale" "Megale" }
+1233 = { "Megáli" "Megáli" }
+2318 = { "I Tríti Óasi" "I Tríti Óasi" }
+4323 = { "Tachoútia" "Tachoútia" }
 
 # Cyrenaica
-357 = { "Darnis" "Darnis" }
-2326 = { "Petra Megale" "Petra Megale" }
+356 = { "Kurinaikí" "Kurinaikí" }
+357 = { "Dárnis" "Dárnis" }
+2325 = { "Terenoúthis" "Terenoúthis" }
+2326 = { "Katabatmós" "Pétra Megalí" }
+
+# Gulf Of Arabia
+365 = { "Boía" "Boía" }
+2315 = { "Klýsma" "Klýsma" }
+2320 = { "Iapýthos" "Iapýthos" }
+2321 = { "Bereníki" "Bereníki" }
+
+# Bahari
+361 = { "Mémphis" "Mémphis" }
+2316 = { "Tanítad" "Tanítad" }
+4316 = { "Boúbastis" "Boúbastis" }
+4317 = { "Hermoupólis Mikrá" "Hermoupólis Mikrá" }
+
+# Vostani
+359 = { "Krokodeilópolis" "Krokodeilópolis" }
+2317 = { "Timoúnia" "Timoúnia" }
+4318 = { "Aphroditópolis" "Aphroditópolis" }
 
 ## MASHRIQ
 
 # Al Jazira
-407 = { "Kallinikos" "Kallinikos" }
+407 = { "Kallínikos" "Kallínikos" }
+411 = { "Nineuí" "Nineuí" }
+2309 = { "Síngara" "Síngara" }
+2314 = { "Rebóthia" "Rebóthia" }
+4292 = { "Merída" "Merída" }
 
 # Aleppo
-2313 = { "Antiocheia" "Antiocheia" }
+377 = { "Béroia" "Béroia" }
+1849 = { "Epipháneia" "Epipháneia" }
+2313 = { "Antiócheia" "Antiócheia" }
+4298 = { "Antiócheia tou Taúrou" "Antiócheia tou Taúrou" }
+
+# Syria
+378 = { "Trípolis" "Trípolis" }
+382 = { "Damaskós" "Damaskós" }
+1855 = { "Sidón" "Sidón" }
+4297 = { "Émesa" "Émesa" }
+
+# Trans Jordan
+380 = { "Charáchmoba" "Charáchmoba" }
+381 = { "Éklaneia" "Éklaneia" }
+2327 = { "Pétra" "Pétra" }
+
+# Palestine
+364 = { "Gáza" "Gáza" }
+379 = { "Aíla Kapitolína" "Aíla Kapitolína" }
+1854 = { "Ióppi" "Mábartha" }
+
+# Syrian Desert
+405 = { "Palmýra" "Palmýra" }
+4270 = { "Philadélphia" "Philadélphia" }
+4271 = { "Dionýsiás" "Dionýsiás" }
+
+# Iraq Arabi
+406 = { "Aúdattha" "Aúdattha" }
+409 = { "Karbeláton" "Karbeláton" }
+410 = { "Babylónia" "Babylón" }
+2310 = { "Bírtha ton Tígri" "Bírtha ton Tígri" }
+4291 = { "Óryzópolis" "Óryzópolis" }
+
+# Basra
+408 = { "Vasóra" "Vasóra" }
+2311 = { "Ouranópolis" "Ouranópolis" }
+2312 = { "Seleukía" "Seleukía" }
+4288 = { "Tolmirópolis" "Tolmirópolis" }
 
 ## ARABIA
 
 # Bahrain
-396 = { "Tylos" "Tylos" }
+394 = { "Gérrha" "Gérrha" } # Gerrha
+395 = { "Kaddára" "Kaddára" } # Qatar
+396 = { "Týlos" "Týlos" }
+2340 = { "Lárisa" "Ikáros" }
+2347 = { "Geíra" "Geíra" }
+
+# Pirate Coast
+397 = { "Kabána" "Kabána" }
+398 = { "Rígama" "Rígama" } # Regama
+404 = { "Raouana" "Raouana" }
+2333 = { "Sárko" "Sárko" }
+
+# Oman
+403 = { "Nézba" "Nézba" } # Nizwa
+4285 = { "Touámi" "Touámi" } # Tawam
+4287 = { "Ibería" "Ibería" } # Ibra
+
+# Muscat
+399 = { "Matákion" "Matákion" }
+400 = { "Móscha tis Omana" "Móscha tis Omana" }
+4286 = { "Zúros" "Zúros" }
+
+# Dhofar
+401 = { "Móscha Límen" "Móscha Límen" }
+2341 = { "Serápis" "Serápis" }
+2342 = { "Ásikon" "Ásikon" }
+
+# Mahra
+402 = { "Thialémath" "Thialémath" }
+1099 = { "Dioskoúria" "Dioskoúria" }
+4284 = { "Néogilla" "Néogilla" }
 
 # Hadramut
-2343 = { "Adrramyta" "Adrramyta" }
+389 = { "Trétos" "Trétos" }
+2343 = { "Adramyta" "Adramyta" }
+4283 = { "Assýrrheia" "Assýrrheia" }
 
-## MAGHREB
+# Lower Yemen
+388 = { "Eudaímon" "Eudaímon" } # Aden
+2345 = { "Sabbátha" "Sabbátha" }
+4280 = { "Saoúe" "Saoúe" }
+
+# Tihama al-Yemen
+387 = { "Moúza" "Moúza" }
+2346 = { "Akmí" "Akmí" }
+4279 = { "Taba" "Taba" }
+
+# Upper Yemen
+390 = { "Sabápolis" "Sabápolis" }
+2344 = { "Mariába" "Mariába" }
+4281 = { "Antamár" "Antamár" }
+
+# Asir
+386 = { "Býsa" "Býsa" }
+391 = { "Negrána" "Negrána" }
+4282 = { "Karminákon" "Karminákon" }
+
+# Al-Yamamah
+2335 = { "Chariátha" "Chariátha" } # Qaryat
+2336 = { "Laíla" "Laíla" } # Layla
+2339 = { "Iábrin" "Iábrin" } # Yabrin
+4275 = { "Iamáma" "Iamáma" } # Yamamah
+
+# Al-Qasim
+392 = { "Deriána" "Deriána" }
+2337 = { "Beáona" "Beáona" } # Biavanna
+4273 = { "Kairetána" "Kairetána" }
+4274 = { "Soutería" "Soutería" }
+
+# Mecca
+385 = { "Makorába" "Makorába" } # Mecca
+2331 = { "Arga" "Arga" }
+2332 = { "Latha" "Latha" }
+4277 = { "Típha" "Típha" } # Ta'if
+4278 = { "Ambí" "Ambí" }
+
+# Medina
+384 = { "Iathríppa" "Iathríppa" } # Yathrib
+2329 = { "Iámbia" "Iámbia" } # Yanbu
+2330 = { "Sálamis tis Arabía" "Sálamis tis Arabía" }
+
+# An Nafud
+393 = { "Gaiápolis" "Gaiápolis" }
+2338 = { "Aphárion" "Aphárion" } # Hafar
+4272 = { "Dédan" "Dédan" } # Ha'il
+
+# Tabuk
+383 = { "Baklánaza" "Baklánaza" }
+2328 = { "Ioúla" "Ioúla" }
+4268 = { "Elána" "Elána" }
+4269 = { "Phoínikon Komí" "Phoínikon Komí" }
+
+# North Morocco
+# MAGHREB
+334 = {"Tingís" "Tingís"}
+335 = {"Russadeíron" "Russadeíron"}
+1751 = {"Septón" "Septón"}
+4561 = {"Tamoúda" "Tamoúda"}
+4563 = {"Sála" "Sála"}
+
+# Gharb
+342 = {"Lixós" "Lixós"}
+345 = {"Esoúria" "Esoúria"}
+2469 = {"Ásama" "Ásama"}
+4564 = {"Anphós" "Anphós"}
+
+# Southern Morocco
+347 = {"Maúris" "Maúris"}
+1110 = {"Gadeíra tou Nótou" "Gadeíra tou Nótou"}
+2470 = {"Purphýron" "Purphýron"}
+
+# Macaronesia
+366 = {"Planáreia" "Planáreia"}
+368 = {"Margaritária" "Margaritária"}
+4565 = {"Neuárion" "Neuárion"}
+
+# Central Morocco
+343 = {"Neá Olýmpia" "Neá Olýmpia"}
+344 = {"Méntina" "Méntina"}
+2467 = {"Oualúbilis" "Oualúbilis"}
+2468 = {"Sétton" "Sétton"}
+
+# Sus
+348 = {"Ádramonos" "Ádramonos"}
+2464 = {"Oúrsata" "Oúrsata"}
+2466 = {"Dáratos" "Dáratos"}
+4568 = { "Angitatía" "Angitatía" } # Demnate
+
+# Tafilalt
+346 = { "Ritsána" "Ritsána" } # Tafilalt
+349 = {"Axára" "Axára"}
+2460 = {"Sárion" "Sárion"}
+
+# Algiers
+336 = {"Pomáreia" "Pomáreia"}
+2465 = {"Maúrion" "Maúrion"}
+4562 = {"Deúinos" "Deúinos"}
+
+# Barbary Coast
+337 = {"Uníkon" "Uníkon"}
+338 = {"Tipása" "Tipása"}
+2461 = { "Ámidara" "Ámidara" } # Dahra
+
+# Hautes Plains
+2459 = {"Medíx" "Medíx"}
+2462 = { "Arsaneía" "Arsaneía" } # Ouarsenis
+2463 = { "Kástron tis Aphrikís" "Kástron tis Aphrikís" } # Kasdir
+
+# Ouled Nail
+350 = {"Teiskrári" "Teiskrári"}
+351 = {"Ádebeskra" "Ádebeskra"}
+2458 = {"Oúdana" "Oúdana"}
 
 # Kabylia
-340 = { "Constantina" "Constantina" }
+339 = {"Phirmia" "Phirmia"}
+340 = {"Kírta" "Kírta"}
+1882 = {"Aphrodisíou" "Aphrodisíou"}
 
 # North Sahara
-352 = { "Justiniania" "Justiniania" }
+352 = {"Kápson" "Kápson"}
+2450 = {"Kýdammos" "Kýdammos"}
+2456 = {"Toúkert" "Toúkert"}
+2457 = {"Moúsabiton" "Áthtai"}
+2472 = {"Arkélon" "Arkélon"}
+
+# Tunisia
+341 = {"Karchedón" "Karchedón"}
+2454 = {"Sínga Benérion" "Sínga Benérion"}
+2455 = {"Zarýtos" "Zarýtos"}
+2473 = {"Adrýmeton" "Adrýmeton"}
+4566 = {"Kamoúneia" "Kamoúneia"}
+
+# Djerba
+353 = {"Takapís" "Takapís"}
+2453 = {"Taphroúria" "Taphroúria"}
+2954 = {"Menínx" "Menínx"}
+
+# Fezzan
+2448 = {"Phazanía" "Phazanía"}
+2449 = {"Sákan" "Sákan"}
+2474 = {"Gárama" "Gárama"}
+4567 = {"Ákara" "Ákara"}
+
+# Tripolitania
+354 = {"Trípolis" "Trípolis"}
+355 = {"Sýrtis" "Sýrtis"}
+2451 = {"Thoúbaktis" "Thoúbaktis"}
+2452 = {"Sábraton" "Sábraton"}
+
+## IBERIA
+
+# Toledo
+219 = {"Toledóm" "Toledóm"}
+221 = {"Spartáreia" "Spartáreia"}
+2751 = {"Arkavíka" "Arkavíka"}
+2754 = {"Arriáka" "Arriáka"}
+4547 = {"Alába" "Alába"}
+
+# Valencia
+220 = {"Oualentía" "Oualentía"}
+1750 = {"Ákra Leúke" "Ákra Leúke"}
+4549 = {"Saitabón" "Saitabón"}
+4550 = {"Kastrópolis" "Kastrópolis"}
+
+# Catalonia
+197 = {"Rouskínon" "Rouskínon"}
+212 = {"Geróunda" "Geróunda"}
+213 = {"Barkinón" "Barkinón"}
+2987 = {"Ourgellón" "Ourgellón"}
+2988 = {"Tárraga" "Tárraga"}
+
+# Aragon
+211 = {"Óska" "Óska"}
+214 = {"Sadoúka" "Sadoúka"}
+2990 = {"Turbóleton" "Turbóleton"}
+4557 = {"Bilbilión" "Bilbilión"}
+
+# Vasconia
+209 = {"Ouaskonía" "Ouaskonía"}
+210 = {"Pompeiópolis" "Pompeiópolis"}
+2989 = {"Ríg?n" "Ríg?n"}
+
+# South Castile
+217 = {"Miákon" "Miákon"}
+2755 = {"Ouría" "Ouría"}
+4551 = {"Ábela" "Ábela"}
+4789 = {"Segóubeia" "Segóubeia"}
+
+# North Castile
+215 = {"Vállis Tolitón" "Vállis Tolitón"}
+1745 = {"Kantabría" "Kantabría"}
+1746 = {"Kástron" "Kástron"}
+4552 = {"Pallantía" "Pallantía"}
+
+# Leon
+207 = {"Astouría" "Astouría"}
+208 = {"Galbiána" "Galbiána"}
+216 = {"Hermandíke" "Hermandíke"}
+4553 = {"Okelodoúron" "Okelodoúron"}
+
+# Galicia
+206 = {"Brigántion" "Brigántion"}
+4554 = {"Louké?nses" "Louké?nses"}
+4555 = {"Pons Vetéra" "Pons Vetéra"}
+4558 = {"Boúrgas" "Boúrgas"}
+
+# Beiras
+228 = {"Visseía" "Visseía"}
+231 = {"Pórtos Limén" "Pórtos Limén"}
+232 = {"Breganíke" "Breganíke"}
+1851 = {"Aiminíon" "Aiminíon"}
+4556 = {"Abérion" "Abérion"}
+
+# Alentejo
+227 = {"Ulyssíbon" "Ulyssíbon"}
+229 = {"Augoústa" "Augoústa"}
+230 = {"Kynetíon" "Kynetíon"}
+4150 = {"Eborákon" "Eborákon"}
+4787 = {"Patagóseia" "Patagóseia"}
+
+# Extremadura
+218 = {"Emérita" "Emérita"}
+1747 = {"Kaisáreia" "Kaisáreia"}
+4788 = {"Ambrósia" "Ambrósia"}
+
+# Lower Andalucia
+224 = {"Ispális" "Ispális"}
+225 = {"Kordýbe" "Kordýbe"}
+1748 = {"Gaíon" "Gaíon"}
+1749 = {"Gádeira" "Gádeira"}
+4548 = {"Onóba" "Onóba"}
+
+# Upper Andalucia
+222 = {"Piktenón" "Piktenón"}
+223 = {"Ilíberis" "Ilíberis"}
+226 = {"Herakléion" "Herakléion"}
+4546 = {"Maínake" "Maínake"}
+
+# Baleares
+333 = {"Himetsín" "Himetsín"}
+4559 = {"Hielláton" "Hielláton"}
+4560 = {"Pityoússa" "Pityoússa"}
+
+## Khorasan/Chorasmia
+
+# Golestan
+417 = { "Gelaiápolis" "Gelaiápolis" }
+426 = { "Ámo" "Amárdeia" }
+2214 = { "Hirkaníon" "Hirkaníon" } # Hyrcania 
+4339 = { "Gélaia" "Gélaia" }
+4341 = { "Zadrakárta" "Zadrakárta" }
+
+# Mashhad
+2221 = { "Soúsia" "Soúsia" } # Susia
+2235 = { "Adoú Borsa" "Adoú Borsa" } # Adur Burzen-Mihr
+2236 = { "Bouzángírdis" "Bouzángírdis" } # Bojnord
+4326 = { "Aparisáchara" "Aparisáchara" } # Abarshahr
+
+# Herat
+446 = { "Áría" "Áría" } # Aria
+4324 = { "Gourión" "Gourión" } # Ghuriyan
+4325 = { "Sarákis" "Sarákis" } # Sarakhs 
+
+# Birjand
+436 = { "Pýrikand" "Pýrikand" } # "Fortified Fort"
+4334 = { "Púli Chorasánites" "Púli Chorasánites" } # "Khorasanian Gate"
+4336 = { "Tabán" "Tabán" } # Tun 
+
+# Sistan
+435 = { "Drangianí" "Drangianí" } # Drangiana
+2224 = { "Charoúmeia" "Charoúmeia" } # "Happy" 
+2229 = { "Boúst" "Boúst" } # "City of Andronikos"
+2230 = { "Sáchansoura" "Sáchansoura" } # Chakhansur
+
+# Makran
+434 = { "Poúra" "Poúra" } # Bampur
+575 = { "Ichthyophágopolis" "Ichthyophágopolis" } # "Fish-eater City"
+2231 = { "Rambakía" "Rambakía" } # Rhambacia
+2232 = { "Bouchánapolis" "Bouchánapolis" } # Buqan 
+2233 = { "Tíz" "Tíz" } # Tiz 
+
+# Kalat
+576 = { "Pýrgos" "Pýrgos" } # "Fort" 
+577 = { "Ochúromion" "Ochúromion" } # "Fortress"
+2068 = { "Stoíkýpos" "Stoíkýpos" } # "Cost"
+
+# Ghor
+447 = { "Alexandrópolis" "Alexandrópolis" } # Alexandria Arachosia 
+449 = { "Goúra" "Goúra" } # Ghor
+2225 = { "Bamikána" "Bamikána" } # Bamyan
+
+# Kabulistan
+448 = { "Gázaka" "Alexándreia Opianí" } # Alexandria Opiana 
+451 = { "Kóphen" "Kóphen" } # Kabul
+452 = { "Baláskia" "Baláskia" } # Balascia
+578 = { "Óroneia" "Óroneia" } # "Mountain"
+2226 = { "Nágara" "Nágara" } # Nagara 
+
+# Merv
+444 = { "Óxopolis" "Óxopolis" } # Oxus
+445 = { "Margianí" "Margianí" } # Merv
+2350 = { "Arsákipolis" "Arsákipolis" } # "City of Arsaces" 
+
+# Balkh
+450 = { "Báktra" "Báktra" } # Bactra
+2227 = { "Áornos" "Áornos" } # Aornos
+2228 = { "Maimaní" "Maimaní" } # Maymana
+
+# Iraq E Ajam
+427 = { "Hekatómpylos" "Hekatómpylos" } # Hecatompylos
+428 = { "Rhágai" "Rhágai" }
+2213 = { "Chúrrha" "Chúrrha" }
+2216 = { "Arsákeia" "Arsákeia" }
+4337 = { "Sáoua" "Sáoua" }
+
+# Tabriz
+416 = { "Taúres" "Taúres" }
+424 = { "Artábila" "Artábila" }
+2206 = { "Oúrime" "Oúrime" }
+2207 = { "Phráta" "Phráta" }
+4304 = { "Achoías" "Achoías" }
+
+# Luristan
+413 = { "Saporópolis" "Saporópolis" }
+414 = { "Ekbátana" "Ekbátana" }
+2209 = { "Elymaís" "Elymaís" }
+2210 = { "Kirmanópolis" "Kirmanópolis" }
+
+# Shahrizor
+415 = { "Kórkura" "Kórkura" }
+2211 = { "Nikaía Nialía" "Nikaía Nialía" }
+4293 = { "Árbila" "Árbila" }
+4294 = { "Gýdnion" "Gýdnion" }
+
+# Kerman
+432 = { "Kírman" "Kírman" }
+2220 = { "Árkabam" "Árkabam" }
+2234 = { "Raséngana" "Raséngana" }
+4345 = { "Sergána" "Sergána" }
+
+# Persian Gulf Coast
+430 = { "Mesámbria" "Mesámbria" }
+2219 = { "Goúranga" "Goúranga" }
+2223 = { "Oúteia" "Oúteia" }
+4332 = { "Serápha" "Serápha" }
+
+# Mogostan
+431 = { "Omérizad" "Omérizad" }
+2999 = { "Órgana" "Órgana" }
+4327 = { "Idáska" "Idáska" }
+
+# Farsistan
+2218 = { "Achánia" "Achánia" }
+4329 = { "Tháspis" "Tháspis" }
+4330 = { "Tarrhabía" "Tarrhabía" }
+4331 = { "Dindélla" "Dindélla" }
+
+# Azerbaijan
+2212 = { "Aganzána" "Zangán" }
+2215 = { "Kaspía" "Kaspía" }
+4300 = { "Gázaka" "Gázaka" }
+4338 = { "Basilópolis" "Basilópolis" }
+
+# Isfahan
+429 = { "Aspazána" "Aspazána" }
+433 = { "Issátis" "Issátis" }
+2222 = { "Artachána" "Artachána" }
+4171 = { "Niphaúnda" "Niphaúnda" }
+4335 = { "Kassiána" "Kassiána" }
+
+## CENTRAL ASIA
+
+# Ferghana
+458 = { "Hoúkand" "Hoúkand" } # Kokand
+460 = { "Mabárannái" "Mabárannái" } # Mavarannahr
+1967 = { "Kyroúpolis" "Kyroúpolis" } # Cyropolis
+
+# Arys
+457 = { "Saískánd" "Saískánd" } # Tashkent
+2356 = { "Simkánd" "Simkánd" } # Shymkent
+2364 = { "Tálas" "Tálas" } # Talas/Taraz
+
+# Kyzylkum
+2363 = { "Phúsakánd" "Phúsakánd" } # Atakent, "Forefathers' City"
+
+# Transoxiana
+442 = { "Bouchára" "Bouchára" } # Bukhara
+453 = { "Eúkratídeia" "Eúkratídeia" } # Eucratideia
+454 = { "Marakánda" "Marakánda" } # Samarkand
+
+# Termez
+1968 = { "Alexándreia Eschatí" "Alexándreia Eschatí" } # Alexandria Eschate
+4343 = { "Thérmai" "Thérmai" } # Termez
+4344 = { "Nautáka" "Nautáka" } # Kish
+
+# Transcaspia
+437 = { "Pollaíorion" "Pollaíorion" } # "Many Peaks"
+438 = { "Melámmos" "Melámmos" } # "Black Sand"
+2349 = { "Neárythreia" "Neárythreia" } # "Red Water"
+
+# Khuzestan
+412 = { "Apológos" "Apológos" }
+2217 = { "Arrhágan" "Arrhágan" }
+4289 = { "Sostrátis" "Sostrátis" }
+4290 = { "Spasínou Chárax" "Spasínou Chárax" }
+4342 = { "Solókis" "Solókis" }
+
+# Kashgaria
+2127 = { "Prásinolimni" "Prásinolimni" } # "Green Lake"
+
+# Khiva
+441 = { "Chorasmiápolis" "Chorasmiápolis" }
+
+## ITALY
+
+# Sicily
+124 = { "Messíni" "Messíni" }
+126 = { "Melíti" "Melíti" }
+2982 = { "Syrakousai" "Syrakousai" }
+
+# Western Sicily
+125 = { "Pánormos" "Pánormos" }
+4736 = { "Drépanon" "Drépanon" }
+4737 = { "Akrágas" "Akrágas" }
+
+# Naples
+121 = { "Neápolis" "Neápolis" }
+2983 = { "Salérnon" "Salérnon" }
+4734 = { "Abellinatíon" "Abellinatíon" }
+
+# Calabria
+123 = { "Kalabría" "Rhígion" }
+1934 = { "Leukanía" "Potentía" }
+2984 = { "Kosentía" "Kosentía" }
+
+# Lazio
+118 = { "Rhómi" "Rhómi" }
+2976 = { "Oúmbreia" "Oúmbreia" }
+4731 = { "Aspolíton" "Aspolíton" }
+4732 = { "Tarrhakína" "Tarrhakína" }
+
+# Corsica Sardinia
+127 = { "Toúris" "Toúris" }
+1247 = { "Korsikí" "Kárdon" }
+2986 = { "Kastrón" "Kastrón" }
+4735 = { "Arbória" "Arbória" }
+
+# Apulia
+122 = { "Apoulía" "Táras" }
+1933 = "Bárion"
+2985 = { "Phókaia" "Phókaia" }
+4733 = { "Moúlizi" "Moúlizi" }
+
+# Central Italy
+119 = { "Ankón" "Ankón" }
+120 = { "Proúsion" "Proúsion" }
+2977 = { "Ourbinón" "Ourbinón" }
