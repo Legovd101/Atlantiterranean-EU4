@@ -1,6 +1,4 @@
 #4122 - Shenkursk
-owner = MOS
-controller = MOS
 culture = uralic
 religion = tengri_pagan_reformed
 base_tax = 1
@@ -17,4 +15,3 @@ discovered_by = AST
 discovered_by = QAS
 discovered_by = eastern
 discovered_by = western
-add_core = MOS

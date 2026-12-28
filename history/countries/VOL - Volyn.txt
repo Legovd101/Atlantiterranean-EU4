@@ -2,6 +2,6 @@ government = monarchy
 add_government_reform = feudalism_reform
 technology_group = eastern
 religion = slavic_pagan
-primary_culture = ruthenian
+primary_culture = pinskian
 capital = 279# Volhynia
 government_rank = 1

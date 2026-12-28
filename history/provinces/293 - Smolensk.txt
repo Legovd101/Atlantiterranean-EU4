@@ -1,7 +1,7 @@
 #293 - Smolensk
 owner = SMO
 controller = SMO
-culture = ryazanian
+culture = smolenian
 religion = slavic_pagan
 base_tax = 4
 base_production = 4

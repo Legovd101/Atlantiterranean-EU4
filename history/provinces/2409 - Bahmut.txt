@@ -1,7 +1,7 @@
 #2409 - Bahmut
 owner = CRI
 controller = CRI
-culture = mishary
+culture = uyghur
 religion = tengri_pagan_reformed
 base_tax = 2
 base_production = 2

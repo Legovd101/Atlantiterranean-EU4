@@ -1,7 +1,7 @@
 #4148 - Luki
 owner = PSK
 controller = PSK
-culture = karelian
+culture = ingrian
 religion = finnish_pagan
 base_tax = 2
 base_production = 1

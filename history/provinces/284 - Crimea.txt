@@ -1,7 +1,7 @@
 #284 - Crimea
 owner = CRI
 controller = CRI
-culture = crimean
+culture = uyghur
 religion = tengri_pagan_reformed
 base_tax = 6
 base_production = 6

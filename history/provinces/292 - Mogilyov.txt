@@ -1,7 +1,7 @@
 #292 - Mogilyov / Mahilyow
 owner = MOG
 controller = MOG
-culture = byelorussian
+culture = pskovian
 religion = slavic_pagan
 base_tax = 2
 base_production = 2

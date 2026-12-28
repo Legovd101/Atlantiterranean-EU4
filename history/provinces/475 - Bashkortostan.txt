@@ -1,6 +1,4 @@
 #475 - Bashkortostan
-owner = KAZ
-controller = KAZ
 culture = bashkir
 religion = tengri_pagan_reformed
 capital = "Bashkort"
@@ -9,7 +7,6 @@ base_tax = 3
 base_production = 3
 base_manpower = 3
 is_city = yes
-add_core = KAZ
 add_core = BSH
 discovered_by = eastern
 discovered_by = muslim

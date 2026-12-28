@@ -1,7 +1,7 @@
 #301 - Ryazan
 owner = RYA
 controller = RYA
-culture = ryazanian
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 5
 base_production = 5

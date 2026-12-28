@@ -1,7 +1,7 @@
 #295 - Moskva
 owner = MOS
 controller = MOS
-culture = russian
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 6
 base_production = 6

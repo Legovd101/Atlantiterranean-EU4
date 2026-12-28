@@ -1,7 +1,7 @@
 #4147 - Rostov (includes Uglich)
 owner = RSO
 controller = RSO
-culture = russian
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 3
 base_production = 3

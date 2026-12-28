@@ -1,6 +1,4 @@
 #1083 - Vetluga ( formerly Zavolochye )
-owner = MOS
-controller = MOS
 capital = "Yur"
 culture = uralic
 religion = tengri_pagan_reformed
@@ -9,7 +7,6 @@ base_tax = 3
 base_production = 3
 base_manpower = 2
 is_city = yes
-add_core = MOS
 discovered_by = eastern
 discovered_by = western
 discovered_by = GOL

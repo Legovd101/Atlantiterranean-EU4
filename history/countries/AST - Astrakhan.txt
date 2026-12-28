@@ -1,13 +1,12 @@
 government = tribal
 add_government_reform = steppe_horde
 primary_culture = astrakhani
-religion = sunni
+religion = tengri_pagan_reformed
 technology_group = nomad_group
-capital = 464	# Astrakhan
+capital = 314# Astrakhan
 religious_school = hanafi_school
-
-1459.1.1 = {
-	monarch = {
+1459.1.1 = { 
+	monarch = { 
 		name = "Mahmud"
 		dynasty = "Genghisid"
 		adm = 1
@@ -16,9 +15,8 @@ religious_school = hanafi_school
 	}
 	add_piety = 0.1
 }
-
-1459.1.1 = {
-	heir = {
+1459.1.1 = { 
+	heir = { 
 		name = "Qasim"
 		monarch_name = "Qasim I"
 		dynasty = "Genghisid"
@@ -30,9 +28,8 @@ religious_school = hanafi_school
 		mil = 3
 	}
 }
-
-1476.1.1 = {
-	monarch = {
+1476.1.1 = { 
+	monarch = { 
 		name = "Qasim I"
 		dynasty = "Genghisid"
 		adm = 2
@@ -40,9 +37,8 @@ religious_school = hanafi_school
 		mil = 3
 	}
 }
-
-1476.1.1 = {
-	heir = {
+1476.1.1 = { 
+	heir = { 
 		name = "Abdul-Karim"
 		monarch_name = "Abdul-Karim"
 		dynasty = "Gengishid"
@@ -54,9 +50,8 @@ religious_school = hanafi_school
 		mil = 0
 	}
 }
-
-1495.1.1 = {
-	monarch = {
+1495.1.1 = { 
+	monarch = { 
 		name = "Abdul-Karim"
 		dynasty = "Genghisid"
 		adm = 2
@@ -64,9 +59,8 @@ religious_school = hanafi_school
 		mil = 0
 	}
 }
-
-1495.1.1 = {
-	heir = {
+1495.1.1 = { 
+	heir = { 
 		name = "Jani Beg"
 		monarch_name = "Jani Beg I"
 		dynasty = "Genghisid"
@@ -78,9 +72,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1515.1.1 = {
-	monarch = {
+1515.1.1 = { 
+	monarch = { 
 		name = "Jani Beg I"
 		dynasty = "Genghisid"
 		adm = 2
@@ -88,9 +81,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1523.1.1 = {
-	monarch = {
+1523.1.1 = { 
+	monarch = { 
 		name = "Husayn"
 		dynasty = "Genghisid"
 		adm = 1
@@ -98,9 +90,8 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1531.1.1 = {
-	monarch = {
+1531.1.1 = { 
+	monarch = { 
 		name = "Qasim II"
 		dynasty = "Genghisid"
 		adm = 1
@@ -108,9 +99,8 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1532.1.1 = {
-	monarch = {
+1532.1.1 = { 
+	monarch = { 
 		name = "Ak Köbek"
 		dynasty = "Genghisid"
 		adm = 3
@@ -118,9 +108,8 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1533.1.1 = {
-	monarch = {
+1533.1.1 = { 
+	monarch = { 
 		name = "Abdul-Rahman"
 		dynasty = "Genghisid"
 		adm = 0
@@ -128,9 +117,8 @@ religious_school = hanafi_school
 		mil = 3
 	}
 }
-
-1537.1.1 = {
-	monarch = {
+1537.1.1 = { 
+	monarch = { 
 		name = "Darwish Ali"
 		dynasty = "Genghisid"
 		adm = 2
@@ -138,9 +126,8 @@ religious_school = hanafi_school
 		mil = 0
 	}
 }
-
-1540.1.1 = {
-	monarch = {
+1540.1.1 = { 
+	monarch = { 
 		name = "Abdul-Rahman"
 		dynasty = "Genghisid"
 		adm = 0
@@ -148,9 +135,8 @@ religious_school = hanafi_school
 		mil = 3
 	}
 }
-
-1545.1.1 = {
-	monarch = {
+1545.1.1 = { 
+	monarch = { 
 		name = "Ak Köbek"
 		dynasty = "Genghisid"
 		adm = 3
@@ -158,9 +144,8 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1546.1.1 = {
-	monarch = {
+1546.1.1 = { 
+	monarch = { 
 		name = "Yamghurchi"
 		dynasty = "Genghisid"
 		adm = 1
@@ -168,9 +153,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1547.1.1 = {
-	monarch = {
+1547.1.1 = { 
+	monarch = { 
 		name = "Ak Köbek"
 		dynasty = "Genghisid"
 		adm = 3
@@ -178,9 +162,8 @@ religious_school = hanafi_school
 		mil = 1
 	}
 }
-
-1550.1.1 = {
-	monarch = {
+1550.1.1 = { 
+	monarch = { 
 		name = "Yamghurchi"
 		dynasty = "Genghisid"
 		adm = 1
@@ -188,9 +171,8 @@ religious_school = hanafi_school
 		mil = 2
 	}
 }
-
-1554.1.1 = {
-	monarch = {
+1554.1.1 = { 
+	monarch = { 
 		name = "Darwish Ali"
 		dynasty = "Genghisid"
 		adm = 2
@@ -198,5 +180,5 @@ religious_school = hanafi_school
 		mil = 0
 	}
 }
-
 # Astrakhan conquered by Russia 1556.6.2
+government_rank = 1

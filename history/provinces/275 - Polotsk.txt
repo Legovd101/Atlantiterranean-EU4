@@ -1,7 +1,7 @@
 #275 - Polotsk
 owner = PLT
 controller = PLT
-culture = byelorussian
+culture = pskovian
 religion = slavic_pagan
 base_tax = 4
 base_production = 4

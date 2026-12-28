@@ -1,7 +1,7 @@
 #286 - Azow
 owner = VEN
 controller = VEN
-culture = crimean
+culture = pontic_greek
 religion = tengri_pagan_reformed
 base_tax = 3
 base_production = 3

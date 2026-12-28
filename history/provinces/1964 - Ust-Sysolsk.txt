@@ -1,6 +1,4 @@
 #Ust-Sysolsk
-owner = MOS
-controller = MOS
 culture = uralic
 religion = tengri_pagan_reformed
 base_tax = 1
@@ -12,4 +10,3 @@ is_city = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = MOS

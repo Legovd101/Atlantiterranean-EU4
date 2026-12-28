@@ -1,6 +1,4 @@
 #1079 - Viatka
-owner = MOS
-controller = MOS
 capital = "Hlynov"
 culture = uralic
 religion = tengri_pagan_reformed
@@ -9,7 +7,6 @@ base_tax = 3
 base_production = 3
 base_manpower = 4
 is_city = yes
-add_core = MOS
 discovered_by = western
 discovered_by = eastern
 discovered_by = GOL

@@ -1,7 +1,7 @@
 #283 - Zaporozhia
 owner = CRI
 controller = CRI
-culture = crimean
+culture = ruthenian
 religion = tengri_pagan_reformed
 base_tax = 1
 base_production = 1

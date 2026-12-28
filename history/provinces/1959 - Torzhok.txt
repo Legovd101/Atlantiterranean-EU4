@@ -1,7 +1,7 @@
 #Torzhok
-owner = KRL
-controller = KRL
-culture = russian
+owner = BDK
+controller = BDK
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 3
 base_production = 3
@@ -12,4 +12,4 @@ is_city = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = KRL
+add_core = BDK

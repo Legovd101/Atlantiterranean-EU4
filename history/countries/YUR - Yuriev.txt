@@ -4,4 +4,4 @@ government_rank = 1
 technology_group = eastern
 religion = slavic_pagan
 capital = 4253
-primary_culture = russian
+primary_culture = vyatichian

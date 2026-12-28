@@ -3,5 +3,5 @@ add_government_reform = feudalism_reform
 technology_group = eastern
 religion = slavic_pagan
 primary_culture = ruthenian
-capital = 280# Kiev
+capital = 4529# Kiev
 government_rank = 1

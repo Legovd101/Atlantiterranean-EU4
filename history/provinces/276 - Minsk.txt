@@ -1,7 +1,7 @@
 #276 - Minsk
 owner = PNS
 controller = PNS
-culture = byelorussian
+culture = pinskian
 religion = slavic_pagan
 base_tax = 3
 base_production = 3

@@ -1,7 +1,7 @@
 #4246 - Mstislav
 owner = MOG
 controller = MOG
-culture = byelorussian
+culture = pskovian
 religion = slavic_pagan
 base_tax = 1
 base_production = 1

@@ -1,6 +1,7 @@
 #Kargopol
-owner = MOS
-controller = MOS
+owner = BLO
+controller = BLO
+add_core = BLO
 culture = uralic
 religion = tengri_pagan_reformed
 base_tax = 3
@@ -12,4 +13,3 @@ is_city = yes
 discovered_by = eastern
 discovered_by = western
 discovered_by = nomad_group
-add_core = MOS

@@ -1,7 +1,7 @@
 #4537 - Nowogrodek
 owner = PNS
 controller = PNS
-culture = byelorussian
+culture = pinskian
 religion = slavic_pagan
 base_tax = 2
 base_production = 1

@@ -1,6 +1,4 @@
 #Cherdyn
-owner = MOS
-controller = MOS
 capital = "Cherdyn"
 culture = uralic
 religion = tengri_pagan_reformed#Sami Shamanism
@@ -13,4 +11,3 @@ discovered_by = eastern
 discovered_by = nomad_group
 extra_cost = 8
 center_of_trade = 1
-add_core = MOS

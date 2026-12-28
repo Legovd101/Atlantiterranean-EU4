@@ -1,7 +1,7 @@
 #Turov
 owner = KIE
 controller = KIE
-culture = byelorussian
+culture = pinskian
 religion = slavic_pagan
 base_tax = 1
 base_production = 1

@@ -1,7 +1,7 @@
 #4243 - Toropets
 owner = VTB
 controller = VTB
-culture = byelorussian
+culture = pskovian
 religion = slavic_pagan
 base_tax = 2
 base_production = 2

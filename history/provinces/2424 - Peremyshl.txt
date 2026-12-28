@@ -1,6 +1,6 @@
 #2424 - Przemysl
-owner = UKR
-controller = UKR
+owner = MOL
+controller = MOL
 culture = ruthenian
 religion = slavic_pagan
 base_tax = 3
@@ -18,4 +18,4 @@ discovered_by = eastern
 discovered_by = western
 discovered_by = ottoman
 discovered_by = muslim
-add_core = UKR
+add_core = MOL

@@ -3,6 +3,6 @@ add_government_reform = principality
 government_rank = 1
 technology_group = eastern
 religion = slavic_pagan
-primary_culture = ryazanian
+primary_culture = smolenian
 capital = 289# Chernigov
 fixed_capital = 289

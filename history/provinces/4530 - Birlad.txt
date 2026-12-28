@@ -1,8 +1,8 @@
 #4530 - Birlad
-owner = UKR
-controller = UKR
-culture = ruthenian
-religion = slavic_pagan
+owner = MOL
+controller = MOL
+culture = tocharian
+religion = mahayana
 capital = "Birlad"
 trade_goods = apiculture
 base_tax = 2
@@ -14,4 +14,4 @@ discovered_by = eastern
 discovered_by = muslim
 discovered_by = ottoman
 discovered_by = nomad_group
-add_core = UKR
+add_core = MOL

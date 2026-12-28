@@ -1,7 +1,7 @@
 #308 - Yaroslavl
 owner = YAR
 controller = YAR
-culture = russian
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 4
 base_production = 4

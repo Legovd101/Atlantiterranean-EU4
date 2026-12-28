@@ -1,6 +1,4 @@
 #Kudymkar
-owner = MOS
-controller = MOS
 capital = "Kudymkar"
 culture = uralic
 religion = tengri_pagan_reformed#Sami Shamanism
@@ -12,4 +10,3 @@ is_city = yes
 discovered_by = western
 discovered_by = eastern
 discovered_by = nomad_group
-add_core = MOS

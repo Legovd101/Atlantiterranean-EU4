@@ -1,6 +1,4 @@
 #1955 - Kholmogory
-owner = MOS
-controller = MOS
 culture = uralic
 religion = tengri_pagan_reformed
 base_tax = 2
@@ -18,4 +16,3 @@ discovered_by = eastern
 discovered_by = western
 extra_cost = 16
 center_of_trade = 2
-add_core = MOS

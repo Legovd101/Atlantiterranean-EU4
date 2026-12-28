@@ -1,7 +1,7 @@
 #4250 - Mologa
 owner = YAR
 controller = YAR
-culture = russian
+culture = vyatichian
 religion = slavic_pagan
 base_tax = 2
 base_production = 2

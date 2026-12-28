@@ -1,7 +1,7 @@
 #4244 - Trubchevsk (Trubchevsk+Starodub+Pochep)
 owner = TRU
 controller = TRU
-culture = ryazanian
+culture = smolenian
 religion = slavic_pagan
 base_tax = 2
 base_production = 2

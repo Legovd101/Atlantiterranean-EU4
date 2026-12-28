@@ -201,6 +201,16 @@
  MKD_ADJ: "Macedonian"
  GRE: "Graíkia"
  GRE_ADJ: "Magna Graecian"
+ GOL: "Burtaston"
+ GOL_ADJ: "Bortasian"
+ KAZ: "Yilpus"
+ KAZ_ADJ: "Ilipusian"
+ AST: "Nuwoš"
+ AST_ADJ: "Nuvosian"
+ BDK: "Badrykun"
+ BDK_ADJ: "Badirian"
+ MOL: "Sigingarpin"
+ MOL_ADJ: "Sengarpian"
 
 
 # Country Renames

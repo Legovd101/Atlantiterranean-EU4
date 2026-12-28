@@ -4,4 +4,4 @@ government_rank = 1
 technology_group = eastern
 religion = slavic_pagan
 capital = 278
-primary_culture = byelorussian
+primary_culture = pinskian

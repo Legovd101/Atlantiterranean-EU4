@@ -4,4 +4,4 @@ government_rank = 1
 technology_group = eastern
 religion = slavic_pagan
 capital = 4244
-primary_culture = ryazanian
+primary_culture = smolenian

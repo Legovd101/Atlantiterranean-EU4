@@ -1,7 +1,7 @@
 #279 - Volhynia
 owner = VOL
 controller = VOL
-culture = ruthenian
+culture = pinskian
 religion = slavic_pagan
 base_tax = 4
 base_production = 4

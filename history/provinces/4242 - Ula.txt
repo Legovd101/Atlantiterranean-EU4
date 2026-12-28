@@ -1,7 +1,7 @@
 #4242 - Ula
 owner = PLT
 controller = PLT
-culture = byelorussian
+culture = pskovian
 religion = slavic_pagan
 base_tax = 2
 base_production = 2

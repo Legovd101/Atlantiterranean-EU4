@@ -1,7 +1,7 @@
 #1778 - Kasimov
 owner = KSM
 controller = KSM
-culture = mishary
+culture = vyatichian
 religion = tengri_pagan_reformed
 base_tax = 4
 base_production = 4

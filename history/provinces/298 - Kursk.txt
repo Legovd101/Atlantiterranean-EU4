@@ -1,7 +1,7 @@
 #298 - Kursk
 owner = KRS
 controller = KRS
-culture = ryazanian
+culture = mishary
 religion = slavic_pagan
 base_tax = 2
 base_production = 1

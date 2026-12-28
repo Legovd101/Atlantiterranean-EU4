@@ -1,7 +1,7 @@
 #1971 - Tsaritsyn
 owner = CRI
 controller = CRI
-culture = mishary
+culture = uyghur
 religion = tengri_pagan_reformed
 base_tax = 3
 base_production = 3

@@ -4,11 +4,11 @@
 ### Modified 22.12.2026 14:38:55 ###
 # Soroka
 # 313 Soroka - 22.12.2026 14:38:55 
-add_core = MOS
-owner = MOS
-controller = MOS
-culture = uralic
-religion = tengri_pagan_reformed
+owner = INN
+controller = INN
+add_core = INN
+culture = karelian
+religion = finnish_pagan
 base_tax = 1
 base_production = 2
 base_manpower = 1
