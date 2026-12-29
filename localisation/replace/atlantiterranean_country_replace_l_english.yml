@@ -211,6 +211,8 @@
  BDK_ADJ: "Badirian"
  MOL: "Sigingarpin"
  MOL_ADJ: "Sengarpian"
+ DAN: "Alba"
+ DAN_ADJ: "Alban"
 
 
 # Country Renames
@@ -218,3 +220,5 @@
  BAZYLIJA_RYMISKIE_ADJ: "Roman"
  JUGOSLAVIJA: "Jugoslávija"
  JUGOSLAVIJA_ADJ: "Iugosclavenian"
+ DALIAO: "Dà Liáo"
+ DALIAO_ADJ: "Chinese"

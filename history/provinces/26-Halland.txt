@@ -4,9 +4,9 @@
 ### Modified 22.12.2026 17:37:33 ###
 # Halland
 # 26 Halland - 22.12.2026 17:37:33 
-add_core = DAN
-owner = DAN
-controller = DAN
+add_core = SWE
+owner = SWE
+controller = SWE
 base_tax = 3
 base_production = 3
 base_manpower = 2

@@ -1,7 +1,7 @@
 government = monarchy
 add_government_reform = principality
 government_rank = 1
-primary_culture = novgorodian
+primary_culture = uralic
 religion = slavic_pagan
 technology_group = eastern
 capital = 312# Beloozero
