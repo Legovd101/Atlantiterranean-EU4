@@ -264,6 +264,7 @@
 2203 = "Kahetowa"
 2204 = "Lyuncza"
 2205 = "Nawicziwo"
+2208 = "Tyrkowa"
 2296 = "Abrijdocz"
 2297 = "Trakha"
 2298 = "Atalika"
