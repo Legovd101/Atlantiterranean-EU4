@@ -1513,7 +1513,6 @@ finno_ugric = { #Ugric
 	graphical_culture = westerngfx
 	
 	uralic = {
-		primary = PRM
 		male_names = {
 			Mikhail Yermolay Matvey Vasiley Pitirim Gerasim Isaak Iona Volod Gavril Yegor Ivan Mikulay Petyr 
 			Kos'ta Öndrey Stepan Ölyöksey Boris Danil Dmitry Pedot Illya Segö Semö Pedör 

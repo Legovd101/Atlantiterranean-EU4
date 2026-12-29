@@ -119,3 +119,43 @@ makedon_reborn_reform = {
 		}
 	}
 }
+
+remnant_liao_government = {
+	icon = "celestial_empire"
+	allow_normal_conversion = no
+	potential = {
+		OR = {
+			has_reform = remnant_liao_government
+			have_had_reform = remnant_liao_government
+		}
+	}
+	maintain_dynasty = yes
+	allow_force_tributary = no
+	valid_for_nation_designer = no
+	lock_level_when_selected = yes
+	factions = {
+		temples
+		enuchs
+		bureaucrats
+	}
+
+	fixed_rank = 3
+	start_territory_to_estates = 0.9
+
+	modifiers = {
+		cavalry_power = 0.1
+		army_tradition = 0.25
+		cavalry_cost = 0.1
+		church_influence_modifier = 0.1
+		nobles_influence_modifier = 0.1
+		burghers_influence_modifier = 0.1
+		autonomy_change_time = 0.25
+		governing_capacity = -100
+	}
+
+	conditional = {
+		allow = { has_dlc = "Mandate of Heaven" }
+		has_meritocracy = yes
+		factions = {}
+	}
+}

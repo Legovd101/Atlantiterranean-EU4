@@ -1,10 +1,27 @@
 government = monarchy
-add_government_reform = feudalism_reform
+add_government_reform = remnant_liao_government
 government_rank = 1
 primary_culture = khitan
 religion = mahayana
-technology_group = western
+technology_group = chinese
 capital = 1858# Wolgast
+1231.10.27 = {
+	europe = {
+		discover_country = WOL
+	}
+	central_asia_region = {
+		discover_country = WOL
+	}
+	pesia_superregion = {
+		discover_country = WOL
+	} 
+	baltic_sea_region = {
+		discover_country = WOL
+	} 
+	mediterrenean_region = {
+		discover_country = WOL
+	} 
+}
 1439.10.27 = { 
 	monarch = { 
 		name = "Yilie"

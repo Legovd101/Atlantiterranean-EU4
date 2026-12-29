@@ -1,6 +1,6 @@
 government = tribal
 add_government_reform = steppe_horde
-primary_culture = kazani
+primary_culture = mansi
 religion = tengri_pagan_reformed
 technology_group = nomad_group
 capital = 1754# Kazan

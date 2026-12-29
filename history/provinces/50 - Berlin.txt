@@ -3,6 +3,7 @@
 owner = BRA
 controller = BRA
 add_core = BRA
+add_claim = WOL
 culture = lower_saxon
 religion = treuweiz
 base_tax = 4

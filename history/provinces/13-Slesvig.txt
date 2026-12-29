@@ -4,9 +4,9 @@
 ### Modified 22.12.2026 17:37:33 ###
 # Slesvig
 # 13 Slesvig - 22.12.2026 17:37:33 
-add_core = SHL
-owner = SHL
-controller = SHL
+add_core = DAN
+owner = DAN
+controller = DAN
 base_tax = 4
 base_production = 4
 base_manpower = 3

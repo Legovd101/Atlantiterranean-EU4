@@ -215,6 +215,8 @@
  EG1_ADJ: "Hellenist"
  EG2: "Kemutuš"
  EG2_ADJ: "Kemetist"
+ DAN: "Alba"
+ DAN_ADJ: "Alban"
 
 
 # Country Renames
@@ -222,3 +224,5 @@
  BAZYLIJA_RYMISKIE_ADJ: "Roman"
  JUGOSLAVIJA: "Jugoslávija"
  JUGOSLAVIJA_ADJ: "Iugosclavenian"
+ DALIAO: "Dà Liáo"
+ DALIAO_ADJ: "Chinese"

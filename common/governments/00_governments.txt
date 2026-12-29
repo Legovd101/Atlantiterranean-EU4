@@ -132,6 +132,7 @@ monarchy = {
 				#Atlantiterranean
 				povitanian_beauraucracy_reform
 				foederatus_government
+				remnant_liao_government
 			}
 		}
 		hereditary_vs_nobility = {
