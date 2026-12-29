@@ -2912,6 +2912,7 @@ byzantine = {
 		}
 	}
 	egyptian_greek = {
+		primary = EG1
 	}
 	hispano_greek = {
 	}
@@ -10524,6 +10525,7 @@ kemetic = {
 	graphical_culture = muslimgfx
 
 	lower_egyptian = {
+		primary = EG2
 		dynasty_names = {
 			Thinis Memphis Abydos Herakleopolis Thebes Itjtawy Avaris Bubastis Sais
 		}
@@ -10536,6 +10538,7 @@ kemetic = {
 	}
 
 	upper_egyptian = {
+		primary = EG2
 		dynasty_names = {
 			Thinis Memphis Abydos Herakleopolis Thebes Itjtawy Avaris Bubastis Sais
 		}

@@ -85,6 +85,7 @@ country_event = {
 					infantry = EG1
 				}
 			}
+			add_yearly_manpower = 2.5
 		}
 		while = {
 			limit = { NOT = { army_size_percentage = 1.0 } }
@@ -168,6 +169,7 @@ country_event = {
 				dynasty = Alexandriotis
 				age = 31
 			}
+			add_treasury = 100
 		}
 		# if = {
 		# 	limit = {
@@ -297,7 +299,29 @@ country_event = {
 	trigger = { tag = EG2 }
 
 	immediate = {
-		FROM = { set_local_autonomy = 50 }
+		FROM = {
+			set_local_autonomy = 50
+			owner = { add_manpower = 1 }
+			hidden_effect = {
+				export_to_variable = {
+					value = development
+					which = ecw_loot
+				}
+				while = {
+					limit = {
+						check_variable = {
+							which = ecw_loot
+							value = 1
+						}
+					}
+					owner = { add_treasury = 1 }
+					subtract_variable = {
+						which = ecw_loot
+						value = 1
+					}
+				}
+			}
+		}
 	}
 	
 	option = { # Dire news
@@ -319,7 +343,29 @@ country_event = {
 	is_triggered_only = yes
 
 	immediate = {
-		FROM = { set_local_autonomy = 50 }
+		FROM = {
+			set_local_autonomy = 50
+			owner = { add_manpower = 1 }
+			hidden_effect = {
+				export_to_variable = {
+					value = development
+					which = ecw_loot
+				}
+				while = {
+					limit = {
+						check_variable = {
+							which = ecw_loot
+							value = 1
+						}
+					}
+					owner = { add_treasury = 1 }
+					subtract_variable = {
+						which = ecw_loot
+						value = 1
+					}
+				}
+			}
+		}
 	}
 	
 	option = { # Dire news

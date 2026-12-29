@@ -68,6 +68,17 @@ on_province_owner_change = {
 		}
 		else = { add_province_triggered_modifier = kemetist_stronghold }
 	}
+	if = {
+		limit = {
+			OR = {
+				has_province_modifier = kemetist_stronghold
+				has_province_modifier = hellenist_stronghold
+			}
+			NOT = { owner = { has_country_flag = egyptian_civil_war } }
+		}
+		remove_province_modifier = kemetist_stronghold
+		remove_province_modifier = hellenist_stronghold
+	}
 }
 
 # province
