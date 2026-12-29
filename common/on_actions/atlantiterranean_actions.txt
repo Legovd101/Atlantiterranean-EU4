@@ -50,4 +50,77 @@ on_province_owner_change = {
 			}
 		}
 	}
+	if = {
+		limit = {
+			owner = {
+				tag = EGY
+				NOT = { has_country_flag = egyptian_civil_war }
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					religion_group = christian
+					religion_group = gnostic
+				}
+			}
+			add_province_triggered_modifier = hellenist_stronghold
+		}
+		else = { add_province_triggered_modifier = kemetist_stronghold }
+	}
+}
+
+# province
+# root = location, from = loser country
+on_battle_won_province = {
+	# if = {
+	# 	limit = {
+	# 		from = {
+	# 			OR = {
+	# 				tag = EG1
+	# 				tag = EG2
+	# 			}
+	# 			has_disaster = egyptian_civil_war
+	# 		}
+	# 		owner = {
+	# 			OR = {
+	# 				tag = EG1
+	# 				tag = EG2
+	# 			}
+	# 			has_disaster = egyptian_civil_war
+	# 			has_country_modifier = wotr_one_year_timer
+	# 			# NOT = { has_country_flag = egyptian_civil_war_pretender_fled }
+	# 		}
+	# 	}
+	# 	owner = { country_event = { id = egyptian_civil_war.200 days = 2 } }
+	# }
+
+	random_events = {
+		1000 = 0
+		100 = egyptian_civil_war.6	# ECW - Opposing Leaders Captured
+	}
+}
+
+on_siege_lost_province = {
+	if = {
+		limit = { owner = { has_country_flag = egyptian_civil_war } }
+		if = {
+			limit = { FROM = { tag = EG1 } }
+			cede_province = EG1
+			EG2 = {
+				country_event = {
+					id = egyptian_civil_war.3
+				}
+			}
+		}
+		if = {
+			limit = { FROM = { tag = EG2 } }
+			cede_province = EG2
+			EG1 = {
+				country_event = {
+					id = egyptian_civil_war.4
+				}
+			}
+		}
+	}
 }

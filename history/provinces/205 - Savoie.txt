@@ -16,3 +16,9 @@ discovered_by = ottoman
 add_core = SWI
 discovered_by = hesperian_tech
 fort_15th = yes
+
+add_permanent_province_modifier = {
+	name = woad_type
+	duration = -1
+	desc = woad_type_tooltip
+}

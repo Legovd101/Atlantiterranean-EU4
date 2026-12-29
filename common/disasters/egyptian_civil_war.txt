@@ -1,0 +1,124 @@
+egyptian_civil_war = {
+	potential = {
+		OR = {
+			tag = EGY
+			tag = EG1
+			tag = EG2
+		}		
+		current_age = age_of_discovery
+		normal_or_historical_nations = yes
+		government = monarchy
+		is_free_or_tributary_trigger = yes
+		uses_doom = no
+		NOT = { has_country_flag = had_egyptian_civil_war  }
+		is_tutorial_active = no
+	}
+
+
+
+	can_start = {
+		current_age = age_of_discovery
+		has_any_disaster = no
+	}
+	
+	can_stop = { 
+		# OR = {
+		# 	has_any_disaster = yes
+		# 	has_regency = yes
+		# 	is_lesser_in_union = yes
+		# }
+		custom_trigger_tooltip = {
+			tooltip = "§YTolerance of heathens§! is at least §G3.0§!"
+			coptic = 3
+		}
+	}
+	
+	ended_by_country_breaking_to_rebels = no
+	
+	
+	progress = {
+		modifier = {
+			factor = 1
+			NOT = { legitimacy = 90 }
+		}
+		modifier = {
+			factor = 3
+			is_year = 1450
+			OR = {
+				has_ruler_modifier = low_fertility
+				ruler_has_personality = infertile_personality
+			}
+		}
+		modifier = {
+			factor = 1
+			NOT = { stability = 1 }
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { stability = 2 }
+		}
+		modifier = {
+			factor = 0.25
+			NOT = { stability = 3 }
+		}
+		modifier = {
+			factor = 0.5
+			NOT = { ADM = 2 }
+		}		
+		modifier = {
+			factor = 0.5
+			NOT = { DIP = 2 }
+		}		
+		modifier = {
+			factor = 0.5
+			NOT = { MIL = 2 }
+		}		
+		
+	}
+	
+	can_end = {
+		OR = {
+			NOT = { exists = EG1 }
+			NOT = { exists = EG2 }
+		}
+		hidden_trigger = {
+			NOT = { has_country_modifier = just_lost_to_rebels }
+		}
+		# custom_trigger_tooltip = {
+		# 	tooltip = war_of_the_roses_end_tooltip_pretender_still_lives
+		# 	NOT = { has_country_modifier = wotr_one_year_timer }
+		# 	NOT = { has_country_flag = egyptian_civil_war_pretender_fled }
+		# }
+	}
+	
+
+
+
+	modifier = {
+		global_unrest = 5
+		mercenary_manpower = 0.125
+	}	
+	
+	
+	on_start = egyptian_civil_war.1
+	on_end = egyptian_civil_war.100
+	
+	on_monthly = {
+		events = {
+		}
+		random_events = { 
+			1000 = 0
+			100 = egyptian_civil_war.2		
+			#3 & 4 are triggered from siege won.
+			100 = egyptian_civil_war.5
+			#6 is triggered from on battle.
+			100 = egyptian_civil_war.7
+			100 = egyptian_civil_war.8	
+			50 = egyptian_civil_war.9
+			#10 & 11 are triggered randomly before the civil war.
+			#12 % 13 triggers for other nations, and fires 14.
+			#101 & 102 are endings for rebel victory.
+		}
+	}
+}
+

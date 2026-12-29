@@ -1,0 +1,133 @@
+graphical_culture = muslimgfx
+
+color = { 105 179 233 } 
+
+revolutionary_colors = { 5  0  1 }
+
+historical_idea_groups = {
+	maritime_ideas
+	defensive_ideas
+	religious_ideas
+	trade_ideas
+	offensive_ideas
+	administrative_ideas
+	economic_ideas
+	expansion_ideas
+}
+
+historical_units = {
+	mamluk_archer
+	mamluk_cavalry_charge
+	mamluk_duel
+	mamluk_musket_charge
+	muslim_mass_infantry
+	muslim_dragoon
+	ali_bey_reformed_infantry
+}
+
+monarch_names = {
+	"Seka #5" = 0
+	"Khayu #5" = 0
+	"Tiu #5" = 0
+	"Thesh #5" = 0
+	"Neheb #5" = 0
+	"Wazner #5" = 0
+	"Mekh #5" = 0
+	"Iry-Hor #5" = 0
+	"Sekhen #5" = 0
+	"Serqer #5" = 0
+	"Narmer #5" = 0
+	"Hor-Aha #5" = 0
+	"Djer #5" = 0
+	"Djet #5" = 0
+	"Den #5" = 0
+	"Semerkhet #5" = 0
+	"Qa'a #5" = 0
+	"Sneferka #5" = 0
+	"Raneb #5" = 0
+	"Nynetjer #5" = 0
+	"Senedj #5" = 0
+	"Neferkara #5" = 0
+	"Hudjefa #5" = 0
+	"Djoser #5" = 0
+	"Sekhemkhet #5" = 0
+	"Sanakht #5" = 0
+	"Khaba #5" = 0
+	"Huni #5" = 0
+	"Sneferu #5" = 0
+	"Khufu #5" = 0
+	"Khafre #5" = 0
+	"Djdefre #5" = 0
+	"Menkaure #5" = 0
+	"Thamphtis #5" = 0
+	"Userkaf #5" = 0
+	"Sahure #5" = 0
+	"Neferefre #5" = 0
+	"Shepseskare #5" = 0
+	"Nyuserre #5" = 0
+	"Unas #5" = 0
+	"Teti #5" = 0
+	"Dejkadre Shemai #5" = 0
+	"Neferkare #5" = 0
+	"Merenhor #5" = 0
+	"Nikare #5" = 0
+	"Intef #5" = 0
+	"Sankhkare Mentuhotep #5" = 0
+	"Menkare #5" = 0
+	"Segerseni #5" = 0
+	"Senusret #5" = 0
+	"Nerikare #5" = 0
+	"Sonbef #5" = 0
+	"Sebkay #5" = 0
+	"Sobekhotep #5" = 0
+	"Dedumose #5" = 0
+	"Sheeshi #5" = 0
+	"Nehesy #5" = 0
+	"Sheneh #5" = 0
+	"Semenre #5" = 0
+	"Rahotep #5" = 0
+	"Nebpehtire Ahmose #5" = 0
+	"Amenhotep #5" = 0
+	"Thutmose #5" = 0
+	"Awybre Hor #5" = 0
+	"Akhenaten #5" = 0
+	"Tutankhamun #5" = 0
+	"Ramesses #5" = 0
+	"Herihor #5" = 0
+	"Piankh #5" = 0
+	"Pinedjem #5" = 0
+	"Masaharta #5" = 0
+	"Menkheperre #5" = 0
+	"Smendes #5" = 0
+	"Sobekkare Sobekneferu #5" = -1
+	"Hatshepsut #5" = -1
+	"Tentamun #5" = -1
+	"Nitocris #5" = -1
+	"Neit #5" = -1
+	"Cleopatra #5" = -1
+	"Neferneferuaten #5" = -1
+	"Nefertiti #5" = -1
+}
+
+leader_names = {
+	Seka Khayu Tiu Thesh Neheb Wazner Mekh "Iry-Hor" Sekhen Serqer Narmer "Hor-Aha"
+	Djer Djet Den Semerkhet "Qa'a" Sneferka Raneb Nynetjer Senedj Neferkara Hudjefa
+	Djoser Sekhemkhet Sanakht Khaba Huni Sneferu Khufu Khafre Djdefre Menkaure
+	Thamphtis Userkaf Sahure Neferefre Shepseskare Nyuserre Unas Teti
+	"Dejkadre Shemai" Neferkare Merenhor Nikare Intef "Sankhkare Mentuhotep"
+	Menkare Segerseni Senusret Nerikare Sonbef Sebkay Sobekhotep Dedumose Sheeshi
+	Nehesy Sheneh Semenre Rahotep "Nebpehtire Ahmose" Amenhotep Thutmose "Awybre Hor"
+	Akhenaten Tutankhamun Ramesses Herihor Piankh Pinedjem Masaharta Menkheperre Smendes
+}
+
+ship_names = {
+	Seka Khayu Tiu Thesh Neheb Wazner Mekh "Iry-Hor" Sekhen Serqer Narmer "Hor-Aha"
+	Djer Djet Den Semerkhet "Qa'a" Sneferka Raneb Nynetjer Senedj Neferkara Hudjefa
+	Djoser Sekhemkhet Sanakht Khaba Huni Sneferu Khufu Khafre Djdefre Menkaure
+	Thamphtis Userkaf Sahure Neferefre Shepseskare Nyuserre Unas Teti
+	"Dejkadre Shemai" Neferkare Merenhor Nikare Intef "Sankhkare Mentuhotep"
+	Menkare Segerseni Senusret Nerikare Sonbef Sebkay Sobekhotep Dedumose Sheeshi
+	Nehesy Sheneh Semenre Rahotep "Nebpehtire Ahmose" Amenhotep Thutmose "Awybre Hor"
+	Akhenaten Tutankhamun Ramesses Herihor Piankh Pinedjem Masaharta Menkheperre Smendes
+	"Sobekkare Sobekneferu" Hatshepsut Tentamun Nitocris Neit Cleopatra Neferneferuaten Nefertiti
+}

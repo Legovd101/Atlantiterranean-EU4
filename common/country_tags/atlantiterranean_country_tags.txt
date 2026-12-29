@@ -25,3 +25,7 @@ YUR = "countries/Yuriev.txt"
 KSM = "countries/Kasimov.txt"
 MOG = "countries/Mogilev.txt"
 BDK = "countries/Badrykun.txt"
+
+# Egyptian Civil War
+EG1 = "countries/Hellenists.txt"
+EG2 = "countries/Kemetists.txt"

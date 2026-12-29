@@ -2,7 +2,7 @@
 owner = VEN
 controller = VEN
 culture = egyptian_greek
-religion = kemetism
+religion = coptic
 capital = "Benghazi"
 trade_goods = livestock
 base_tax = 2

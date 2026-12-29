@@ -2,7 +2,7 @@
 owner = EGY
 controller = EGY
 culture = egyptian_greek
-religion = kemetism
+religion = coptic
 capital = "Bardiyah"
 trade_goods = dates
 base_tax = 1
@@ -16,3 +16,4 @@ discovered_by = ottoman
 discovered_by = eastern
 discovered_by = nomad_group
 add_core = EGY
+add_province_triggered_modifier = hellenist_stronghold

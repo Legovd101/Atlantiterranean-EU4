@@ -1,0 +1,1703 @@
+namespace = egyptian_civil_war
+
+# Start Event
+country_event = {
+	id = egyptian_civil_war.1
+	title = egyptian_civil_war.1.title
+	desc = egyptian_civil_war.1.desc
+		
+	picture = WAR_OF_THE_ROSES_eventPicture
+	major = yes
+	
+	is_triggered_only = yes
+		
+	immediate = {
+		set_country_flag = had_egyptian_civil_war
+		hidden_effect = {
+			add_country_modifier = {
+				name = wotr_one_year_timer
+				duration = 365
+				hidden = yes
+			}
+			every_province = {
+				limit = { has_province_modifier = hellenist_stronghold }
+				add_core = EG1
+				remove_core = EGY
+				cede_province = EG1
+			}
+			change_tag = EG2
+			set_country_flag = egyptian_civil_war
+			declare_war_with_cb = {
+				casus_belli = cb_annex
+				who = EG1
+			}
+		}
+	}
+	
+	option = {		# Support the Hellenists
+		name = egyptian_civil_war.1.a
+
+		country_event = {
+			id = egyptian_civil_war.1.5
+		}
+	}
+}
+
+country_event = {
+	id = egyptian_civil_war.1.5
+	title = egyptian_civil_war.1.5.title
+	desc = egyptian_civil_war.1.5.desc
+		
+	picture = WAR_OF_THE_ROSES_eventPicture
+	major = yes
+	
+	is_triggered_only = yes
+		
+	
+	option = {		# Support the Hellenists
+		name = egyptian_civil_war.1.a
+
+		switch_tag = EG1
+		add_stability = -2
+		if = {
+			limit = {
+				has_states_general_mechanic = yes
+			}
+			change_statists_vs_orangists = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Rights of Man" 
+			}
+			hidden_effect = { add_ruler_personality_ancestor = { key = well_connected } }
+		}
+		add_yearly_manpower = -2.5
+
+		EG1 = {
+			set_country_flag = egyptian_civil_war
+			define_ruler = {
+				dynasty = Alexandriotis
+				age = 31
+			}
+			while = {
+				limit = { NOT = { army_size_percentage = 1.0 } }
+				capital_scope = {
+					infantry = EG1
+				}
+			}
+		}
+		while = {
+			limit = { NOT = { army_size_percentage = 1.0 } }
+			capital_scope = {
+				infantry = EG2
+			}
+		}
+		# if = {
+		# 	limit = {
+		# 		owns = 245		# Yorkshire
+		# 		245 = {
+		# 			NOT = { units_in_province = 1 }
+		# 		}
+		# 	}
+		# 	245 = {
+		# 		add_province_modifier = {
+		# 			name = wotr_local_support_for_york
+		# 			duration = 3650
+		# 		}
+		# 		spawn_rebels = {
+		# 			type = pretender_rebels
+		# 			size = 3
+		# 			leader = "Richard"
+		# 			leader_dynasty = "York"
+		# 			win = yes
+		# 		}
+		# 	}
+		# }
+		# else = {
+		# 	random_owned_province = {
+		# 		limit = {
+		# 			region = british_isles_region
+		# 			OR = {
+		# 				NOT = {
+		# 					root = {
+		# 						any_owned_province = {
+		# 							region = british_isles_region
+		# 							NOT = { units_in_province = 1 }
+		# 						}
+		# 					}
+		# 				}
+		# 				NOT = { units_in_province = 1 }
+		# 			}
+		# 		}
+		# 		add_province_modifier = {
+		# 			name = wotr_local_support_for_york
+		# 			duration = 3650
+		# 		}
+		# 		spawn_rebels = {
+		# 			type = pretender_rebels
+		# 			size = 3
+		# 			leader = "Richard"
+		# 			leader_dynasty = "York"
+		# 			win = yes
+		# 		}
+		# 	}
+		# }
+	}
+
+	option = {		# Support the Kemetists
+		name = egyptian_civil_war.1.b
+
+		add_stability = -3
+		if = {
+			limit = {
+				has_states_general_mechanic = yes
+			}
+			change_statists_vs_orangists = 1
+		}
+		if = {
+			limit = {
+				has_dlc = "Rights of Man" 
+			}
+			hidden_effect = { add_ruler_personality_ancestor = { key = tactical_genius } }
+		}
+		add_yearly_manpower = -2.5
+
+		EG1 = {
+			set_country_flag = egyptian_civil_war
+			define_ruler = {
+				dynasty = Alexandriotis
+				age = 31
+			}
+		}
+		# if = {
+		# 	limit = {
+		# 		owns = 244		# Lancashire
+		# 		244 = {
+		# 			NOT = { units_in_province = 1 }
+		# 		}
+		# 	}
+		# 	244 = {
+		# 		add_province_modifier = {
+		# 			name = wotr_local_support_for_lancaster
+		# 			duration = 3650
+		# 		}
+		# 		spawn_rebels = {
+		# 			type = pretender_rebels
+		# 			size = 3
+		# 			leader = "Edward"
+		# 			leader_dynasty = "Lancaster"
+		# 			win = yes
+		# 		}
+		# 	}
+		# }
+		# else = {
+		# 	random_owned_province = {
+		# 		limit = {
+		# 			region = british_isles_region
+		# 			OR = {
+		# 				NOT = {
+		# 					root = {
+		# 						any_owned_province = {
+		# 							region = british_isles_region
+		# 							NOT = { units_in_province = 1 }
+		# 						}
+		# 					}
+		# 				}
+		# 				NOT = { units_in_province = 1 }
+		# 			}
+		# 		}
+		# 		add_province_modifier = {
+		# 			name = wotr_local_support_for_lancaster
+		# 			duration = 3650
+		# 		}
+		# 		spawn_rebels = {
+		# 			type = pretender_rebels
+		# 			size = 3
+		# 			leader = "Edward"
+		# 			leader_dynasty = "Lancaster"
+		# 			win = yes
+		# 		}
+		# 	}
+		# }
+	}
+}
+
+
+########################################
+# Provinces Declare their Support
+########################################
+
+# Support in Province
+country_event = {
+	id = egyptian_civil_war.2
+	title = egyptian_civil_war.2.title
+	desc = egyptian_civil_war.2.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	
+	trigger = {
+		any_owned_province = {
+			is_overseas = no
+			NOT = { has_province_modifier = wotr_local_support }
+			NOT = { has_province_modifier = wotr_local_support_for_lancaster }
+			NOT = { has_province_modifier = wotr_local_support_for_york }
+			NOT = { has_province_modifier = disgruntled_nobles }
+		}
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	
+	
+	option = {		# This is most welcomed
+		name = egyptian_civil_war.2.a
+		random_owned_province = {
+			limit = {
+				is_overseas = no
+				NOT = { has_province_modifier = wotr_local_support }
+				NOT = { has_province_modifier = wotr_local_support_for_lancaster }
+				NOT = { has_province_modifier = wotr_local_support_for_york }
+				NOT = { has_province_modifier = disgruntled_nobles }
+			}
+			add_province_modifier = {
+				name = wotr_local_support
+				duration = 3650
+			}
+			every_neighbor_province = {
+				limit = {	
+					owned_by = ROOT
+					NOT = { has_province_modifier = wotr_local_support }
+					NOT = { has_province_modifier = wotr_local_support_for_lancaster }
+					NOT = { has_province_modifier = wotr_local_support_for_york }
+					NOT = { has_province_modifier = disgruntled_nobles }
+				}
+				add_province_modifier = {
+					name = wotr_local_support
+					duration = 3650
+				}
+			}
+		}
+		
+	}
+}
+
+# Hellenists sieze [From.GetName]
+country_event = {
+	id = egyptian_civil_war.3
+	title = egyptian_civil_war.3.title
+	desc = egyptian_civil_war.3.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+		
+	is_triggered_only = yes
+
+	trigger = { tag = EG2 }
+
+	immediate = {
+		FROM = { set_local_autonomy = 50 }
+	}
+	
+	option = { # Dire news
+		name = egyptian_civil_war.3.a
+	
+		add_prestige = -3
+	}
+}
+
+# Kemetists sieze [From.GetName]
+country_event = {
+	id = egyptian_civil_war.4
+	title = egyptian_civil_war.4.title
+	desc = egyptian_civil_war.4.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	trigger = { tag = EG1 }
+
+	is_triggered_only = yes
+
+	immediate = {
+		FROM = { set_local_autonomy = 50 }
+	}
+	
+	option = { # Dire news
+		name = egyptian_civil_war.4.a
+	
+		add_prestige = -3
+	}
+}
+
+
+
+
+########################################
+# Internal Problems
+########################################
+
+# Nobles Disgruntled in Province
+country_event = {
+	id = egyptian_civil_war.5
+	title = egyptian_civil_war.5.title
+	desc = egyptian_civil_war.5.desc
+	
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+		any_owned_province = {
+			has_province_modifier = wotr_local_support
+		}
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {		# These gifts should show our gratitude
+		name = egyptian_civil_war.5.a
+		ai_chance = { factor = 50 }
+		add_years_of_income = -0.25
+	}
+	option = {		# It is nothing but their duty
+		name = egyptian_civil_war.5.b
+		ai_chance = { factor = 50 }
+		random_owned_province = {
+			limit = {
+				has_province_modifier = wotr_local_support
+			}
+			remove_province_modifier = wotr_local_support
+			add_province_modifier = {
+				name = disgruntled_nobles
+				duration = 1825
+			}
+		}		
+	}
+}
+
+# Opposing Leaders Captured
+province_event = {
+	id = egyptian_civil_war.6
+	title = egyptian_civil_war.6.title
+	desc = egyptian_civil_war.6.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	trigger = {
+		FROM = {
+			OR = {
+				tag = EG1
+				tag = EG2
+			}
+		}
+		owner = {
+			has_country_flag = egyptian_civil_war
+		}
+	}
+	
+	option = {		# Pardon them
+		name =  egyptian_civil_war.6.a
+		ai_chance = { factor = 50 }
+		owner = {
+			add_legitimacy = -10
+			add_country_modifier = {
+				name = benign_ruler
+				duration = 1825
+			}
+		}
+	}
+	option = {		# Execute them
+		name =  egyptian_civil_war.6.b
+		ai_chance = { factor = 50 }
+		owner = {
+			add_legitimacy = 10
+			add_country_modifier = {
+				name = rebel_leaders_executed
+				duration = 1095
+			}
+		}
+	}
+}
+
+# Soldiers Desert
+country_event = {
+	id =  egyptian_civil_war.7
+	title = egyptian_civil_war.7.title
+	desc = egyptian_civil_war.7.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = { #otherwise option A is too easy
+		manpower_percentage = 0.1
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {		# There is nothing we can do
+		name = egyptian_civil_war.7.a
+		ai_chance = { factor = 10 }
+		add_yearly_manpower = -2.5
+		add_legitimacy = -5
+	}
+	option = {		# Import food from abroad
+		name = egyptian_civil_war.7.b
+		ai_chance = { factor = 70 }
+		add_country_modifier = {
+			name = importing_food
+			duration = 1825
+		}
+	}
+	option = {		# Let them take from the local peasants
+		name = egyptian_civil_war.7.c
+		ai_chance = { factor = 20 }
+		add_country_modifier = {
+			name = plundering_soldiers
+			duration = 1825
+		}
+	}
+}
+
+# Legitimacy Questioned
+country_event = {
+	id =  egyptian_civil_war.8
+	title =  egyptian_civil_war.8.title
+	desc =  egyptian_civil_war.8.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+		NOT = { legitimacy = 50 }
+	}
+	
+	is_triggered_only = yes
+	fire_only_once = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+
+	option = {		# Buy their continued support
+		name =  egyptian_civil_war.8.a
+		ai_chance = { factor = 50 }
+		add_years_of_income = -0.25
+	}
+	option = {		# How dare they question me?
+		name =  egyptian_civil_war.8.b
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = legitimacy_questioned
+			duration = 1825
+		}
+	}
+}
+
+
+########################################
+# Rebel Stronghold & Invasion
+########################################
+
+# Rumors of Large Revolt in Province
+country_event = {
+	id = egyptian_civil_war.9
+	title = egyptian_civil_war.9.title
+	desc = egyptian_civil_war.9.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+		any_owned_province = {
+			# NOT = { region = egypt_region }
+			unrest = 3
+			NOT = { controlled_by = REB }
+			NOT = { has_province_flag = had_large_revolt }
+		}
+	}
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {		# Send money to help the local authorities
+		name = egyptian_civil_war.9.a
+		ai_chance = { factor = 25 }
+		add_years_of_income = -0.75
+		add_dip_power = -50
+	}
+	option = {		# The money is better needed closer to home
+		name = egyptian_civil_war.9.b
+		ai_chance = { factor = 75 }
+		random_owned_province = {
+			limit = {
+				# NOT = { region = british_isles_region }
+				unrest = 3
+				NOT = { controlled_by = REB }
+			}
+			set_province_flag = had_large_revolt
+			if = {
+				limit = { owned_by = EG1 }
+				cede_province = EG2
+			}
+			if = {
+				limit = { owned_by = EG2 }
+				cede_province = EG1
+			}
+			add_province_modifier = {
+				name = rebel_refugees
+				duration = 3650
+			}
+		}
+	}
+}
+
+# Hellenists Clash with Kemetists in [From.GetName]
+province_event = {
+	id = egyptian_civil_war.10
+	title = egyptian_civil_war.10.title
+	desc = egyptian_civil_war.10.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	# is_triggered_only = yes
+	# fire_only_once = yes
+	
+	trigger = {
+		owner = {
+			tag = EGY
+			NOT = { has_country_flag = egyptian_civil_war }
+		}
+		# has_province_modifier = rebel_refugees
+		# has_province_modifier = wotr_local_support_for_lancaster
+		if = {
+			limit = { has_province_modifier = hellenist_stronghold }
+			any_neighbor_province = { has_province_modifier = kemetist_stronghold }
+		}
+		if = {
+			limit = { has_province_modifier = kemetist_stronghold }
+			any_neighbor_province = { has_province_modifier = hellenist_stronghold }
+		}
+	}
+
+	mean_time_to_happen = {
+		months = 36
+		modifier = {
+			factor = 0.75
+			has_province_modifier = hellenist_stronghold
+			num_of_units_in_province = {
+				amount = 5
+				who = EGY
+			}
+			OR = {
+				NOT = { religion_group = christian }
+				NOT = { religion_group = gnostic }
+				NOT = { culture = upper_egyptian }
+				NOT = { culture = lower_egyptian }
+			}
+		}
+		modifier = {
+			factor = 0.75
+			has_province_modifier = kemetist_stronghold
+			unrest = 3
+			OR = {
+				NOT = { religion_group = pagan }
+				culture = lower_egyptian
+				culture = upper_egyptian
+			}
+		}
+	}
+	
+	
+	option = {		# This is a serious threat.
+		name =  egyptian_civil_war.10.a
+		if = {
+			limit = { has_province_modifier = hellenist_stronghold }
+			remove_province_triggered_modifier = hellenist_stronghold
+			add_province_triggered_modifier = kemetist_stronghold
+		}
+		else_if = {
+			limit = { has_province_modifier = kemetist_stronghold }
+			remove_province_triggered_modifier = kemetist_stronghold
+			add_province_triggered_modifier = hellenist_stronghold
+		}
+	}
+}
+
+# # Major Settlement Raided in [From.GetName] # Removed to prevent event spam.
+# province_event = {
+# 	id =   egyptian_civil_war.11
+# 	title =  egyptian_civil_war.11.title
+# 	desc =  egyptian_civil_war.11.desc
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+
+# 	mean_time_to_happen = {
+# 		years = 4
+# 	}
+	
+# 	trigger = {
+# 		owner = {
+# 			tag = EGY
+# 			NOT = { has_country_flag = egyptian_civil_war }
+# 		}
+# 	}
+	
+	
+# 	option = {		# This is a serious threat.
+# 		name = egyptian_civil_war.11.a
+# 		if = {
+# 			limit = { has_province_modifier = hellenist_stronghold }
+# 			remove_province_triggered_modifier = hellenist_stronghold
+# 			add_province_triggered_modifier = kemetist_stronghold
+# 		}
+# 		else_if = {
+# 			limit = { has_province_modifier = kemetist_stronghold }
+# 			remove_province_triggered_modifier = kemetist_stronghold
+# 			add_province_triggered_modifier = hellenist_stronghold
+# 		}
+# 	}
+# }
+
+
+########################################
+# Foreign Support
+########################################
+
+# Support Hellenists
+country_event = {
+	id = egyptian_civil_war.12
+	title = egyptian_civil_war.12.title
+	desc = egyptian_civil_war.12.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+		EG2 = {
+			has_country_flag = egyptian_civil_war
+		}
+		NOT = { tag = EG1 }
+		NOT = { tag = EG2 }
+		OR = {
+			is_neighbor_of = EG1
+			is_neighbor_of = EG2
+			AND = {
+				num_of_cities = 2
+				capital_scope = {
+					OR = {
+						region = egypt_region
+						region = horn_of_africa_region
+						region = mashriq_region
+						region = maghreb_region
+						region = italy_region
+					}
+				}
+			}
+			AND = {
+				OR = {
+					is_rival = EG2
+					EG2 = { is_rival = prev }
+				}
+				any_owned_province = {
+					has_port = yes
+				}
+				458 = { range = root }
+			}
+		}
+		is_subject = no
+		NOT = { alliance_with = EG2 }
+		NOT = { overlord_of = EG2 }
+		NOT = {
+			has_opinion = {
+				who = EG2
+				value = 0
+			}
+		}
+		NOT = { has_country_flag = support_for_hellenists }
+		NOT = { has_country_flag = no_support_for_hellenists }
+		EG2 = {
+			any_owned_province = {
+				OR = {
+					any_neighbor_province = {
+						owned_by = ROOT
+					}
+					has_port = yes
+				}
+				if = {
+					limit = {
+						ROOT = {
+							capital_scope = {
+								region = british_isles_region
+							}
+						}
+					}
+					region = british_isles_region
+				}
+				unit_in_siege = no
+			}
+		}
+	}
+	
+	mean_time_to_happen = {
+		months = 24
+		modifier = {
+			factor = 0.75
+			EG2 = { has_country_modifier = rebel_leaders_executed }
+		}
+		modifier = {
+			factor = 0.5
+			EG2 = { has_country_modifier = wotr_one_year_timer }
+		}
+		modifier = {
+			factor = 2
+			NOT = { num_of_cities = 2 }
+		}
+		modifier = {
+			factor = 2
+			NOT = { num_of_cities = 3 }
+		}
+		modifier = {
+			factor = 3
+			NOT = {
+				OR = {
+					religion_group = christian
+					religion_group = gnostic
+				}
+			}
+		}
+		modifier = {
+			factor = 0.25
+			EG2 = { has_country_modifier = wotr_rebels_resurgent }
+		}
+	}
+	
+	option = {		# Send them a token force
+		name = egyptian_civil_war.12.a
+		trigger = {
+			manpower = 5
+		}
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0.5
+				NOT = { manpower = 7 }
+			}
+			modifier = {
+				factor = 0.5
+				is_at_war = yes
+			}
+			modifier = {
+				factor = 2
+				manpower = 20
+			}
+		}
+		set_country_flag = support_for_hellenists
+		add_manpower = -5
+		hidden_effect = {
+			EG2 = {
+				country_event = { id = egyptian_civil_war.14 }
+			}
+		}
+	}
+	option = {		# Send them some money
+		name = egyptian_civil_war.12.b
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				NOT = { years_of_income = 0.5 }
+				num_of_loans = 5
+			}
+		}
+		trigger = { is_bankrupt = no }
+		set_country_flag = support_for_hellenists
+		add_years_of_income = -0.5
+		hidden_effect = {
+			EG2 = {
+				country_event = { id = egyptian_civil_war.14 }
+			}
+		}
+	}
+	option = {		# We will not support rebels
+		name = egyptian_civil_war.12.c
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0.1
+				OR = {
+					is_rival = EG2
+					EG2 = { is_rival = prev }
+				}
+			}
+			modifier = {
+				factor = 2
+				has_opinion = {
+					who = EG2
+					value = -15
+				}
+			}
+			modifier = {
+				factor = 1.5
+				has_opinion = {
+					who = EG2
+					value = -25
+				}
+			}
+		}
+		set_country_flag = no_support_for_hellenists
+		add_prestige = 10
+	}
+}
+
+# Support Kemetists
+country_event = {
+	id = egyptian_civil_war.13
+	title = egyptian_civil_war.13.title
+	desc = egyptian_civil_war.13.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	trigger = {
+		EG1 = {
+			has_country_flag = egyptian_civil_war
+		}
+		NOT = { tag = EG1 }
+		NOT = { tag = EG2 }
+		OR = {
+			is_neighbor_of = EG1
+			is_neighbor_of = EG2
+			AND = {
+				num_of_cities = 2
+				capital_scope = {
+					OR = {
+						region = egypt_region
+						region = horn_of_africa_region
+						region = mashriq_region
+						region = maghreb_region
+						region = italy_region
+					}
+				}
+			}
+			AND = {
+				OR = {
+					is_rival = EG1
+					EG1 = { is_rival = prev }
+				}
+				any_owned_province = {
+					has_port = yes
+				}
+				358 = { range = root }
+			}
+		}
+		is_subject = no
+		NOT = { alliance_with = EG1 }
+		NOT = { overlord_of = EG1 }
+		NOT = {
+			has_opinion = {
+				who = EG1
+				value = 0
+			}
+		}
+		NOT = { has_country_flag = support_for_kemetists }
+		NOT = { has_country_flag = no_support_for_kemetists }
+		EG1 = {
+			any_owned_province = {
+				OR = {
+					any_neighbor_province = {
+						owned_by = ROOT
+					}
+					has_port = yes
+				}
+				if = {
+					limit = {
+						ROOT = {
+							capital_scope = {
+								region = british_isles_region
+							}
+						}
+					}
+					region = british_isles_region
+				}
+				unit_in_siege = no
+			}
+		}
+	}
+
+	
+	mean_time_to_happen = {
+		months = 24
+		modifier = {
+			factor = 0.75
+			EG1 = { has_country_modifier = rebel_leaders_executed }
+		}
+		modifier = {
+			factor = 0.5
+			EG1 = { has_country_modifier = wotr_one_year_timer }
+		}
+		modifier = {
+			factor = 2
+			NOT = { num_of_cities = 2 }
+		}
+		modifier = {
+			factor = 2
+			NOT = { num_of_cities = 3 }
+		}
+		modifier = {
+			factor = 3
+			OR = {
+				religion_group = christian
+				religion_group = gnostic
+			}
+		}
+		modifier = {
+			factor = 0.25
+			EG1 = { has_country_modifier = wotr_rebels_resurgent }
+		}
+	}
+	
+	option = {		# Send them a token force
+		name = egyptian_civil_war.13.a
+		trigger = {
+			manpower = 5
+		}
+		ai_chance = {
+			factor = 50
+			modifier = {
+				factor = 0.5
+				NOT = { manpower = 7 }
+			}
+			modifier = {
+				factor = 0.5
+				NOT = { manpower = 7 }
+			}
+			modifier = {
+				factor = 0.5
+				is_at_war = yes
+			}
+			modifier = {
+				factor = 2
+				manpower = 20
+			}
+		}
+		set_country_flag = support_for_kemetists
+		add_manpower = -5
+		hidden_effect = {
+			EG1 = {
+				country_event = { id = egyptian_civil_war.14 }
+			}
+		}
+	}
+	option = {		# Send them some money
+		name = egyptian_civil_war.13.b
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0
+				NOT = { years_of_income = 0.5 }
+				num_of_loans = 5
+			}
+		}
+		trigger = { is_bankrupt = no }
+		set_country_flag = support_for_kemetists
+		add_years_of_income = -0.5
+		hidden_effect = {
+			EG1 = {
+				country_event = { id = egyptian_civil_war.14 }
+			}
+		}
+	}
+	option = {		# We will not support rebels
+		name = egyptian_civil_war.13.c
+		ai_chance = {
+			factor = 25
+			modifier = {
+				factor = 0.1
+				OR = {
+					is_rival = EG1
+					EG1 = { is_rival = prev }
+				}
+			}
+			modifier = {
+				factor = 2
+				has_opinion = {
+					who = EG1
+					value = -15
+				}
+			}
+			modifier = {
+				factor = 1.5
+				has_opinion = {
+					who = EG1
+					value = -25
+				}
+			}
+		}
+		set_country_flag = no_support_for_kemetists
+		add_prestige = 10
+	}
+}
+
+# Country Intervenes!
+country_event = {
+	id = egyptian_civil_war.14
+	title = egyptian_civil_war.14.title
+	desc = egyptian_civil_war.14.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	is_triggered_only = yes
+	
+	option = {		# How dare they!
+		name = egyptian_civil_war.14.a
+		add_opinion = {
+			who = FROM
+			modifier = supported_rebels
+		}
+	}
+}
+
+
+########################################
+# The End of the War
+########################################
+
+# The End of the War of the Roses
+country_event = {
+	id = egyptian_civil_war.100
+	title = egyptian_civil_war.100.title
+	desc = egyptian_civil_war.100.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		on_non_estate_disaster_end = yes
+		hidden_effect = {
+			
+			# Clear Flags
+			
+			# Clear Country Modifiers
+			remove_country_modifier = low_fertility
+			remove_country_modifier = importing_food
+			remove_country_modifier = plundering_soldiers
+			remove_country_modifier = legitimacy_questioned
+
+			# Clear Province Modifiers
+			every_owned_province = {
+				if = {
+					limit = {
+						has_province_modifier = wotr_local_support
+					}
+					remove_province_modifier = wotr_local_support
+				}
+				if = {
+					limit = {
+						has_province_modifier = wotr_local_support_for_lancaster
+					}
+					remove_province_modifier = wotr_local_support_for_lancaster
+				}
+				if = {
+					limit = {
+						has_province_modifier = wotr_local_support_for_york
+					}
+					remove_province_modifier = wotr_local_support_for_york
+				}
+				if = {
+					limit = {
+						has_province_modifier = rebel_refugees
+					}
+					remove_province_modifier = rebel_refugees
+				}
+				if = {
+					limit = {
+						has_province_modifier = rebel_stronghold
+					}
+					remove_province_modifier = rebel_stronghold
+				}
+			}
+			clr_country_flag = egyptian_civil_war
+			set_country_flag = egyptian_civil_war_ended
+		}
+	}
+	
+	option = {		# Order has finally been restored
+		name = egyptian_civil_war.100.a
+		add_stability_or_adm_power = yes
+		add_prestige = 50
+		hidden_effect = {
+			if = {
+				limit = {
+					tag = EG2
+				}
+				every_country = {
+					limit = {
+						has_country_flag = support_for_hellenists
+					}
+					country_event = { id = egyptian_civil_war.104 days = 1 }
+				}
+				every_country = {
+					limit = {
+						has_country_flag = support_for_kemetists
+					}
+					country_event = { id = egyptian_civil_war.103 days = 1 }
+				}
+				every_country = {
+					limit = {
+						has_country_flag = no_support_for_hellenists
+					}
+					country_event = { id = egyptian_civil_war.104 days = 1 }
+				}
+			}
+			if = {
+				limit = {
+					tag = EG1
+				}
+				every_country = {
+					limit = {
+						has_country_flag = support_for_kemetists
+					}
+					country_event = { id = egyptian_civil_war.105 days = 1 }
+				}
+				every_country = {
+					limit = {
+						has_country_flag = support_for_hellenists
+					}
+					country_event = { id = egyptian_civil_war.103 days = 1 }
+				}
+				every_country = {
+					limit = {
+						has_country_flag = no_support_for_kemetists
+					}
+					country_event = { id = egyptian_civil_war.105 days = 1 }
+				}
+			}
+		}
+	}
+}
+
+# # House of Lancaster wins the War of the Roses
+# country_event = {
+# 	id = egyptian_civil_war.101
+# 	title = egyptian_civil_war.101.title
+# 	desc = egyptian_civil_war.101.desc
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+
+# 	major = yes
+# 	is_triggered_only = yes
+# 	fire_only_once = yes
+	
+# 	trigger = {
+# 		tag = EGY
+# 		has_disaster = egyptian_civil_war
+# 		has_country_flag = supports_house_of_york
+# 		dynasty = Lancaster
+# 	}
+	
+# 	immediate = {
+# 		hidden_effect = {
+			
+# 			# Clear Flags
+# 			clr_country_flag = supports_house_of_lancaster
+# 			clr_country_flag = supports_house_of_york
+
+# 			# Clear Country Modifiers
+# 			remove_country_modifier = importing_food
+# 			remove_country_modifier = plundering_soldiers
+# 			remove_country_modifier = legitimacy_questioned
+# 			remove_country_modifier = low_fertility
+
+# 			# Clear Province Modifiers
+# 			every_owned_province = {
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support
+# 					}
+# 					remove_province_modifier = wotr_local_support
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_lancaster
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_lancaster
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_york
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_york
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_refugees
+# 					}
+# 					remove_province_modifier = rebel_refugees
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_stronghold
+# 					}
+# 					remove_province_modifier = rebel_stronghold
+# 				}
+# 			}
+# 		}
+# 		set_country_flag = egyptian_civil_war_ended
+# 		end_disaster = egyptian_civil_war
+# 	}
+	
+# 	option = {		# Long live the House of Lancaster!
+# 		name = egyptian_civil_war.101.a
+# 		add_stability_or_adm_power = yes
+# 		add_prestige = -50
+# 		hidden_effect = {
+# 			every_country = {
+# 				limit = {
+# 					has_country_flag = support_for_egyptian_civil_war
+# 				}
+# 				country_event = { id = egyptian_civil_war.103 days = 1 }
+# 			}
+# 		}
+# 	}
+# }
+
+# # House of York wins the War of the Roses
+# country_event = {
+# 	id = egyptian_civil_war.102
+# 	title = egyptian_civil_war.102.title
+# 	desc = egyptian_civil_war.102.desc
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+	
+# 	major = yes
+# 	is_triggered_only = yes
+# 	fire_only_once = yes
+	
+# 	trigger = {
+# 		tag = EGY
+# 		has_disaster = egyptian_civil_war
+# 		has_country_flag = supports_house_of_lancaster
+# 		dynasty = York	
+# 	}
+	
+# 	immediate = {
+# 		hidden_effect = {
+# 			# Clear Flags
+# 			clr_country_flag = supports_house_of_lancaster
+# 			clr_country_flag = supports_house_of_york
+
+# 			# Clear Country Modifiers
+# 			remove_country_modifier = importing_food
+# 			remove_country_modifier = plundering_soldiers
+# 			remove_country_modifier = legitimacy_questioned
+# 			remove_country_modifier = low_fertility
+
+# 			# Clear Province Modifiers
+# 			every_owned_province = {
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support
+# 					}
+# 					remove_province_modifier = wotr_local_support
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_lancaster
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_lancaster
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_york
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_york
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_refugees
+# 					}
+# 					remove_province_modifier = rebel_refugees
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_stronghold
+# 					}
+# 					remove_province_modifier = rebel_stronghold
+# 				}
+# 			}
+# 		}
+# 		set_country_flag = egyptian_civil_war_ended
+# 		end_disaster = egyptian_civil_war
+# 	}
+	
+# 	option = {		# Long live the House of York!
+# 		name = egyptian_civil_war.102.a
+# 		add_stability_or_adm_power = yes
+# 		add_prestige = -50
+# 		hidden_effect = {
+# 			every_country = {
+# 				limit = {
+# 					has_country_flag = support_for_egyptian_civil_war
+# 				}
+# 				country_event = { id = egyptian_civil_war.103 days = 1 }
+# 			}
+# 		}
+# 	}
+# }
+
+# Improved Relations with England
+country_event = {
+	id = egyptian_civil_war.103
+	title = egyptian_civil_war.103.title
+	desc = egyptian_civil_war.103.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		clr_country_flag = support_for_hellenists
+		clr_country_flag = support_for_kemetists
+	}
+	
+	option = {		# Good news
+		name = egyptian_civil_war.103.a
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = egy_support_during_egyptian_civil_war
+			}
+		}
+	}
+}
+
+# Relations Deteriorate with Egypt (Did/Didn't Support Hellenists)
+country_event = {
+	id = egyptian_civil_war.104
+	title = egyptian_civil_war.104.title
+	desc = egyptian_civil_war.104.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		clr_country_flag = support_for_hellenists
+		clr_country_flag = support_for_kemetists
+	}
+	
+	option = {		# Oh...
+		name = egyptian_civil_war.104.a
+		trigger = { NOT = { has_country_flag = no_support_for_hellenists } }
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = egy_supported_rebels_during_egyptian_civil_war
+			}
+		}
+	}
+	option = {		# Good thing we didn't!
+		name = egyptian_civil_war.104.b
+		trigger = { has_country_flag = no_support_for_hellenists }
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = egy_didnt_support_rebels
+			}
+		}
+		clr_country_flag = no_support_for_hellenists
+	}
+}
+
+# Relations Deteriorate with Egypt (Did/Didn't Support Kemetists)
+country_event = {
+	id = egyptian_civil_war.105
+	title = egyptian_civil_war.105.title
+	desc = egyptian_civil_war.105.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+	
+	is_triggered_only = yes
+	
+	immediate = {
+		clr_country_flag = support_for_egyptian_civil_war
+	}
+	
+	option = {		# Oh...
+		name = egyptian_civil_war.105.a
+		trigger = { NOT = { has_country_flag = no_support_for_kemetists } }
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = egy_supported_rebels_during_egyptian_civil_war
+			}
+		}
+	}
+	option = {		# Good thing we didn't!
+		name = egyptian_civil_war.104.b
+		trigger = { has_country_flag = no_support_for_kemetists }
+		FROM = {
+			add_opinion = {
+				who = ROOT
+				modifier = egy_didnt_support_rebels
+			}
+		}
+		clr_country_flag = no_support_for_kemetists
+	}
+}
+
+# # An unrelated dynasty triumphs in the war of the roses.
+# country_event = {
+# 	id = egyptian_civil_war.106
+# 	title = egyptian_civil_war.106.title
+# 	desc = egyptian_civil_war.106.desc
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+	
+# 	major = yes
+# 	is_triggered_only = yes
+# 	fire_only_once = yes
+	
+# 	trigger = {
+# 		tag = EGY
+# 		has_disaster = egyptian_civil_war
+# 		NOT = { dynasty = York }
+# 		NOT = { dynasty = Lancaster }
+# 	}
+	
+# 	immediate = {
+# 		hidden_effect = {
+# 			set_country_flag = egyptian_civil_war_was_had
+# 			# Clear Flags
+# 			clr_country_flag = supports_house_of_lancaster
+# 			clr_country_flag = supports_house_of_york
+
+# 			# Clear Country Modifiers
+# 			remove_country_modifier = importing_food
+# 			remove_country_modifier = plundering_soldiers
+# 			remove_country_modifier = legitimacy_questioned
+# 			remove_country_modifier = low_fertility
+
+# 			# Clear Province Modifiers
+# 			every_owned_province = {
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support
+# 					}
+# 					remove_province_modifier = wotr_local_support
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_lancaster
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_lancaster
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = wotr_local_support_for_york
+# 					}
+# 					remove_province_modifier = wotr_local_support_for_york
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_refugees
+# 					}
+# 					remove_province_modifier = rebel_refugees
+# 				}
+# 				if = {
+# 					limit = {
+# 						has_province_modifier = rebel_stronghold
+# 					}
+# 					remove_province_modifier = rebel_stronghold
+# 				}
+# 			}
+			
+# 		}
+# 		set_country_flag = egyptian_civil_war_ended
+# 		end_disaster = egyptian_civil_war
+# 	}
+	
+# 	option = {		# Long Live the X dynasty
+# 		name = egyptian_civil_war.106.a
+# 		add_stability = -1
+# 		add_prestige = -50
+# 		every_owned_province = {
+# 			limit = {
+# 				OR = {
+# 					province_id = 245
+# 					province_id = 244
+# 				}
+# 			}
+# 			add_province_modifier = {
+# 				name = add_unrest_5_modifier
+# 				duration = 3650
+# 			}
+# 		}
+# 	}
+# }
+
+
+# #####Pretender flees (prevents very fast end to the disaster)
+# #From on_battle_won_province
+# country_event = {
+# 	id = egyptian_civil_war.200
+# 	title = egyptian_civil_war.200.name
+# 	desc = {
+# 		trigger = {
+# 			has_country_flag = supports_house_of_lancaster
+# 		}
+# 		desc = egyptian_civil_war.200.desc.york
+# 	}
+# 	desc = {
+# 		trigger = {
+# 			has_country_flag = supports_house_of_york
+# 		}
+# 		desc = egyptian_civil_war.200.desc.lancaster
+# 	}
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+# 	is_triggered_only = yes
+
+# 	trigger = {
+# 		OR = {
+# 			NOT = { has_spawned_rebels = pretender_rebels }
+# 			NOT = { num_of_rebel_armies = 1 }
+# 		}
+# 	}
+
+# 	immediate = {
+# 		hidden_effect = {
+# 			set_country_flag = egyptian_civil_war_pretender_fled
+# 			country_event = { id = egyptian_civil_war.201 days = 60 random = 45 }
+# 			add_country_modifier = {
+# 				name = wotr_rebels_resurgent
+# 				duration = 30
+# 				hidden = yes
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = egyptian_civil_war.200.opt
+# 	}
+# }
+
+# country_event = {
+# 	id = egyptian_civil_war.201
+# 	title = egyptian_civil_war.201.name
+# 	desc = {
+# 		trigger = {
+# 			has_country_flag = supports_house_of_lancaster
+# 		}
+# 		desc = egyptian_civil_war.201.desc.york
+# 	}
+# 	desc = {
+# 		trigger = {
+# 			has_country_flag = supports_house_of_york
+# 		}
+# 		desc = egyptian_civil_war.201.desc.lancaster
+# 	}
+# 	picture = WAR_OF_THE_ROSES_eventPicture
+# 	is_triggered_only = yes
+
+# 	immediate = {
+# 		hidden_effect = {
+# 			if = {
+# 				limit = {
+# 					any_owned_province = {
+# 						controlled_by = root
+# 						OR = {
+# 							has_province_modifier = wotr_local_support_for_lancaster
+# 							has_province_modifier = wotr_local_support_for_york
+# 							has_province_modifier = rebel_stronghold
+# 						}
+# 						NOT = { units_in_province = 1 }
+# 					}
+# 				}
+# 				random_owned_province = {
+# 					limit = {
+# 						controlled_by = root
+# 						OR = {
+# 							has_province_modifier = wotr_local_support_for_lancaster
+# 							has_province_modifier = wotr_local_support_for_york
+# 							has_province_modifier = rebel_stronghold
+# 						}
+# 						NOT = { units_in_province = 1 }
+# 					}
+# 					save_event_target_as = new_revolt_province
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					any_owned_province = {
+# 						controlled_by = root
+# 						region = british_isles_region
+# 						NOT = { units_in_province = 1 }
+# 						NOT = { has_province_modifier = wotr_local_support }
+# 					}
+# 				}
+# 				random_owned_province = {
+# 					limit = {
+# 						controlled_by = root
+# 						region = british_isles_region
+# 						NOT = { units_in_province = 1 }
+# 						NOT = { has_province_modifier = wotr_local_support }
+# 					}
+# 					save_event_target_as = new_revolt_province
+# 				}
+# 			}
+# 			else_if = {
+# 				limit = {
+# 					any_owned_province = {
+# 						controlled_by = root
+# 						NOT = { has_province_modifier = wotr_local_support }
+# 					}
+# 				}
+# 				random_owned_province = {
+# 					limit = {
+# 						controlled_by = root
+# 						NOT = { has_province_modifier = wotr_local_support }
+# 					}
+# 					save_event_target_as = new_revolt_province
+# 				}
+# 			}
+# 			else = {
+# 				random_owned_province = {
+# 					save_event_target_as = new_revolt_province
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	option = {
+# 		name = egyptian_civil_war.201.opt
+# 		event_target:new_revolt_province = {
+# 			if = {
+# 				limit = {
+# 					ROOT = { has_country_flag = supports_house_of_york }
+# 				}
+# 				spawn_rebels = {
+# 					type = pretender_rebels
+# 					size = 2
+# 					leader = "Edward"
+# 					leader_dynasty = "Lancaster"
+# 					win = yes
+# 				}
+# 			}
+# 			else = {
+# 				spawn_rebels = {
+# 					type = pretender_rebels
+# 					size = 2
+# 					leader = "Richard"
+# 					leader_dynasty = "York"
+# 					win = yes
+# 				}
+# 			}
+# 		}
+# 	}
+
+# 	after = {
+# 		hidden_effect = {
+# 			clr_country_flag = egyptian_civil_war_pretender_fled
+# 			if = {
+# 				limit = { has_country_modifier = wotr_one_year_timer }
+# 				remove_country_modifier = wotr_one_year_timer
+# 			}
+# 		}
+# 	}
+# }

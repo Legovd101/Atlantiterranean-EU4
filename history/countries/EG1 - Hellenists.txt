@@ -1,0 +1,8 @@
+government = monarchy
+government_rank = 2
+primary_culture = egyptian_greek
+religion = coptic
+technology_group = eastern
+historical_rival = EG2
+capital = 358 # Constantinople
+fixed_capital = 358 # Cannot move capital away from this province & no power cost to move to it

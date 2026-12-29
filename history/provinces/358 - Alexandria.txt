@@ -2,7 +2,7 @@
 owner = EGY
 controller = EGY
 culture = egyptian_greek
-religion = kemetism
+religion = coptic
 capital = "Al Iskandirya"
 trade_goods = spices
 base_tax = 5
@@ -22,3 +22,4 @@ center_of_trade = 1
 #1477.1.1 = { } #Citadel of Qaitbay
 add_core = EGY
 fort_15th = yes
+add_province_triggered_modifier = hellenist_stronghold

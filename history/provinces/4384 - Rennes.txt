@@ -16,3 +16,9 @@ discovered_by = ottoman
 add_core = BRI
 discovered_by = north_american
 discovered_by = hesperian_tech
+
+add_permanent_province_modifier = {
+	name = woad_type
+	duration = -1
+	desc = woad_type_tooltip
+}

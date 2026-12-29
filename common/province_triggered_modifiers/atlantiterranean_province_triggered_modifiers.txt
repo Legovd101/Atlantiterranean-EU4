@@ -1,0 +1,49 @@
+hellenist_stronghold = {
+    # Whether the triggered modifier is visible in the Province view window
+    potential = {
+        always = yes
+    }
+
+    # Whether the triggered modifier is active
+    trigger = {
+        owner = { tag = EG2}
+    }
+
+    # The modifier to apply when the triggered modifier is active
+    local_unrest = 5
+	local_manpower_modifier = -0.75
+	local_tax_modifier = -0.75
+	core_creation = 1
+    
+    # Province scope
+    # Effects to execute when the triggered modifiers switches to active
+    on_activation = {  }
+    
+    # Effects to execute when the triggered modifiers switches to inactive
+    on_deactivation = {  } 
+}
+
+kemetist_stronghold = {
+    # Whether the triggered modifier is visible in the Province view window
+    potential = {
+        always = yes
+    }
+
+    # Whether the triggered modifier is active
+    trigger = {
+        owner = { tag = EG1}
+    }
+
+    # The modifier to apply when the triggered modifier is active
+    local_unrest = 5
+	local_manpower_modifier = -0.75
+	local_tax_modifier = -0.75
+	core_creation = 1
+    
+    # Province scope
+    # Effects to execute when the triggered modifiers switches to active
+    on_activation = {  }
+    
+    # Effects to execute when the triggered modifiers switches to inactive
+    on_deactivation = {  } 
+}

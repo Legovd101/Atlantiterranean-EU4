@@ -2,6 +2,18 @@ government = monarchy
 add_government_reform = feudal_monarchy
 technology_group = muslim
 primary_culture = old_egyptian
+historical_rival = EG1
 religion = kemetism
 capital = 361 # Cairo
 government_rank = 2
+add_legitimacy = -50
+
+1444.1.1 = {
+	monarch = {
+		name = "Iyufanekh"
+		dynasty = "Pesenanpu"
+		adm = 5
+		dip = 1
+		mil = 2
+	}
+}

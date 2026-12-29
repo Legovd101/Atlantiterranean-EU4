@@ -2,7 +2,7 @@
 owner = FZA
 controller = FZA
 culture = egyptian_greek
-religion = west_african_pagan
+religion = coptic
 capital = "Ben Jawad"
 trade_goods = fish
 base_tax = 1
