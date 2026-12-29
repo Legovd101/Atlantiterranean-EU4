@@ -16,7 +16,7 @@
 # Emilia Romagna
 113 = { "Ferara" "Ferara" }
 114 = { "Romagna" "Romagna" }
-4730 = "Bologna"
+4730 = { "Bologna" "Bologna" }
 356 = { "Cirenàega" "Cirenàega" }
 
 # Central Italy
