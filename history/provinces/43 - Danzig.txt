@@ -2,6 +2,7 @@
 owner = DNZ
 controller = DNZ
 add_core = DNZ
+add_core = WOL
 capital = "Danzig"
 culture = pruthenian
 religion = baltic_pagan
