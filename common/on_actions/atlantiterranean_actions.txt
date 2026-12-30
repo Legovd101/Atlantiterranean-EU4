@@ -132,7 +132,7 @@ on_siege_lost_province = {
 				}
 			}
 		}
-		if = {
+		else_if = {
 			limit = { owner = { tag = EG1 } }
 			cede_province = EG2
 			EG1 = {
