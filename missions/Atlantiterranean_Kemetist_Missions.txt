@@ -1,0 +1,753 @@
+EG2_1_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+	} 
+
+}
+EG2_1_2 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+	EG2_naval_buildup = {
+		icon = imperial_navy
+		position = 2
+		provinces_to_highlight = {
+			has_port = yes
+			country_or_non_sovereign_subject_holds = ROOT
+		}
+
+		trigger = { navy_size_percentage = 1.0 } 
+
+		effect = {
+			add_country_modifier = {
+				name = "naval_buildup"
+				duration = -1
+			}
+		}
+	}
+
+	EG2_kemetic_domination = {
+		icon = mission_occupy_alexandria
+		position = 3
+		required_missions = { EG2_naval_buildup } 
+		provinces_to_highlight = {  } 
+
+		trigger = { 358 = { is_strongest_trade_power = ROOT }  } 
+
+		effect = {
+			capital_scope = { add_prosperity = 20 } 
+			add_country_modifier = {
+				name = "boom_economy"
+				duration = -1
+			}
+		}
+	}
+
+	EG2_renovate_temple_complexes = {
+		icon = mission_land_of_churches
+		position = 7
+		required_missions = { EG2_establish_royal_canon } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 10
+				has_tax_building_trigger = yes
+			}
+		}
+
+		effect = {
+			add_country_modifier = {
+				name = "royal_cult"
+				duration = -1
+			}
+		}
+	}
+
+	EG2_eastern_glories = {
+		icon = mission_cannons_firing
+		position = 8
+		required_missions = { EG2_renovate_temple_complexes } 
+		provinces_to_highlight = {  } 
+
+		trigger = { cannon = 1 } 
+
+		effect = {
+			add_country_modifier = {
+				name = "eastern_glories"
+				duration = -1
+			}
+		}
+	}
+
+	EG2_industrial_might = {
+		icon = mission_industrialize_bengal
+		position = 9
+		required_missions = { EG2_eastern_glories } 
+		provinces_to_highlight = {  } 
+
+		trigger = { metalworking = 1 } 
+
+		effect = {
+			add_country_modifier = {
+				name = "production_improvements"
+				duration = -1
+			}
+		}
+	}
+}
+EG2_2_1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+	} 
+
+}
+EG2_2_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+	EG2_city_of_the_sea = {
+		icon = mission_marathi_fiefs
+		position = 2
+		required_missions = { EG2_lets_go_to_war } 
+		provinces_to_highlight = { province_id = 359 } 
+
+		trigger = { owns_core_province = 359 } 
+
+		effect = {
+			359 = {
+				add_building = canal_system
+				add_base_tax = 2
+				add_province_modifier = {
+					name = "kemetic_restoration"
+					duration = 36500
+				}
+			}
+		}
+	}
+
+	EG2_legacy_of_necho = {
+		icon = colonize_the_cape
+		position = 3
+		required_missions = { EG2_naval_buildup } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			has_discovered = 1460
+			has_discovered = 1469
+		}
+
+		effect = {
+			if = {
+				limit = { 1111 = { is_empty = yes }  } 
+				1111 = { add_siberian_construction = 100 } 
+			}
+			if = {
+				limit = { 1177 = { is_empty = yes }  } 
+				1177 = { add_siberian_construction = 100 } 
+			}
+		}
+	}
+
+	EG2_empower_nomarchs = {
+		icon = mission_se_along_the_river
+		position = 5
+		required_missions = { EG2_thirty_sixth_dynasty } 
+		provinces_to_highlight = {
+			OR = {
+				area = said_area
+				area = vostani_area
+			}
+		}
+
+		trigger = {
+			development_in_provinces = {
+				value = 100
+				OR = {
+					area = said_area
+					area = vostani_area
+				}
+			}
+		}
+
+		effect = {
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = ETH
+				months = 600
+			}
+		}
+	}
+
+	EG2_establish_royal_canon = {
+		icon = mission_interfaith_relations
+		position = 6
+		required_missions = { EG2_empower_nomarchs } 
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = { has_owner_religion = yes } 
+		}
+
+		trigger = { all_owned_province = { has_owner_religion = yes }  } 
+
+		effect = {
+			add_country_modifier = {
+				name = "eth_better_vassal_handling"
+				duration = -1
+			}
+		}
+	}
+
+	EG2_revitalize_economy = {
+		icon = mission_arabian_sea_trade
+		position = 8
+		required_missions = { EG2_renovate_temple_complexes } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 5
+				has_trade_building_trigger = yes
+			}
+		}
+
+		effect = {
+			every_owned_province = {
+				limit = { has_trade_building_trigger = yes } 
+				add_base_production = 2
+			}
+			every_province = {
+				limit = {
+					superregion = india_superregion
+					has_port = yes
+					province_has_center_of_trade_of_level = 1
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+
+	EG2_follow_the_spices = {
+		icon = mission_arabian_sea_trade
+		position = 10
+		required_missions = { EG2_revitalize_economy } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 5
+				province_has_center_of_trade_of_level = 2
+				superregion = india_superregion
+			}
+		}
+
+		effect = { west_india_region = { add_permanent_claim = ROOT }  } 
+	}
+}
+EG2_3_1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+	} 
+
+	EG2_lets_go_to_war = {
+		icon = mission_restore_faith_in_the_throne
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = "Must have ended the Egyptian Civil War victoriously"
+				has_country_flag = egyptian_civil_war_ended
+			}
+		} 
+
+		effect = {
+			add_country_modifier = {
+				name = gbr_resolved_civil_war
+				duration = 36500
+			}
+		}
+	}
+}
+EG2_3_2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+	EG2_enduring_and_beautiful = {
+		icon = mam_city_thousand_minarets
+		position = 2
+		required_missions = { EG2_lets_go_to_war } 
+		provinces_to_highlight = { province_id = 361 } 
+
+		trigger = { owns_core_province = 361 } 
+
+		effect = {
+			361 = {
+				add_building = canal_system
+				add_base_tax = 2
+				add_province_modifier = {
+					name = "kemetic_restoration"
+					duration = 36500
+				}
+			}
+		}
+	}
+
+	EG2_king_of_nile = {
+		icon = mission_pol_breadbasket_europe
+		position = 3
+		required_missions = {
+			EG2_enduring_and_beautiful
+			EG2_destiny_of_delta
+			EG2_city_of_the_sea
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = said_area
+				area = vostani_area
+				area = gulf_of_arabia_area
+			}
+			NOT = { is_core = ROOT }
+		}
+
+		trigger = {
+			said_area = {
+				type = all
+				is_core = ROOT
+			}
+			vostani_area = {
+				type = all
+				is_core = ROOT
+			}
+			gulf_of_arabia_area = {
+				type = all
+				is_core = ROOT
+			}
+		}
+
+		effect = {
+			every_province = {
+				limit = {
+					OR = {
+						area = said_area
+						area = vostani_area
+						area = gulf_of_arabia_area
+					}
+				}
+				if = {
+					limit = { owned_by = ROOT } 
+					add_province_modifier = {
+						name = "kemetic_restoration"
+						duration = 36500
+					}
+				}
+				else = { add_core = ROOT } 
+			}
+		}
+	}
+
+	EG2_thirty_sixth_dynasty = {
+		icon = mission_egyptian_mamluk_soldier
+		position = 4
+		required_missions = { EG2_king_of_nile } 
+		provinces_to_highlight = {  } 
+
+		trigger = { prestige = 75 } 
+
+		effect = {
+			add_country_modifier = {
+				name = gbr_recovering_prestige
+				duration = -1
+			}
+			every_owned_province = {
+				if = {
+					limit = { has_province_modifier = kemetist_stronghold }
+					remove_province_triggered_modifier = kemetist_stronghold
+				}
+				if = {
+					limit = { has_province_modifier = hellenist_stronghold }
+					remove_province_triggered_modifier = hellenist_stronghold
+				}
+			}
+		} 
+	}
+
+	EG2_follow_the_nile = {
+		icon = mission_pow_just_around_the_riverbend
+		position = 7
+		required_missions = {  } 
+		provinces_to_highlight = {
+			region = horn_of_africa_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = horn_of_africa_region
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = the_good_kush
+				duration = -1
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TIf §YEthiopia§! is our subject:§!"
+			tooltip = {
+				horn_of_africa_region = { add_core = ETH }
+			}
+			custom_tooltip = " "
+			custom_tooltip = "§TOtherwise:§!"
+			tooltip = {
+				give_claims = { region = horn_of_africa_region }
+			}
+			hidden_effect = {
+				if = {
+					limit = { ETH = { is_subject_of = ROOT } }
+					horn_of_africa_region = { add_core = ETH }
+				}
+				else = {
+					give_claims = { region = horn_of_africa_region }
+				}
+			}
+		}
+	}
+
+	EG2_land_of_gold = {
+		icon = mission_zambezi_gold
+		position = 8
+		required_missions = { EG2_follow_the_nile } 
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			2772 = {
+				OR = {
+					is_strongest_trade_power = ETH
+					is_strongest_trade_power = ROOT
+				}
+			}
+		}
+
+		effect = {
+			add_years_of_trade_income = { years = 3 }
+		} 
+	}
+}
+EG2_4_1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+	} 
+
+}
+EG2_4_2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+	EG2_destiny_of_delta = {
+		icon = mission_control_the_ganges_delta
+		position = 2
+		required_missions = { EG2_lets_go_to_war } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 362
+				province_id = 363
+			}
+		}
+
+		trigger = {
+			owns_core_province = 362
+			owns_core_province = 363
+		}
+
+		effect = {
+			362 = {
+				add_building = canal_system
+				add_base_tax = 2
+				add_province_modifier = {
+					name = "kemetic_restoration"
+					duration = 36500
+				}
+			}
+			363 = {
+				add_building = canal_system
+				add_base_tax = 2
+				add_province_modifier = {
+					name = "kemetic_restoration"
+					duration = 36500
+				}
+			}
+		}
+	}
+
+	EG2_seat_of_tinayu = {
+		icon = mission_conquer_alexandria
+		position = 5
+		required_missions = { EG2_thirty_sixth_dynasty } 
+		provinces_to_highlight = { province_id = 358 } 
+
+		trigger = { is_core = 358 } 
+
+		effect = {
+			358 = {
+				change_culture = lower_egyptian
+				add_province_modifier = {
+					name = "social_upheaval"
+					duration = 1825
+				}
+			} 
+		}
+	}
+
+	EG2_breadbasket_of_mediterranean = {
+		icon = mission_northumberland_coast
+		position = 6
+		required_missions = { EG2_seat_of_tinayu } 
+		provinces_to_highlight = { area = delta_area } 
+
+		trigger = {
+			development_in_provinces = {
+				value = 50
+				area = delta_area
+			}
+		}
+
+		effect = {
+			delta_area = {
+				add_province_modifier = {
+					name = "pol_breadbasket_europe_modifier"
+					duration = -1
+				}
+			}
+			add_casus_belli = {
+				type = cb_vassalize_mission
+				target = KOJ
+				months = 600
+			}
+		}
+	}
+
+	EG2_western_nome = {
+		icon = mission_build_up_to_force_limit
+		position = 8
+		required_missions = { EG2_breadbasket_of_mediterranean } 
+		provinces_to_highlight = { area = cyrenaica_area } 
+
+		trigger = {
+			cyrenaica_area = {
+				type = all
+				owned_by = ROOT
+			}
+		}
+
+		effect = { country_event = { id = AT_kemetic.1 }  } 
+	}
+
+	EG2_control_silphium_supplies = {
+		icon = mission_dominate_home_trade_node
+		position = 9
+		required_missions = { EG2_western_nome } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 356
+				province_id = 357
+			}
+		}
+
+		trigger = {
+			356 = { grown_by_development = 10 } 
+			357 = { grown_by_development = 10 } 
+		}
+
+		effect = {
+			morea_area = { add_permanent_claim = ROOT } 
+			aegean_archipelago_area = { add_permanent_claim = ROOT } 
+		}
+	}
+
+	EG2_tiowoti_wer = {
+		icon = reclaim_the_aegean
+		position = 10
+		required_missions = { EG2_control_silphium_supplies } 
+		provinces_to_highlight = {
+			OR = {
+				area = morea_area
+				area = aegean_archipelago_area
+			}
+		}
+
+		trigger = {
+			morea_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			aegean_archipelago_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+
+		effect = {
+			aegean_archipelago_area = {
+				add_province_modifier = {
+					name = "production_improvements"
+					duration = -1
+				}
+			}
+			morea_area = {
+				add_province_modifier = {
+					name = "production_improvements"
+					duration = -1
+				}
+			}
+		}
+	}
+}
+EG2_5_1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+	} 
+
+}
+EG2_5_2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG2
+			was_tag = EG2
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+	EG2_canaanite_conquest = {
+		icon = jerusalem
+		position = 7
+		required_missions = { EG2_breadbasket_of_mediterranean } 
+		provinces_to_highlight = {
+			OR = {
+				area = palestine_area
+				area = syria_area
+			}
+		}
+
+		trigger = {
+			palestine_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			syria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			aleppo_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+
+		effect = {
+			give_claims = { area = cukurova_area }
+			give_claims = { area = aleppo_area }
+			create_march = KOJ
+		}
+	}
+
+	EG2_surian_subjugation = {
+		icon = mission_fall_of_constantinople
+		position = 9
+		required_missions = { EG2_canaanite_conquest } 
+		provinces_to_highlight = {
+			OR = {
+				area = cukurova_area
+				area = aleppo_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+
+		trigger = {
+			cukurova_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			aleppo_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+
+		effect = { country_event = { id = itloc_kemetic.3 }  } 
+	}
+}

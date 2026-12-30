@@ -1,0 +1,61 @@
+namespace = AT_flavor_EG2
+
+# The Western Nome
+country_event = {
+	id = AT_flavor_EG2.1
+	title = AT_flavor_EG2.1.title
+	desc = AT_flavor_EG2.1.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+	
+	option = { # This shall be our most profitable venture!
+		name = AT_flavor_EG2.1.a
+		cyrenaica_area = {
+			add_core = ROOT
+		}
+	}
+}
+
+# # The Return of the Nomarch
+# country_event = {
+# 	id = AT_flavor_EG2.2
+# 	title = AT_flavor_EG2.2.title
+# 	desc = AT_flavor_EG2.2.desc
+# 	picture = COURT_eventPicture
+
+# 	is_triggered_only = yes
+	
+# 	option = { # It's time to take a serious look at our administration.
+# 		name = AT_flavor_EG2.2.a
+# 		custom_tooltip = nome_tt
+# 	}
+# }
+
+# The Northern Nome
+country_event = {
+	id = AT_flavor_EG2.3
+	title = AT_flavor_EG2.3.title
+	desc = AT_flavor_EG2.3.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+	
+	option = { # We shall establish a buffer state in the region
+		name = AT_flavor_EG2.3.a
+		cukurova_area = { add_core = SYR }
+		aleppo_area = { add_core = SYR }
+		release = SYR
+		create_march = SYR
+	}
+	
+	option = { # We shall administer the region directly
+		name = AT_flavor_EG2.3.b
+		cukurova_area = {
+			add_core = ROOT
+		}
+		aleppo_area = {
+			add_core = ROOT
+		}
+	}
+}
