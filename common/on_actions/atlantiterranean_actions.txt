@@ -114,9 +114,17 @@ on_battle_won_province = {
 
 on_siege_lost_province = {
 	if = {
-		limit = { owner = { has_country_flag = egyptian_civil_war } }
+		limit = {
+			owner = { has_country_flag = egyptian_civil_war }
+			FROM = {
+				is_in_war = {
+					attacker_leader = EG2
+					defender_leader = EG1
+				}
+			}
+		}
 		if = {
-			limit = { FROM = { tag = EG1 } }
+			limit = { owner = { tag = EG2 } }
 			cede_province = EG1
 			EG2 = {
 				country_event = {
@@ -125,7 +133,7 @@ on_siege_lost_province = {
 			}
 		}
 		if = {
-			limit = { FROM = { tag = EG2 } }
+			limit = { owner = { tag = EG1 } }
 			cede_province = EG2
 			EG1 = {
 				country_event = {

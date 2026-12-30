@@ -56,6 +56,7 @@ country_event = {
 	
 	option = {		# Support the Hellenists
 		name = egyptian_civil_war.1.a
+		trigger = { ai = no	}
 
 		switch_tag = EG1
 		add_stability = -2
@@ -73,25 +74,33 @@ country_event = {
 		}
 		add_yearly_manpower = -2.5
 
+		if = {
+			limit = { NOT = { army_size = 20 } }
+			while = {
+				limit = { NOT = { army_size = 20 } }
+				capital_scope = {
+					infantry = EG2
+				}
+			}
+		}
 		EG1 = {
 			set_country_flag = egyptian_civil_war
 			define_ruler = {
 				dynasty = Alexandriotis
 				age = 31
 			}
-			while = {
-				limit = { NOT = { army_size_percentage = 1.0 } }
-				capital_scope = {
-					infantry = EG1
+			if = {
+				limit = { NOT = { army_size = EG2 } }
+				while = {
+					limit = { NOT = { army_size = EG2 } }
+					capital_scope = {
+						infantry = EG1
+					}
 				}
 			}
+			add_treasury = 300
 			add_yearly_manpower = 2.5
-		}
-		while = {
-			limit = { NOT = { army_size_percentage = 1.0 } }
-			capital_scope = {
-				infantry = EG2
-			}
+			add_manpower = 5
 		}
 		# if = {
 		# 	limit = {
@@ -163,13 +172,33 @@ country_event = {
 		}
 		add_yearly_manpower = -2.5
 
+		if = {
+			limit = { NOT = { army_size = 20 } }
+			while = {
+				limit = { NOT = { army_size = 20 } }
+				capital_scope = {
+					infantry = EG2
+				}
+			}
+		}
 		EG1 = {
 			set_country_flag = egyptian_civil_war
 			define_ruler = {
 				dynasty = Alexandriotis
 				age = 31
 			}
-			add_treasury = 100
+			if = {
+				limit = { NOT = { army_size = EG2 } }
+				while = {
+					limit = { NOT = { army_size = EG2 } }
+					capital_scope = {
+						infantry = EG1
+					}
+				}
+			}
+			add_treasury = 300
+			add_yearly_manpower = 2.5
+			add_manpower = 5
 		}
 		# if = {
 		# 	limit = {
