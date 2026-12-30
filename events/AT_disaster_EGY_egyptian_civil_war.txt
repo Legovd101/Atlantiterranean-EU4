@@ -1137,6 +1137,28 @@ country_event = {
 # The End of the War
 ########################################
 
+# False End (Only happens if both countries still exist)
+country_event = {
+	id = egyptian_civil_war.99
+	title = egyptian_civil_war.99.title
+	desc = egyptian_civil_war.99.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		declare_war_with_cb = {
+			casus_belli = cb_annex
+			who = EG1
+		}
+	}
+
+	option = { # We'll not negotiate with rabblerousers!
+		name = egyptian_civil_war.99
+	}
+	
+}
+
 # The End of the Egyptian Civil War
 country_event = {
 	id = egyptian_civil_war.100
