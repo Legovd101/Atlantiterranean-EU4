@@ -1108,7 +1108,7 @@ country_event = {
 # The End of the War
 ########################################
 
-# The End of the War of the Roses
+# The End of the Egyptian Civil War
 country_event = {
 	id = egyptian_civil_war.100
 	title = egyptian_civil_war.100.title
@@ -1117,7 +1117,17 @@ country_event = {
 	
 	major = yes
 	
-	is_triggered_only = yes
+	trigger = {
+		OR = {
+			EG1 = { exists = no }
+			EG2 = { exists = no }
+		}
+		has_country_flag = egyptian_civil_war
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
 	
 	immediate = {
 		on_non_estate_disaster_end = yes
@@ -1196,6 +1206,7 @@ country_event = {
 					}
 					country_event = { id = egyptian_civil_war.104 days = 1 }
 				}
+				override_country_name = KEMET
 			}
 			if = {
 				limit = {
