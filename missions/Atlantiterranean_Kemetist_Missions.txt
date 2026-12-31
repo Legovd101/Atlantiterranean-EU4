@@ -603,7 +603,7 @@ EG2_4_2 = {
 			}
 		}
 
-		effect = { country_event = { id = AT_kemetic.1 }  } 
+		effect = { country_event = { id = AT_flavor_EG2.2 }  } 
 	}
 
 	EG2_control_silphium_supplies = {
@@ -748,6 +748,6 @@ EG2_5_2 = {
 			}
 		}
 
-		effect = { country_event = { id = itloc_kemetic.3 }  } 
+		effect = { country_event = { id = itloc_kemetic.4 }  } 
 	}
 }

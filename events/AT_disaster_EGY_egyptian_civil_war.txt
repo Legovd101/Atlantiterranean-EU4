@@ -23,8 +23,8 @@ country_event = {
 				limit = { has_province_modifier = hellenist_stronghold }
 				add_core = EG1
 				remove_core = EGY
-				cede_province = EG1
 			}
+			release = EG1
 			change_tag = EG2
 			set_country_flag = egyptian_civil_war
 			swap_non_generic_missions = yes
@@ -58,8 +58,6 @@ country_event = {
 	option = {		# Support the Hellenists
 		name = egyptian_civil_war.1.a
 		trigger = { ai = no	}
-
-		switch_tag = EG1
 		add_stability = -2
 		if = {
 			limit = {
@@ -75,6 +73,10 @@ country_event = {
 		}
 		add_yearly_manpower = -2.5
 
+		add_country_modifier = {
+			name = wartime_bureaucracy
+			duration = -1
+		}
 		if = {
 			limit = { NOT = { army_size = 20 } }
 			while = {
@@ -102,7 +104,13 @@ country_event = {
 			add_treasury = 300
 			add_yearly_manpower = 2.5
 			add_manpower = 5
+			add_country_modifier = {
+				name = wartime_bureaucracy
+				duration = -1
+			}
 		}
+		switch_tag = EG1
+
 		# if = {
 		# 	limit = {
 		# 		owns = 245		# Yorkshire
@@ -173,6 +181,10 @@ country_event = {
 		}
 		add_yearly_manpower = -2.5
 
+		add_country_modifier = {
+			name = wartime_bureaucracy
+			duration = -1
+		}
 		if = {
 			limit = { NOT = { army_size = 20 } }
 			while = {
@@ -200,6 +212,10 @@ country_event = {
 			add_treasury = 300
 			add_yearly_manpower = 2.5
 			add_manpower = 5
+			add_country_modifier = {
+				name = wartime_bureaucracy
+				duration = -1
+			}
 		}
 		# if = {
 		# 	limit = {
@@ -1240,6 +1256,7 @@ country_event = {
 		add_stability_or_adm_power = yes
 		add_prestige = 50
 		swap_non_generic_missions = yes
+		remove_country_modifier = wartime_bureaucracy
 		hidden_effect = {
 			if = {
 				limit = {

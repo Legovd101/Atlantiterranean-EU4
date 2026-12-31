@@ -160,6 +160,10 @@ ruler_in_coma = {
 }
 
 # Kemutuš/Kemet
+wartime_bureaucracy = {
+	overextension_impact_modifier = -1.0
+}
+
 naval_buildup = {
 	navy_tradition = 0.1
 	naval_maintenance_modifier = -0.3
