@@ -26,9 +26,10 @@ capital = 1858# Wolgast
 	monarch = { 
 		name = "Yilie"
 		dynasty = "Yelü"
-		birth_date = 1415.9.21
-		adm = 3
+		birth_date = 1425.9.21
+		adm = 2
 		dip = 5
-		mil = 3
+		mil = 6
 	}
+	add_ruler_personality = conqueror_personality
 }
