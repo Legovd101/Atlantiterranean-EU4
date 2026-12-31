@@ -29,3 +29,4 @@ BDK = "countries/Badrykun.txt"
 # Egyptian Civil War
 EG1 = "countries/Hellenists.txt"
 EG2 = "countries/Kemetists.txt"
+EAI = "countries/IndicanCompany.txt"

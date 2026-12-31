@@ -4,10 +4,8 @@
 
 # Modifiers
  hellenist_stronghold: "Hellenist Stronghold"
- desc_hellenist_stronghold: "REPLACE_ME"
  kemetist_stronghold: "Kemetist Stronghold"
- desc_kemetist_stronghold: "REPLACE_ME"
-
+ wartime_bureaucracy: "Wartime Bureaucracy"
 
 # Events
  egyptian_civil_war.1.title: "The Egyptian Civil War"

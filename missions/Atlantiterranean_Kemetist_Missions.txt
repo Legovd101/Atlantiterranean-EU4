@@ -748,6 +748,6 @@ EG2_5_2 = {
 			}
 		}
 
-		effect = { country_event = { id = itloc_kemetic.4 }  } 
+		effect = { country_event = { id = AT_flavor_EG2.4 }  } 
 	}
 }

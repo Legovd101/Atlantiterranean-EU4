@@ -193,3 +193,19 @@ eastern_glories = {
 the_good_kush = {
 	inflation_reduction = -1
 }
+
+# Ellinistaí/Aígyptos
+aegyptos_ascendant = {
+	prestige_decay = -0.1
+	prestige_from_naval = 0.2
+	stability_cost_modifier = -0.25
+}
+
+erythraean_wall = {
+	local_fort_maintenance_modifier = -1.0
+	fort_level = 2
+}
+
+erythraean_toll = {
+	global_tax_income = 24
+}

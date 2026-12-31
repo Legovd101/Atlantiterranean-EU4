@@ -1,0 +1,450 @@
+EG1_1_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+	} 
+
+}
+EG1_1_2 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+
+	EG1_ivory_of_avalites = {
+		icon = mission_zanzibari_trade
+		position = 7
+		required_missions = { EG1_aethiopian_dominance }
+		provinces_to_highlight = {
+			superregion = southern_africa_superregion
+			has_port = yes
+			province_has_center_of_trade_of_level = 1
+			has_discovered = ROOT
+		} 
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 5
+				superregion = southern_africa_superregion
+				has_port = yes
+				province_has_center_of_trade_of_level = 1
+			}
+		} 
+
+		effect = {
+			every_owned_province = {
+				limit = {
+					superregion = southern_africa_superregion
+					has_port = yes
+					province_has_center_of_trade_of_level = 1
+				}
+				add_base_manpower = 1
+				add_base_production = 3
+				add_base_tax = 2
+				add_or_upgrade_production_building = yes
+			}
+		}
+	}
+}
+EG1_2_1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+	} 
+
+}
+EG1_2_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+
+	EG1_under_one_banner = {
+		icon = mission_egyptian_mamluk_soldier
+		position = 3
+		required_missions = { EG1_realm_reunified }
+		trigger = {
+			total_development = 200
+		}
+		effect = {
+			add_years_of_income = 5
+		}
+	}
+
+	EG1_aethiopian_dominance = {
+		icon = mission_envoy_to_ethiopia
+		position = 6
+		required_missions = { EG1_reestablish_doninance }
+		provinces_to_highlight = {
+			OR = {
+				area = aussa_area
+				area = ifat_area
+				area = somaliland_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				OR = {
+					area = aussa_area
+					area = ifat_area
+					area = somaliland_area
+				}
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					superregion = southern_africa_superregion
+					has_port = yes
+					province_has_center_of_trade_of_level = 1
+					has_discovered = ROOT
+				}
+				add_permanent_claim = ROOT
+			}
+			give_claims = { region = horn_of_africa_region }
+		}
+	}
+}
+EG1_3_1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+	} 
+
+	EG1_lets_go_to_war = {
+		icon = mission_restore_faith_in_the_throne
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = "Must have ended the Egyptian Civil War victoriously"
+				has_country_flag = egyptian_civil_war_ended
+			}
+		} 
+
+		effect = {
+			add_country_modifier = {
+				name = gbr_resolved_civil_war
+				duration = 36500
+			}
+		}
+	}
+}
+EG1_3_2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+
+	EG1_realm_reunified = {
+		icon = mission_monarch_in_throne_room
+		position = 2
+		required_missions = { EG1_lets_go_to_war }
+		trigger = {
+			is_core = 358
+			is_core = 361
+		}
+		effect = {
+			361 = {
+				change_culture = egyptian_greek
+				change_religion = coptic
+				add_province_modifier = {
+					name = social_upheaval
+					duration = 1825
+				}
+			}
+			
+		}
+	}
+
+	EG2_under_one_faith = {
+		icon = evengelize_the_faith
+		position = 3
+		required_missions = { EG1_realm_reunified }
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = "All owned §YCoptic§! provinces must be our core"
+				all_owned_province = {
+					if = {
+						limit = { religion = coptic }
+						is_core = ROOT
+					}
+				}
+			}
+		}
+		effect = {
+			every_owned_province = {
+				limit = { religion = coptic }
+				add_base_manpower = 1
+			}
+		}
+	}
+
+	EG1_in_his_image = {
+		icon = protectors_of_christendom
+		position = 4
+		required_missions = { EG1_under_one_banner EG1_under_one_dynasty EG2_under_one_faith }
+		trigger = {
+			all_owned_province = {
+				is_core = ROOT
+				religion = coptic
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = aegyptos_ascendant
+				duration = -1
+			}
+			every_owned_province = {
+				remove_province_triggered_modifier = kemetist_stronghold
+				remove_province_triggered_modifier = hellenist_stronghold
+			}
+			add_prestige = 10
+			custom_tooltip = "We will begin the process of hellenising the local population"
+			set_country_flag = EG1_coptic_conversions
+
+		}
+	}
+
+	EG1_reestablish_doninance = {
+		icon = imperial_navy
+		position = 5
+		required_missions = { EG1_in_his_image }
+		trigger = {
+			navy_size_percentage = 1.0
+			army_size_percentage = 1.0
+		}
+		effect = {
+			give_claims = { area = aussa_area }
+			give_claims = { area = ifat_area }
+			give_claims = { area = somaliland_area }
+			give_claims = { area = tihama_al_yemen_area }
+			give_claims = { area = yemen_area }
+			give_claims = { area = hadramut_area }
+			add_country_modifier = {
+				name = tur_navy_reform
+				duration = -1
+			}
+		}
+	}
+
+	EG1_control_strait = {
+		icon = mam_hormuz_straits
+		position = 7
+		required_missions = { EG1_aethiopian_dominance EG1_arabian_dominance }
+		provinces_to_highlight = {
+			OR = {
+				province_id = 387
+				province_id = 1215
+			}
+		}
+		trigger = {
+			387 = {
+				development = 20
+				has_trade_building_trigger = yes
+			}
+			1215 = {
+				development = 25
+				has_trade_building_trigger = yes
+			}
+			treasury = 250
+		}
+		effect = {
+			add_treasury = -250
+			387 = {
+				change_trade_goods = coffee
+				add_manufactory = yes
+				add_province_modifier = {
+					name = erythraean_wall
+					duration = -1
+				}
+				add_center_of_trade_level = 1
+			}
+			387 = {
+				add_manufactory = yes
+				add_province_modifier = {
+					name = erythraean_wall
+					duration = -1
+				}
+				add_center_of_trade_level = 1
+			}
+			add_country_modifier = {
+				name = erythraean_toll
+				duration = -1
+			}
+		}
+	}
+}
+EG1_4_1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+	} 
+
+}
+EG1_4_2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+
+	EG1_under_one_dynasty = {
+		icon = the_hungarian_succession
+		position = 3
+		required_missions = { EG1_realm_reunified }
+		trigger = {
+			has_heir = yes
+		}
+		effect = {
+			change_heir_adm = 1
+			change_heir_dip = 1
+			change_heir_mil = 1
+		}
+	}
+
+	EG1_arabian_dominance = {
+		icon = mam_yemen
+		position = 6
+		required_missions = { EG1_reestablish_doninance }
+		provinces_to_highlight = {
+			OR = {
+				area = tihama_al_yemen_area
+				area = yemen_area
+				area = hadramut_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			owns_all_provinces = {
+				OR = {
+					area = aussa_area
+					area = ifat_area
+					area = somaliland_area
+				}
+			}
+		}
+		effect = {
+			every_province = {
+				limit = {
+					superregion = southern_africa_superregion
+					has_port = yes
+					province_has_center_of_trade_of_level = 1
+					has_discovered = ROOT
+				}
+				add_permanent_claim = ROOT
+			}
+			give_claims = { region = arabia_region }
+		}
+	}
+}
+EG1_5_1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+	} 
+
+}
+EG1_5_2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		OR = {
+			tag = EG1
+			was_tag = EG1
+		}
+		has_country_flag = egyptian_civil_war_ended
+	} 
+
+
+	EG1_kinnamomon_of_eudaemon = {
+		icon = mam_harness_spice_trade
+		position = 7
+		required_missions = { EG1_arabian_dominance }
+		provinces_to_highlight = {
+			superregion = india_superregion
+			has_port = yes
+			province_has_center_of_trade_of_level = 1
+		} 
+
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 10
+				superregion = india_superregion
+				has_port = yes
+				province_has_center_of_trade_of_level = 1
+			}
+		} 
+
+		effect = {
+			country_event = {
+				id = AT_flavor_EG1.1
+			}
+		} 
+	}
+}

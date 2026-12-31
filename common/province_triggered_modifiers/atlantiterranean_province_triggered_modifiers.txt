@@ -13,7 +13,7 @@ hellenist_stronghold = {
     local_unrest = 5
 	local_manpower_modifier = -0.75
 	local_tax_modifier = -0.75
-	core_creation = 1
+	core_creation = 0.25
     
     # Province scope
     # Effects to execute when the triggered modifiers switches to active
@@ -38,7 +38,7 @@ kemetist_stronghold = {
     local_unrest = 5
 	local_manpower_modifier = -0.75
 	local_tax_modifier = -0.75
-	core_creation = 1
+	core_creation = 0.25
     
     # Province scope
     # Effects to execute when the triggered modifiers switches to active
