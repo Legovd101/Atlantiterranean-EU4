@@ -1,0 +1,55 @@
+## NORTHEAST AMERICA
+
+# New York
+965 = { "Manatiana" "Manatiyum" }
+2558 = { "Sopiania" "Sopiapul" }
+2639 = { "Wawitania" "Wawitaniyum" }
+
+# Delaware Valley
+956 = { "Sakimacenik" "Sakimakupul" }
+957 = { "Senia" "Seniyum" }
+962 = { "Winamia" "Winamiyum" }
+2023 = { "Monsekia" "Monsekiyum" }
+
+# Susquehanna
+955 = { "Soskania" "Soskaniyum" }
+2556 = { "Nayuta" "Nayuta" }
+2557 = { "Trakwaya" "Trakwayum" }
+4876 = { "Skantia" "Skantiyum" }
+
+# Maryland
+953 = { "Kanawia" "Kanawiyum" }
+2553 = { "Patawomakia" "Patawomakia" }
+2554 = { "Nantekia" "Nantekiyum" }
+
+## SOUTHEAST AMERICA
+
+# Chesapeake
+950 = { "Tesepiyuka" "Tesepiyuka" }
+952 = { "Pawitaniyum" "Pawitaniyum" }
+2549 = { "Moratukum" "Moratukum" }
+2550 = { "Tepenuka" "Tepenuka" }
+4877 = { "Serenaca" "Serenaca" }
+
+# Great Valley
+949 = { "Munakia" "Munakiyum" }
+2011 = { "Muyitania" "Muyitaniapul" }
+2548 = { "Hiasia" "Hiasiyum" }
+2552 = { "Manawakia" "Manapul" }
+
+# Piedmont North America
+2544 = { "Yatika" "Yatikopul" }
+2545 = { "Waskawia" "Waskawia" }
+4878 = { "Inowia" "Inowiyum" }
+
+# Carolinas
+937 = { "Skariria" "Skaririyum" }
+938 = { "Pumukia" "Pumukiyum" }
+2546 = { "Siquoria" "Siquoriyum" }
+2547 = { "Renukia" "Renukiyum" }
+
+# South Appalachia
+935 = { "Seyakia" "Seyakiyum" }
+936 = { "Suwaria" "Suwariyum" }
+2527 = { "Sikamagia" "Sikamagiyum" }
+4879 = { "Gidowia" "Gidowiyum" }

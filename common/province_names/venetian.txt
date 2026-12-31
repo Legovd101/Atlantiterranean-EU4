@@ -1,0 +1,116 @@
+## ITALY
+
+# Venetia
+108 = { "Veròna" "Veròna" }
+111 = { "Friul" "Friul" }
+112 = { "Venexia" "Venexia" }
+1774 = { "Trevixo" "Trevixo" }
+4729 = { "Pàoa" "Pàoa" }
+
+# Apulia
+122 = { "Puja" "Táranto" }
+1933 = { "Bari" "Mola" }
+2985 = { "Foxa" "Foxa" }
+4733 = { "Molize" "Molize" }
+
+# Emilia Romagna
+113 = { "Ferara" "Ferara" }
+114 = { "Romagna" "Romagna" }
+4730 = { "Bologna" "Bologna" }
+356 = { "Cirenàega" "Cirenàega" }
+
+# Central Italy
+119 = { "Ancona" "Ancona" }
+120 = { "Abruso" "L'Àcuila" }
+2977 = { "Urbìn" "Urbìn" }
+
+## CRIMEA
+
+# Crimea
+284 = { "Taurica" "Taurica" }
+285 = { "Caffa" "Caffa" }
+2410 = { "Doros" "Doros" }
+2447 = { "Hermonassa" "Hermonassa" }
+
+## SOUTH GERMAN
+
+# Carinthia
+129 = { "Caragnola" "Caragnola" }
+130 = { "Istria" "Pola" }
+1769 = { "Gorisia" "Gorisia" }
+4738 = { "Trieste" "Trieste" }
+4751 = { "Xelia" "Xelia" }
+
+## BALKAN
+
+# Macedonia
+148 = { "Salonico" "Salonico" }
+1853 = { "Kastoria" "Kastoria" }
+4702 = { "Seres" "Seres" }
+
+# Morea
+145 = { "Morea" "Malvasia" }
+146 = { "Àtega" "Atene" }
+163 = { "Càndia" "Càndia" }
+1773 = { "Accaia" "Navarino" }
+4701 = { "Romania" "Napoli Di Romania" }
+
+# Northern Greece
+142 = { "Corfù" "Corfù" }
+144 = { "Ípiro" "Ghiannina" }
+147 = { "Tessalia" "Bodonitsa" }
+4698 = { "Cefalonia" "Cefalonia" }
+4699 = { "Arta" "Arta" }
+
+# Thrace
+149 = { "Adrianopuli" "Adrianopuli" }
+151 = { "Costantinòpuli" "Costantinòpuli" }
+1764 = { "Messembria" "Messembria" }
+4705 = { "Comotine" "Comotine" }
+4779 = { "Gallipoli" "Rodosto" }
+
+# Rascia
+4754 = { "Càtaro" "Càtaro" }
+
+# Albania
+143 = { "Valona" "Valona" }
+4174 = { "Durazo" "Durazo" }
+4175 = { "Alessio" "Alessio" }
+4750 = { "Kruja" "Kruja" }
+
+# Croatia
+131 = { "Váliapolis" "Váliapolis" }
+1826 = { "Japódia" "Japódia" }
+1828 = { "Telmino" "Telmino" }
+4752 = { "Fiume" "Fiume" }
+
+# East Adriatic Coast
+136 = { "Spàlato" "Spàlato" }
+137 = { "Raguxa" "Raguxa" }
+4753 = { "Zara" "Zara" }
+
+## ANATOLIA
+
+# Aegean Archipelago
+164 = { "Nasso" "Nasso" }
+320 = { "Rodi" "Rodi" }
+2348 = { "Sio" "Sio" }
+3003 = { "Negroponte" "Quálli" }
+4700 = { "Lemno" "Lemno" }
+
+# Cukurova
+321 = { "Sipro" "Lecoxia" }
+
+## EGYPT
+
+# Cyrenaica
+357 = { "Darni" "Darni" }
+2325 = { "Terrenuti" "Terrenuti" }
+2326 = { "Catabatmo" "Pétra" }
+
+## MAGHREB
+
+# Djerba
+353 = { "Taccapes" "Taccapes" }
+2453 = { "Safasso" "Safasso" }
+2954 = { "Gerba" "Gerba" }
