@@ -59,6 +59,7 @@ iberia_region = {
 british_isles_region = { 
 	areas = { 
 		east_midlands_area west_midlands_area yorkshire_area scottish_marches_area wales_area lowlands_area highlands_area kingdom_of_the_isles_area connacht_area 
+		ulster_area greater_antilles_area leinster_area munster_area subarctic_islands_area home_counties_area wessex_area 
 	}
 }
 baltic_region = { 
@@ -342,8 +343,7 @@ indo_china_region = {
 canada_region = { 
 	areas = { 
 		upper_acadia_area lower_acadia_area newfoundland_area labrador_area cote_nord_area notre_dame_mountains_area lower_canada_area upper_canada_area laurentian_area huronia_area
-		upper_ontario_area greenland_area st_john_valley_area trois_rivieres_area ottawa_valley_area east_anglia_area windward_islands_area ulster_area greater_antilles_area leinster_area
-		munster_area 
+		upper_ontario_area greenland_area st_john_valley_area trois_rivieres_area ottawa_valley_area east_anglia_area windward_islands_area 
 	}
 }
 great_lakes_region = { 
@@ -387,7 +387,6 @@ cascadia_region = {
 hudson_bay_region = { 
 	areas = { 
 		james_bay_area hudson_bay_area red_river_area saskatchewan_area prairies_area athabasca_area inner_ontario_area assiniboia_area manitoba_area leeward_islands_area
-		subarctic_islands_area home_counties_area wessex_area 
 	}
 }
 mexico_region = { 

@@ -151,7 +151,7 @@ remnant_liao_government = {
 		burghers_influence_modifier = 0.1
 		autonomy_change_time = 0.25
 		governing_capacity = -100
-		meritocracy = 1
+		meritocracy = 2 #temporary until proper government mechanics that can help with meritocracy are made
 	}
 
 	conditional = {
