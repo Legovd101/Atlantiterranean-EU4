@@ -1,0 +1,4 @@
+## GERMANY
+
+# STARTING PROVINCES
+1858 = { "Tsiceng" "Tšiceng" }
