@@ -151,7 +151,7 @@
 # North Castille
 1745 = { "Yulobrík" "Yulobrík" } # Iuliobriga
 4552 = { "Pallantya" "Pallantya" } # Palencia
-1746 = { "Kurúnya" "Kurúnya" } # Burgos
+1746 = { "Kurúnya" "Kurúnya" } # Clunia/Burgos
 215 = { "Biribéska" "Biribéska" } # Virovesca/Briviesca
 
 # Leon
@@ -163,7 +163,7 @@
 # Galicia
 206 = { "Brikántu" "Brikántu" } # Brigantium/A Coruña
 4554 = { "Lúkus" "Lúkus" } # Lugo
-4555 = { "Bikáspa" "Bikáspa" } # Vigo
+4555 = { "Bikáspa" "Bikáspa" } # Vicus Spacorum/Vigo
 4558 = { "Akéflya" "Akéflya" } # Aquae Flaviae
 
 # Vasconia

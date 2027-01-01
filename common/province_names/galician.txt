@@ -1,0 +1,93 @@
+## IBERIA
+
+# Aragon
+211 = { "Iacia" "Iacia" }
+214 = { "Xiza" "Xiza" }
+2990 = { "Turiuna" "Turiuna" }
+4557 = { "Lerizia" "Lerizia" }
+
+# Catalonia
+197 = { "Señu" "Señu" }
+212 = { "Iruña" "Iruña" }
+213 = { "Barak" "Barak" }
+2987 = { "Izoña" "Izoña" }
+2988 = { "Rakoña" "Rakoña" }
+
+# Valencia
+220 = { "Valanxa" "Valanxa" }
+1750 = { "Luganzo" "Luganzo" }
+4549 = { "Xétava" "Xétava" }
+4550 = { "Sãon" "Sãon" }
+
+# Lower Andalucia
+224 = { "Hixvalia" "Hixvalia" }
+225 = { "Korduvia" "Korduvia" }
+1748 = { "Ziga" "Ziga" }
+1749 = { "Haziria" "Haziria" }
+4548 = { "Ñovia" "Ñovia" }
+
+# Upper Andalucia
+222 = { "Orik" "Orik" }
+223 = { "Iliver" "Iliver" }
+226 = { "Monzalba" "Monzalba" }
+4546 = { "Malacia" "Malacia" }
+
+# Castille
+217 = { "Madurai" "Madurai" }
+2755 = { "Oria" "Oria" }
+4551 = { "Vile" "Vile" }
+4789 = { "Xihobiriga" "Xihobiriga" }
+
+# Toledo
+219 = { "Dollido" "Dollido" }
+221 = { "Carãonoia" "Carãonoia" }
+2751 = { "Balaria" "Balaria" }
+2754 = { "Zavur" "Zavur" }
+4547 = { "Visova" "Visova" }
+
+# Asturias
+215 = { "Virovexe" "Virovexe" }
+1745 = { "Cantabria" "Iulobiriga" }
+1746 = { "Kolunia" "Kolunia" }
+4552 = { "Malanxa" "Malanxa" }
+
+# Galicia
+206 = { "Brianxa" "Brianxa" }
+4554 = { "Luho" "Luho" }
+4555 = { "Kaxpur" "Kaxpur" }
+4558 = { "Kamília" "Kamília" }
+
+# Baleares
+333 = { "Miarica" "Balm" }
+4559 = { "Miñur" "Miho" }
+4560 = { "Biteos" "Biza" }
+
+# Basque Country
+209 = { "Valiobiriga" "Valiobiriga" }
+210 = { "Vomvila" "Vomvila" }
+2989 = { "Kaluria" "Kaluria" }
+
+# Leon
+207 = { "Axuria" "Axuria" }
+208 = { "Leho" "Leho" }
+216 = { "Xelamanika" "Xelamanika" }
+4553 = { "Keledor" "Keledor" }
+
+# Extremadura
+218 = { "Verixa" "Verixa" }
+1747 = { "Norvalka" "Norvalka" }
+4788 = { "Kaparia" "Kaparia" }
+
+# Beieras
+228 = { "Konabiriga" "Konabiriga" }
+231 = { "Portuhal" "Portuhal" }
+232 = { "Birikanxa" "Birikanxa" }
+1851 = { "Xalabiga" "Xalabiga" }
+4556 = { "Talabirika" "Talabirika" }
+
+# Alentejo
+227 = { "Lixvo" "Lixvo" }
+229 = { "Veha" "Veha" }
+230 = { "Xonovia" "Xonovia" }
+4150 = { "Vore" "Vore" }
+4787 = { "Xaleigia" "Xaleigia" }

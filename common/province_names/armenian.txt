@@ -1,0 +1,55 @@
+# Format: ID = { "Province" "Capital" } # Origin
+
+## CAUCASUS
+
+# Armenia
+2205 = { "Nakhijevan" "Nakhijevan" } # Nakhchivan
+2282 = { "Gharabagh" "Vararakn" } # Melikates, Khankendi
+420 = { "Gandzak" "Gandzak" } # Ganja
+419 = { "Yerevan" "Yerevan" } # Yerevan
+4302 = { "Daruynk" "Gavar" } # Bayazid
+
+# Kartli-Kakheti
+4301 = { "K'art'li" "Gori" } # Kartli, Gori
+2203 = { "Kakhet'i" "T'elav" } # Kakheti, Telavi
+423 = { "T'bilisi" "T'bilisi" } # Tbilisi
+
+# Shirvan
+424 = { "P'aytakaran" "Ardabil" } # Paytakaran 
+4340 = { "Astarra" "Astarra" } # Astara 
+421 = { "Širvan" "Bak'ow" } # Shirvan, Baku 
+4299 = { "Šamakhi" "Šamakhi" } # Shamakhi 
+4305 = { "Šak'i" "Šak'i" } # Shaki 
+
+# Samtskhe
+2204 = { "Ani" "Ani" } # Kars
+4303 = { "Tao" "Olti" } # Tao, Oltu
+5043 = { "Bek'iri" "Rizow" } # Bekhyria, Rhizos
+2196 = { "Gowlia" "Òzowrget'" } # Guria, Ozurgeti
+
+# Imereti
+422 = { "Imeret'i" "K'owt'ays" } # Kars
+462 = { "Odiš" "Zowgdid" } # Odishi, Zugdidi
+1856 = { "Abkhazia" "Sowkhowmi" } # Abkhazia, Sukhumi
+
+148 = { "Skopye" "Skopye" } # Skopje
+329 = { "Sebastia" "Sebastia" } # Sivas
+330 = { "Trapizon" "Trapizon" } # Trebizond
+331 = { "Karin" "Karin" } # Erzurum
+332 = { "Marash" "Marash" } # Dulkadir
+377 = { "Halep" "Halep" } # Aleppo
+416 = { "Tawrez" "Tawrez" } # Tabriz
+418 = { "Tigranakert" "Tigranakert" } # Diyarbakir
+419 = { "Yerevan" "Yerevan" } # Yerevan
+1248 = { "Maldivner" "Maldivner" } # Maldives
+2148 = { "Parskahayk" "Parskahayk" } # Urmia
+2268 = { "Yerznka" "Yerznka" } # Erzincan
+2269 = { "Urha" "Urha" } # Urfa
+2271 = { "Tosp" "Tosp" } # Van
+2364 = { "Mazhak" "Mazhak" } # Kayseri
+2367 = { "Antakia" "Antakia" } # Antioch
+4417 = { "Harsnkev" "Harsnkev" } # Hisn Kayfa
+4418 = { "Baghesh" "Baghesh" } # Bitlis
+4420 = { "Ayntap" "Ayntap" } # Ayntab
+4437 = { "Yevdokia" "Yevdokia" } # Tokat
+4669 = { "Yash" "Yash" } # Iasi

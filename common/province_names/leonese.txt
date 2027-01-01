@@ -1,0 +1,93 @@
+## IBERIA
+
+# Aragon
+211 = { "Iaka" "Iaka" }
+214 = { "Ketxára" "Ketxára" }
+2990 = { "Túrtxu" "Túrtxu" }
+4557 = { "Elértxa" "Elértxa" }
+
+# Catalonia
+197 = { "Rutsínu" "Rutsínu" }
+212 = { "Herúneia" "Herúneia" }
+213 = { "Berkín" "Berkín" }
+2987 = { "Éso" "Éso" }
+2988 = { "Réguna" "Réguna" }
+
+# Valencia
+220 = { "Baléntsa" "Baléntsa" }
+1750 = { "Lukéntu" "Lukéntu" }
+4549 = { "Zitába" "Zitába" }
+4550 = { "Sehúnsu" "Sehúnsu" }
+
+# Lower Andalucia
+224 = { "Sivál" "Sivál" }
+225 = { "Kúrtxu" "Kúrtxu" }
+1748 = { "Tsíha" "Tsíha" }
+1749 = { "Kedír" "Kedír" }
+4548 = { "Núbia" "Núbia" }
+
+# Upper Andalucia
+222 = { "Rukía" "Rukía" }
+223 = { "Líberiz" "Líberiz" }
+226 = { "Munitxálpa" "Munitxálpa" }
+4546 = { "Maléka" "Maléka" }
+
+# Castille
+217 = { "Maturítsa" "Maturítsa" }
+2755 = { "Úri" "Úri" }
+4551 = { "Évila" "Évila" }
+4789 = { "Sehóbirika" "Sehóbirika" }
+
+# Toledo
+219 = { "Dulétum" "Dulétum" }
+221 = { "Karáhua" "Karáhua" }
+2751 = { "Valéria" "Valéria" }
+2754 = { "Kuntxábur" "Kuntxábur" }
+4547 = { "Lívis" "Lívis" }
+
+# Asturias
+215 = { "Birífes" "Birífes" }
+1745 = { "Kantábreia" "Julohórta" }
+1746 = { "Kullúna" "Kullúna" }
+4552 = { "Balántxa" "Balántxa" }
+
+# Galicia
+206 = { "Brihántsa" "Brihántsa" }
+4554 = { "Lúhu" "Lúhu" }
+4555 = { "Katxibúra" "Katxibúra" }
+4558 = { "Kévila" "Kévila" }
+
+# Baleares
+333 = { "Miúric" "Bálam" }
+4559 = { "Menúra" "Méhu" }
+4560 = { "Vitusía" "Víza" }
+
+# Basque Country
+209 = { "Vallabíriga" "Vallabíriga" }
+210 = { "Bumvélu" "Bumvélu" }
+2989 = { "Kalahúra" "Kalahúra" }
+
+# Leon
+207 = { "Atxúreia" "Héia" }
+208 = { "Léja" "Léja" }
+216 = { "Sallaméntika" "Sallaméntika" }
+4553 = { "Geládur" "Geládur" }
+
+# Extremadura
+218 = { "Émeritxa" "Émeritxa" }
+1747 = { "Nuruvákes" "Nuruvákes" }
+4788 = { "Kapra" "Kapra" }
+
+# Beieras
+228 = { "Kuñebíriga" "Kuñebíriga" }
+231 = { "Burtuhal" "Burtuhal" }
+232 = { "Birihántxa" "Birihántxa" }
+1851 = { "Tsallábika" "Tsallábika" }
+4556 = { "Telabíriga" "Telabíriga" }
+
+# Alentejo
+227 = { "Litxbu" "Litxbu" }
+229 = { "Béxa" "Béxa" }
+230 = { "Tsúnuba" "Tsúnuba" }
+4150 = { "Eíbura" "Eíbura" }
+4787 = { "Salláka" "Salláka" }
