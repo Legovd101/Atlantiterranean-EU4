@@ -1,7 +1,7 @@
 government = monarchy
 add_government_reform = feudal_monarchy
 technology_group = muslim
-primary_culture = old_egyptian
+primary_culture = lower_egyptian
 historical_rival = EG1
 religion = kemetism
 capital = 361 # Cairo
