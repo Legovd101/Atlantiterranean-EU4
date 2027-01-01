@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = totonac
-religion = nahuatl
+religion = nahuatl_wo_doom
 capital = "Tohancapan"
 trade_goods = vanilla
 base_tax = 2

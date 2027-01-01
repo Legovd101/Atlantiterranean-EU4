@@ -1542,6 +1542,7 @@ nahuatl_tributary = {
 	is_potential_overlord = { 
 		OR = {
 			religion = nahuatl
+			religion = nahuatl_wo_doom
 			religion = mesoamerican_religion
 		}
 		is_subject = no

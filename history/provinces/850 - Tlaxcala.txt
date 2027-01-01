@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = aztek
-religion = nahuatl
+religion = nahuatl_wo_doom
 capital = "Tlaxcala"
 trade_goods = sugar
 base_tax = 4

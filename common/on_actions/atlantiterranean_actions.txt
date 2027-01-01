@@ -149,7 +149,6 @@ on_war_ended = {
 		limit = {
 			tag = EG2
 			exists = EG1
-			exists = EG2
 			has_country_flag = egyptian_civil_war
 		}
 		country_event = {

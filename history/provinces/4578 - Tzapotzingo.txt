@@ -1,6 +1,6 @@
 # No previous file for Tzapotzingo
 culture = tepic
-religion = nahuatl
+religion = nahuatl_wo_doom
 owner = AZT
 controller = AZT
 is_city = yes

@@ -15,3 +15,4 @@ is_city = no
 add_core = MOR
 owner = MOR
 controller = MOR
+add_core = TFL

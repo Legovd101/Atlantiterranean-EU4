@@ -2324,7 +2324,7 @@ pagan = {
 		heretic = { INTI_HERETIC }	
 	}
 	
-	nahuatl = {
+	nahuatl_wo_doom = {
 		color = { 64 115 64 }
 		icon = 17
 		country = {
@@ -2341,6 +2341,31 @@ pagan = {
 		}
 		
 		# doom = yes
+		declare_war_in_regency = yes
+		religious_reforms = yes
+		# require_reformed_for_institution_development = yes
+		reform_tooltip = NAHUATL_REFORM_TOOLTIP
+		
+		heretic = { NAHUATL_HERETIC }	
+	}
+	
+	nahuatl = {
+		color = { 64 115 64 }
+		icon = 17
+		country = {
+			land_morale = 0.1
+			global_unrest = -2
+			burghers_influence_modifier = -0.05
+		}
+		country_as_secondary = {
+			land_morale = 0.05
+			raze_power_gain = 0.2
+		}
+		province = {
+			local_missionary_strength = 0.02
+		}
+		
+		doom = yes
 		declare_war_in_regency = yes
 		religious_reforms = yes
 		# require_reformed_for_institution_development = yes

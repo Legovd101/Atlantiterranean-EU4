@@ -1,0 +1,7 @@
+religion = hellenic_pagan
+capital = 167
+technology_group = western
+primary_culture = gallian
+government = monarchy
+add_government_reform = feudalism_reform
+government_rank = 1

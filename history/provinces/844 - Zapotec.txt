@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = zapotek
-religion = nahuatl
+religion = nahuatl_wo_doom
 capital = "Zaachila"
 trade_goods = mercury
 base_tax = 2
