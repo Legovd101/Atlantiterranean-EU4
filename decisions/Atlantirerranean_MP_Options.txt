@@ -1,0 +1,279 @@
+country_decisions = { 
+	
+	break_up_THU = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = broke_up_THU }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			THU = { release = RDM release = BUR }
+			every_province = {
+				limit = {
+					NOT = { owned_by = THU }
+					is_core = THU
+				}
+				remove_core = THU
+			}
+			RDM = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = RDM }
+				}
+			}
+			BUR = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = BUR }
+				}
+			}
+			THU = {
+				add_country_modifier = {
+					name = fuck_you
+					duration = 18250
+				}
+			}
+			set_global_flag = broke_up_THU
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+	
+	break_up_MOR = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = broke_up_MOR }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			MOR = { release = TFL release = SOS release = TLC }
+			every_province = {
+				limit = {
+					NOT = { owned_by = MOR }
+					is_core = MOR
+				}
+				remove_core = MOR
+			}
+			TFL = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = TFL }
+				}
+			}
+			SOS = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = SOS }
+				}
+			}
+			TLC = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = TLC }
+				}
+			}
+			MOR = {
+				add_country_modifier = {
+					name = fuck_you
+					duration = 18250
+				}
+			}
+			every_province = {
+				limit = { is_core = TMB }
+				cede_province = TMB
+				remove_core = MOR
+			}
+			set_global_flag = broke_up_MOR
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+	
+	decolonise_iberia = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = decolonised_iberia }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			MOR = { release = SPN release = LON }
+			every_province = {
+				limit = {
+					NOT = { owned_by = MOR }
+					is_core = MOR
+				}
+				remove_core = MOR
+			}
+			SPN = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = SPN }
+				}
+			}
+			LON = {
+				add_manpower = 20
+				while = {
+					limit = { NOT = { army_size_percentage = 1.0 } }
+					capital_scope = { infantry = LON }
+				}
+			}
+			set_global_flag = decolonised_iberia
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+	
+	weaken_SLO = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = weakened_SLO }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			SLO = {
+				add_manpower = -20
+				disband_all_regiments = yes
+				add_country_modifier = {
+					name = fuck_you
+					duration = 18250
+				}
+			}
+			set_global_flag = weakened_SLO
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+	
+	reenable_doom = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = enabled_doom }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			custom_tooltip = "Doom will be re-enabled for the Nahuatl religion"
+			hidden_effect = {
+				every_country = {
+					limit = {
+						religion = nahuatl_wo_doom
+					}
+					change_religion = nahuatl
+				}
+				every_province = {
+					limit = {
+						religion = nahuatl_wo_doom
+					}
+					change_religion = nahuatl
+				}
+			}
+			AZT = {
+				add_manpower = -20
+				disband_all_units = yes
+				add_country_modifier = {
+					name = fuck_you
+					duration = 18250
+				}
+			}
+			set_global_flag = enabled_doom
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+	
+	weaken_BRA = {
+		major = yes
+		color = { 5 230 220 }
+		potential = {
+			ai = no
+			NOT = { is_year = 1445 }
+			NOT = { has_global_flag = weakened_BRA }
+		}
+		
+		allow = {
+			always = yes
+		}
+		
+		effect = {
+			BRA = {
+				add_manpower = -10
+				disband_all_regiments = yes
+				every_owned_province = {
+					limit = {
+						OR = {
+							NOT = { religion = treuweiz }
+							NOT = { culture = lower_saxon }
+						}
+					}
+					remove_core = BRA
+				}
+				add_country_modifier = {
+					name = fuck_you
+					duration = 18250
+				}
+			}
+			set_global_flag = weakened_BRA
+		}
+		
+		ai_will_do = {
+			factor = 0
+		}
+	
+	}
+
+}

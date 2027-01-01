@@ -54,8 +54,8 @@
  ruler_in_coma: "Ruler in Coma"
 
 # Events
- AT_flavor_BYZ.1.title: "Triumph for Asia Minor Goes Wrong!"
- AT_flavor_BYZ.1.desc: "The triumph for Asia Minor was going well... that is, until a stray cat dashed in front of [Root.Monarch.GetName]'s horse, causing it to thrash wildly and toss [Root.Monarch.GetHerHim] off..."
+ AT_flavor_BYZ.1.title: "Triumph for Haemia Goes Wrong!"
+ AT_flavor_BYZ.1.desc: "The triumph for Haemia was going well... that is, until a stray cat dashed in front of [Root.Monarch.GetName]'s horse, causing it to thrash wildly and toss [Root.Monarch.GetHerHim] off..."
  AT_flavor_BYZ.1.a: "Aaaargh!"
  AT_flavor_BYZ.2.title: "Out of Chaos, Order"
  AT_flavor_BYZ.2.desc: "When [Root.Monarch.GetName] awakens, [Root.Monarch.GetSheHe] finds [Root.Monarch.GetHerselfHimself] in an unfamiliar place. Swords fly as the sound of clashing metal reverberates across what appears to be a battlefield. Men in armor not seen for millennia are fighting with other men who appear to be Persians. Suddenly, one of the Persians charges at [Root.Monarch.GetHerHim], spear aimed right at [Root.Monarch.GetHerHis] chest. Almost instinctively, [Root.Monarch.GetSheHe] reaches for [Root.Monarch.GetHerHis] waist, pulling out a hatchet in the shape of the symbols Chi and Rho and cutting through the attacker like a knife through butter. After dispatching him, [Root.Monarch.GetSheHe] quickly moves on to the next nearest soldier when a realization hits [Root.Monarch.GetHerHim]: [Root.Monarch.GetSheHe] is the legend known as Alexander the Great."

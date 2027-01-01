@@ -1044,6 +1044,17 @@
  add_barghawata_cor_tt: "A §Ybarghawata Center of Reformation§! will appear."
  barghawata_reform_center_tt: "A barghawata Center of Reformation will appear in [266.GetName]"
 
+ nahuatl_wo_doom: "Nahuatl"
+ nahuatl_wo_doom_religion_desc: "Nahuatl religion is a range of Mesoamerican polytheistic traditions. While the Pantheon and many concepts are quite similar to the Mayan religion the Nahuas or Aztecs assign a much higher importance on the need for human sacrifice in order to survive each new cosmic cycle.\nIn the game most of the area around modern central Mexico starts out with Nahuatl religion."
+ nahuatl_wo_doom_rebels_title: "Religious"
+ nahuatl_wo_doom_rebels_name: "$RELIGION$ Zealots"
+ nahuatl_wo_doom_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."
+ nahuatl_wo_doom_rebels_army: "$RELIGION$ Army"
+ nahuatl_wo_doom_rebels_demand: "Convert $COUNTRYNAME$"
+ nahuatl_wo_doom_rebels_demand_desc: "The religious rebels fight for the $RELIGION$ religion. They demand that we recognize its supremacy or at the very least cease our efforts to convert them and let them worship in peace."
+ add_nahuatl_wo_doom_cor_tt: "A §Ynahuatl_wo_doom Center of Reformation§! will appear."
+ nahuatl_wo_doom_reform_center_tt: "A nahuatl_wo_doom Center of Reformation will appear in [266.GetName]"
+
 # Other localisations
  harmonized_yazidism: "Harmonized with Yazidi Faiths"
  desc_harmonized_yazidism: "We have incorporated all Yazidi faiths in our country and national ethos."

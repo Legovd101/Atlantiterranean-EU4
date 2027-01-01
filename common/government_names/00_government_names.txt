@@ -5450,7 +5450,10 @@ nahuatl_monarchy = {
 			government = tribal
 			has_reform = tribal_democracy_legacy
 		}
-		religion = nahuatl
+		OR = {
+			religion = nahuatl_wo_doom
+			religion = nahuatl
+		}
 	}
 }
 

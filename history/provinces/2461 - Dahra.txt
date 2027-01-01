@@ -16,4 +16,5 @@ discovered_by = western
 discovered_by = eastern
 add_core = MOR
 discovered_by = hesperian_tech
+add_core = TLC
 fort_15th = yes

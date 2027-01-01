@@ -18,3 +18,4 @@ center_of_trade = 1
 add_core = SLE
 discovered_by = north_american
 discovered_by = hesperian_tech
+add_core = SPN

@@ -1,0 +1,7 @@
+government = monarchy
+government_rank = 2
+primary_culture = hispano_greek
+religion = hellenic_pagan
+technology_group = western
+capital = 227 # Constantinople
+fixed_capital = 227 # Cannot move capital away from this province & no power cost to move to it

@@ -16,3 +16,4 @@ discovered_by = muslim
 discovered_by = ottoman
 add_core = THU
 discovered_by = hesperian_tech
+add_core = BUR
