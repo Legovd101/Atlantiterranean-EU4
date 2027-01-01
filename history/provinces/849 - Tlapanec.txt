@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = tlapanec
-religion = nahuatl
+religion = nahuatl_wo_doom
 capital = "Acapulco"
 trade_goods = apiculture
 base_tax = 4

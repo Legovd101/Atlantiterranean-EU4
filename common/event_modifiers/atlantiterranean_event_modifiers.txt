@@ -209,3 +209,10 @@ erythraean_wall = {
 erythraean_toll = {
 	global_tax_income = 24
 }
+
+# MP Tweaks
+fuck_you = {
+	global_manpower_modifier = -0.75
+	land_forcelimit_modifier = -0.5
+	war_exhaustion = 0.5
+}

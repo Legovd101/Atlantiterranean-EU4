@@ -1,6 +1,6 @@
 # No previous file for Tecpatitlan
 culture = tepic
-religion = nahuatl
+religion = nahuatl_wo_doom
 owner = AZT
 controller = AZT
 capital = "Tonala"

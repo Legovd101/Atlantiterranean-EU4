@@ -252,7 +252,10 @@ blood_theocracy_reform = {
 	icon = "blood_theocracy_reform"
 	allow_normal_conversion = no
 	potential = {
-		religion = nahuatl
+		OR = {
+			religion = nahuatl_wo_doom
+			religion = nahuatl
+		}
 	}
 	valid_for_nation_designer = yes
 	nation_designer_cost = 30

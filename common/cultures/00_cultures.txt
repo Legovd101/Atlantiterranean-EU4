@@ -2915,6 +2915,7 @@ byzantine = {
 		primary = EG1
 	}
 	hispano_greek = {
+		primary = SPN
 	}
 	eastern_greek = {
 	}
@@ -3500,7 +3501,7 @@ maghrebi = {
 		}
 	}
 	andalucian = {
-		primary = GRA
+		primary = LON
 		province = { local_has_caravel = yes local_has_galleon = yes }
 		dynasty_names = {
 			Nasrid Ummayad Zirid
@@ -10192,7 +10193,7 @@ roman_group = {
 	}
 
 	gallian = {
-		primary = FRA
+		primary = RDM
 	}
 
 	occitain = {

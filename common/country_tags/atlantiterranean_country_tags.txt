@@ -30,3 +30,7 @@ BDK = "countries/Badrykun.txt"
 EG1 = "countries/Hellenists.txt"
 EG2 = "countries/Kemetists.txt"
 EAI = "countries/IndicanCompany.txt"
+
+# Multiplayer Balancing Countries
+RDM = "countries/Roudmagia.txt"
+SPN = "countries/Spania.txt"

@@ -2,7 +2,7 @@
 owner = AZT
 controller = AZT
 culture = mixtec
-religion = nahuatl
+religion = nahuatl_wo_doom
 capital = "Totopec"
 trade_goods = maize
 base_tax = 3

@@ -17,3 +17,4 @@ extra_cost = 8
 center_of_trade = 1
 add_core = BRI
 discovered_by = hesperian_tech
+add_core = RDM
