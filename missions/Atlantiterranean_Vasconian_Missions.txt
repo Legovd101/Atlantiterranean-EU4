@@ -161,13 +161,29 @@ NAV_3 = {
 		position = 6
 		required_missions = { NAV_war_iberia }
 		trigger = {
-			all_province = {
-				region = iberia_region
-				OR = {
-					country_or_non_sovereign_subject_holds = ROOT
-					controlled_by = ROOT
-					controlled_by = GAL
-					controlled_by = ASU
+			OR = {
+				is_in_war = {
+					attacker_leader = ROOT
+					defender_leader = MOR
+					war_score = 60
+				}
+				iberia_region = {
+					type = all
+					if = {
+						limit = {
+							OR = {
+								owned_by = MOR
+								owned_by = ADU
+								owned_by = CAT
+							}
+						}
+						OR = {
+							country_or_non_sovereign_subject_holds = ROOT
+							controlled_by = ROOT
+							controlled_by = GAL
+							controlled_by = ASU
+						}
+					}
 				}
 			}
 		}
