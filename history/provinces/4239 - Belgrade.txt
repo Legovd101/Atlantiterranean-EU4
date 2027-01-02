@@ -2,7 +2,7 @@
 owner = PRM
 controller = PRM
 culture = komi
-religion = tengri_pagan_reformed
+religion = magyar_pagan
 capital = "Belgrade"
 trade_goods = cloth
 base_tax = 4

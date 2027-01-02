@@ -792,7 +792,7 @@
  kemetism_reform_center_tt: "A kemetism Center of Reformation will appear in [266.GetName]"
 
  mardukism: "Mardukism"
- mardukism_religion_desc: "The history of the Chaldean pantheon stretches back many thousands of years. Worshipping gods such as Anu, Enki and Nanna, the devotees of the Chaldean religion construct imposing temples in honor of their chosen God."
+ mardukism_religion_desc: "The history of the Chaldean pantheon stretches back many thousands of years. Worshipping gods such as Anu, Enki and Nanna, the devotees of the Chaldean religion once constructed imposing temples in honor of their chosen God."
  mardukism_rebels_title: "Religious"
  mardukism_rebels_name: "$RELIGION$ Zealots"
  mardukism_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."
@@ -814,7 +814,7 @@
  treuweiz_reform_center_tt: "A Treuweiz Center of Reformation will appear in [266.GetName]"
 
  nuragic_pagan: "Nuragic"
- nuragic_pagan_religion_desc: "Nuragic is a belief that stretches back to the Bronze Age of Corsica and Sardinia. Filled with cults of animals and wells, most central to Nuragic belief is the Henotheistic belief in a Father God known by many names, including Sardo, Sid Addir, and more."
+ nuragic_pagan_religion_desc: "Nuragic is a belief that stretches back to the Bronze Age of Corsica and Sardinia. Filled with cults of animals and wells, most central to Nuragic belief is the henotheistic belief in a Father God known by many names, including Sardo, Sid Addir, and more."
  nuragic_pagan_rebels_title: "Religious"
  nuragic_pagan_rebels_name: "$RELIGION$ Zealots"
  nuragic_pagan_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."
@@ -836,7 +836,7 @@
  hurrian_pagan_reform_center_tt: "A hurrian_pagan Center of Reformation will appear in [266.GetName]"
 
  germanic_pagan: "Fyrnsidu"
- germanic_pagan_religion_desc: "The native religion of the Germanic peoples of Northern and Central Europe, Germanic paganism encompasses several faiths with important regional differences. Key overlapping themes include ritual sacrifice, powerful priestesses, and a strict honor code."
+ germanic_pagan_religion_desc: "The native religion of the Germanic peoples of Western and Central Europe, Germanic paganism encompasses several faiths with important regional differences. Key overlapping themes include ritual sacrifice, powerful priestesses, and a strict honor code."
  germanic_pagan_rebels_title: "Religious"
  germanic_pagan_rebels_name: "$RELIGION$ Zealots"
  germanic_pagan_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."
@@ -924,7 +924,7 @@
  caucasian_pagan_reform_center_tt: "A caucasian_pagan Center of Reformation will appear in [266.GetName]"
 
  iberian_pagan: "Iberian"
- iberian_pagan_religion_desc: "Essentially a hybrid polytheistic religion, Iberian religious practices involve the veneration of animal spirits, as well as ancestor worship. Various Hellenic and Phoenician gods were worshiped by the Iberians, as well as local deities such as Betatun or Ataecina."
+ iberian_pagan_religion_desc: "Essentially a hybrid polytheistic religion, Ibero-mimacian religious practices involve the veneration of animal spirits, as well as ancestor worship, both of which are carried on through various oral myths. As the millennia have passed, the pantheons of the Vascones and Mimacii have become more and more similar, with some gods within the two becoming merged, such as in the cases of Eki-set/Giseda, Kisul-kaar/Gizolgar, and Etzigamalur/Siqa-malur."
  iberian_pagan_rebels_title: "Religious"
  iberian_pagan_rebels_name: "$RELIGION$ Zealots"
  iberian_pagan_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."
@@ -957,7 +957,7 @@
  briton_pagan_reform_center_tt: "A briton_pagan Center of Reformation will appear in [266.GetName]"
 
  gallic_pagan: "Gaulish"
- gallic_pagan_religion_desc: "The Gauls were a proud and mighty people of western and central Europe, much like their neighbors in the British Isles, they found tranquility through nature and worshipped all things in the natural world."
+ gallic_pagan_religion_desc: "The Gauls were a proud and mighty people of western and central Europe. Much like their neighbors in the British Isles, they found tranquility through nature and worshipped all things in the natural world."
  gallic_pagan_rebels_title: "Religious"
  gallic_pagan_rebels_name: "$RELIGION$ Zealots"
  gallic_pagan_rebels_desc: "Religious fanatics tend to rise up in provinces controlled by nations of a different faith. They seek to spread their faith and smite all unbelievers."

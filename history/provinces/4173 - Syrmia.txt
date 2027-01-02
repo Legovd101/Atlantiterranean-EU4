@@ -2,7 +2,7 @@
 owner = PRM
 controller = PRM
 culture = komi
-religion = tengri_pagan_reformed
+religion = magyar_pagan
 capital = "Mitrovica"
 trade_goods = beer
 base_tax = 2

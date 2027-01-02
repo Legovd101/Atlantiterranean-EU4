@@ -2,7 +2,7 @@
 owner = PRM
 controller = PRM
 culture = komi
-religion = tengri_pagan_reformed
+religion = magyar_pagan
 capital = "Kruševac"
 trade_goods = livestock
 base_tax = 3
