@@ -118,6 +118,7 @@ pagan = {
 			tolerance_own = 2
 			loot_amount = 0.25
 		}
+		personal_deity = yes
 		heretic = { SERAPIS }
 	}
 	canaanite = {
